@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>张丹 · 产品设计师</title>
+<meta name="description" content="张丹，产品 / UI 设计师，五年多产品与 UI 设计经验。Dan Zhang, product &amp; UI designer.">
+<meta property="og:title" content="张丹 · 产品设计师">
+<meta property="og:description" content="五年多产品与 UI 设计经验。欢迎打个招呼。">
+<meta name="theme-color" content="#9fe6b8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%239fe6b8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='%23111513' font-family='PingFang SC,Microsoft YaHei,sans-serif'%3E丹%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<style>
+/* VOICE  occasion: a friendly, airy personal site in the spirit of the reference
+   IDEA   a designer's own desk app: the hero window is a working "say hello" box
+   PICTURE app window with prompt chips, a peeking portrait and floating skill cards on a lime-mint glow
+   COLOUR white ground, mint #9fe6b8 fields, deep green text accent, lime glow; dark = the same at night
+   TYPE   Outfit 800 + Noto Sans SC 900 for titles; Outfit / Noto Sans SC for text
+   LAYOUT centred hero over a wide stage; tab cards + panel; bio + orbit; full mint contact band */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c120f);--ink:light-dark(#111513,#edf4ef);--mute:light-dark(#59645e,#a2b0a8);--line:light-dark(#e4eae6,#243029);--card:light-dark(#f4f6f5,#141c18);--panel:light-dark(#fff,#18211c);--mint:light-dark(#9fe6b8,#1f5236);--mint2:light-dark(#ebfaf0,#122219);--green:light-dark(#0f8a4f,#86e3ab);--lime:light-dark(#f0fab0,#1d2814);--sky:light-dark(#e7f1ff,#121e2b);--btn:light-dark(#111513,#eaf5ee);--btnink:light-dark(#fff,#0c120f);--sh:0 1px 2px rgb(0 0 0/.04),0 14px 34px -14px rgb(18 70 44/.22)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+:root:lang(en) .z{display:none}
+:root:not(:lang(en)) .e{display:none}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Outfit","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin-inline:auto}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ban{display:flex;justify-content:center;align-items:center;gap:6px 12px;flex-wrap:wrap;padding:8px 52px;font-size:14px;font-weight:500;text-align:center;background:linear-gradient(90deg,var(--lime),var(--mint2) 50%,var(--lime));position:relative}
+.ban a{font-size:13px;padding:2px 12px;border-radius:99px;background:var(--panel);text-decoration:none;white-space:nowrap}
+.ban .x{position:absolute;right:4px;top:50%;translate:0 -50%;width:44px;height:44px;border:0;background:none;display:grid;place-items:center}
+.nav{position:sticky;top:10px;z-index:30;width:calc(100% - 2*max(5vw,16px));max-width:1180px;margin:12px auto 0;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 12px;border-radius:20px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:var(--sh)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
+.logo svg{width:38px;height:38px}
+.links{display:flex;gap:2px}
+.links a{padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:500}
+.links a:hover{background:var(--card)}
+.lang{display:flex;padding:3px;border-radius:99px;border:1px solid var(--line);background:var(--panel);height:44px;align-items:center}
+.lang span{padding:6px 12px;border-radius:99px;font-size:14px;font-weight:600;line-height:1}
+:root:not(:lang(en)) .lang span:first-child,:root:lang(en) .lang span:last-child{background:var(--btn);color:var(--btnink)}
+.menu{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);place-items:center}
+.hero{position:relative;isolation:isolate;overflow:clip;text-align:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(28px,4vw,56px)}
+.hero::before{content:"";position:absolute;inset:38% 0 0;z-index:-1;background:radial-gradient(38% 55% at 22% 62%,var(--lime),transparent 72%),radial-gradient(42% 60% at 80% 58%,var(--mint),transparent 72%),radial-gradient(30% 40% at 50% 90%,var(--mint2),transparent 70%);filter:blur(12px)}
+h1,.rot{font-size:clamp(32px,5.2vw,54px);line-height:1.15;letter-spacing:-.02em;font-weight:800;margin:0;text-wrap:balance}
+h1 u{text-decoration:none;background:linear-gradient(var(--mint),var(--mint)) 0 94%/100% .2em no-repeat}
+.rot{margin-top:6px}
+#word{display:inline-block;color:var(--green)}
+.nw{display:inline-block}
+.swap{animation:up .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(.45em)}}
+.lead{max-width:38em;margin:20px auto 0;color:var(--mute);font-size:17px;text-wrap:pretty}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:14px;height:56px;padding:0 8px 0 26px;border-radius:99px;background:var(--btn);color:var(--btnink);text-decoration:none;font-weight:600;border:0}
+.btn i{width:40px;height:40px;border-radius:50%;background:var(--btnink);color:var(--btn);display:grid;place-items:center}
+.ghost{display:inline-flex;align-items:center;height:56px;padding:0 26px;border-radius:99px;border:1px solid var(--line);background:var(--panel);text-decoration:none;font-weight:600}
+.where{margin:14px 0 0;font-size:13px;color:var(--mute)}
+.stage{position:relative;max-width:1180px;margin:clamp(72px,8vw,96px) auto 0}
+.ww{position:relative;max-width:860px;margin-inline:auto}
+.me{position:absolute;right:36px;top:-70px;z-index:0;display:flex;align-items:flex-start;gap:8px}
+.me svg{width:100px;height:100px}
+.me b{margin-top:8px;padding:6px 14px;border-radius:16px 16px 4px 16px;background:var(--btn);color:var(--btnink);font-size:14px;white-space:nowrap}
+.win{position:relative;z-index:1;display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-rows:auto 1fr;min-height:400px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);overflow:hidden}
+.tb{grid-column:1/-1;display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tb i{width:11px;height:11px;border-radius:50%;background:#ff6159}
+.tb i:nth-child(2){background:#ffbd2e}
+.tb i:nth-child(3){background:#28c840}
+.tb span{margin-inline:auto;padding:3px 16px;border-radius:99px;background:var(--card);font-size:12px;color:var(--mute)}
+.side{border-right:1px solid var(--line);background:var(--card);padding:18px 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}
+.side h4{margin:0 0 8px;font-size:15px}
+.side small{color:var(--mute);font-size:13px;margin-top:8px}
+.side p{margin:0;padding:8px 10px;border-radius:10px;display:flex;align-items:center;gap:8px}
+.side p:first-of-type{background:var(--panel);box-shadow:0 1px 2px rgb(0 0 0/.06)}
+.side p i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.side em{margin-top:auto;font-style:normal;font-size:13px;color:var(--mute);display:flex;align-items:center;gap:8px}
+.side em::before{content:"";width:8px;height:8px;border-radius:50%;background:#28c840}
+.main{padding:clamp(20px,4vw,40px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.main h3{margin:0;text-align:center;font-size:clamp(21px,2.6vw,28px);line-height:1.2;letter-spacing:-.01em}
+.box{border:1px solid var(--line);border-radius:18px;padding:12px 12px 10px 16px;background:var(--panel);box-shadow:0 10px 28px -18px rgb(20 80 50/.45)}
+.box:focus-within{border-color:var(--green)}
+.box textarea{display:block;width:100%;min-height:76px;border:0;outline:0;resize:none;background:transparent;color:inherit;font:16px/1.5 "Outfit","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
+.boxbar{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute)}
+.send{width:44px;height:44px;border-radius:50%;border:0;background:var(--btn);color:var(--btnink);display:grid;place-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{min-height:44px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--panel);font-size:14px}
+.chip:hover{border-color:var(--green);color:var(--green)}
+.stat{min-height:1.5em;margin:0;text-align:center;font-size:14px;color:var(--green)}
+.fl{position:absolute;z-index:2;width:190px;padding:14px 16px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh)}
+.fl b{display:block;font-size:17px}
+.fl>span{display:block;font-size:13px;color:var(--mute)}
+.fl .art{margin-top:12px;display:flex;gap:6px;align-items:flex-end;height:44px}
+.f1{left:0;top:40px;rotate:-5deg}
+.f2{left:30px;bottom:-24px;rotate:4deg}
+.f3{right:0;bottom:30px;rotate:5deg}
+.bars i{flex:1;border-radius:4px 4px 0 0;background:var(--mint)}
+.bars i:last-child{background:var(--green)}
+.dots{align-items:center!important}
+.dots i{width:26px;height:26px;border-radius:50%;background:var(--c);border:2px solid var(--panel);box-shadow:0 0 0 1px var(--line)}
+.dots i+i{margin-left:-12px}
+.docs i{width:30px;height:38px;border-radius:6px;border:1.5px solid var(--line);background:repeating-linear-gradient(var(--panel) 0 8px,var(--line) 8px 10px);background-clip:content-box;padding:6px 5px}
+.docs i:nth-child(2){rotate:-6deg;border-color:var(--green)}
+.h2{font-size:clamp(30px,4.4vw,48px);line-height:1.12;letter-spacing:-.02em;font-weight:800;margin:0;text-wrap:balance}
+.head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px 40px;margin-bottom:clamp(24px,3.5vw,44px)}
+.sub{margin:0;color:var(--mute);max-width:30em}
+.tabs{display:grid;grid-template-columns:var(--cols,2fr 1fr 1fr);gap:16px;transition:grid-template-columns .45s cubic-bezier(.2,.8,.2,1)}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:148px;padding:20px;border:0;border-radius:24px;background:var(--card);text-align:center}
+.tab .av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--panel);color:var(--green);box-shadow:var(--sh);flex:none}
+.tab .av .ic{width:28px;height:28px}
+.tab b{font-size:18px}
+.tab .d{display:none;margin:4px 0 0;font-size:15px;color:var(--mute)}
+.tab small{display:none;margin-top:6px;font-size:13px;font-weight:600}
+.tab[aria-selected=true]{background:var(--mint);flex-direction:row;text-align:left;justify-content:flex-start;gap:20px}
+.tab[aria-selected=true] .d,.tab[aria-selected=true] small{display:block}
+.tab[aria-selected=true] .d{color:var(--ink);opacity:.8}
+.pane{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(22px,4vw,48px);border-radius:28px;background:var(--mint2);border:1px solid color-mix(in srgb,var(--mint) 55%,transparent)}
+.pane[hidden]{display:none}
+.pane h3{margin:0 0 18px;font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+.rows>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;padding:16px 0;border-top:1px solid color-mix(in srgb,var(--mint) 70%,transparent)}
+.rows i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--panel);color:var(--green);border:1px solid color-mix(in srgb,var(--mint) 70%,transparent)}
+.rows b{display:block;font-size:17px}
+.rows>div>span>span{display:block;color:var(--mute);font-size:15px}
+.shot{position:relative;min-height:360px;border-radius:22px;overflow:hidden;background:var(--panel);border:1px solid var(--line);box-shadow:var(--sh)}
+.cv{background:radial-gradient(circle,var(--line) 1.2px,transparent 1.4px) 0 0/18px 18px,var(--panel);display:flex;justify-content:center;align-items:center;gap:22px;padding:28px}
+.ph{width:150px;height:290px;border-radius:24px;border:1px solid var(--line);background:var(--panel);box-shadow:var(--sh);padding:14px 12px;display:flex;flex-direction:column;gap:8px;flex:none}
+.ph .t{height:10px;width:50%;border-radius:4px;background:var(--ink);opacity:.8}
+.ph .hi{height:84px;border-radius:12px;background:linear-gradient(135deg,var(--lime),var(--mint))}
+.ph .l{height:8px;border-radius:4px;background:var(--line)}
+.ph .l.s{width:60%}
+.ph .r{display:flex;gap:6px}
+.ph .r i{flex:1;height:44px;border-radius:10px;background:var(--card)}
+.ph .p{margin-top:auto;height:30px;border-radius:99px;background:var(--btn);position:relative}
+.ph.b2{translate:0 26px}
+.ph.b2 .hi{height:120px;background:var(--sky)}
+.note{position:absolute;left:8%;bottom:12%;width:130px;padding:10px 12px;background:#f6f28c;color:#2a2a10;font-size:13px;line-height:1.4;rotate:-4deg;box-shadow:0 8px 18px -8px rgb(0 0 0/.3)}
+.cur{position:absolute;right:14%;top:26%;display:flex;align-items:flex-start;gap:2px}
+.cur svg{width:20px;height:20px;fill:var(--green)}
+.cur>span{margin-top:14px;padding:2px 8px;border-radius:6px;background:var(--green);color:var(--bg);font-size:12px;font-weight:600}
+.ui{padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px;align-content:center}
+.ui h5{margin:0 0 10px;font-size:13px;font-weight:600;color:var(--mute)}
+.sw{display:flex;gap:8px;flex-wrap:wrap}
+.sw i{width:32px;height:32px;border-radius:50%;background:var(--c);border:1px solid rgb(0 0 0/.08)}
+.type b{display:block;font-size:40px;line-height:1;letter-spacing:-.02em}
+.type>span{display:block;margin-top:6px;font-size:13px;color:var(--mute)}
+.cmp{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cmp>span{padding:8px 16px;border-radius:99px;font-size:13px;font-weight:600;background:var(--btn);color:var(--btnink)}
+.cmp>span+span{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.tg{width:44px;height:26px;border-radius:99px;background:var(--green);position:relative;flex:none}
+.tg::after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.fld{height:44px;border:1.5px solid var(--green);border-radius:12px;display:flex;align-items:center;padding:0 14px;font-size:14px;color:var(--mute);box-shadow:0 0 0 4px color-mix(in srgb,var(--mint) 45%,transparent)}
+.fld::after{content:"";width:1.5px;height:18px;background:var(--ink);margin-left:2px}
+.flow{display:flex;align-items:center;justify-content:center;gap:8px;padding:24px 18px;background:radial-gradient(circle,var(--line) 1.2px,transparent 1.4px) 0 0/18px 18px,var(--panel)}
+.flow .ph{flex:1 1 0;width:auto;max-width:124px;height:230px;padding:10px 9px;border-radius:18px;gap:6px}
+.flow .ph .hi{height:60px}
+.flow .ph .r i{height:34px}
+.flow .ar{width:22px;height:22px;color:var(--green);flex:none}
+.flow .ph.on{outline:2px solid var(--green);outline-offset:3px}
+.tap{position:absolute;left:50%;top:50%;translate:-50% -50%;width:44px;height:44px;border-radius:50%;border:2px solid var(--green);box-shadow:0 0 0 8px color-mix(in srgb,var(--mint) 50%,transparent)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.bio p{color:var(--mute);margin:16px 0 0;max-width:34em}
+.bio h3{margin:32px 0 4px;font-size:20px}
+.orbit{position:relative;width:100%;max-width:560px;aspect-ratio:1;margin-inline:auto}
+.ring{position:absolute;border-radius:50%;border:1px solid var(--line)}
+.r1{inset:7%;background:radial-gradient(circle,var(--mint2) 30%,transparent 72%)}
+.r2{inset:23%;border-style:dashed}
+.core{position:absolute;inset:33%;border-radius:50%;background:var(--panel);box-shadow:var(--sh);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;font-weight:700;font-size:15px}
+.core svg{width:42%;height:auto}
+.core small{font-size:13px;font-weight:500;color:var(--green)}
+.bub{position:absolute;left:50%;top:50%;translate:-50% -50%;display:flex;align-items:center;gap:8px;padding:8px 15px;border-radius:99px;background:var(--panel);border:1px solid var(--line);box-shadow:var(--sh);font-size:14px;font-weight:600;white-space:nowrap}
+.bub i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.dot{position:absolute;width:9px;height:9px;border-radius:50%;translate:-50% -50%;background:var(--c)}
+.contact{background:var(--mint)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cc{position:relative;display:flex;flex-direction:column;gap:4px;min-height:300px;padding:28px;border-radius:28px;background:var(--mint2)}
+.cc .mas{position:absolute;right:22px;top:20px;width:66px;height:66px}
+.cc h3{margin:64px 0 2px;font-size:26px;letter-spacing:-.01em}
+.cc .v{font-weight:700;overflow-wrap:anywhere}
+.cc p{margin:0;color:var(--mute);font-size:15px}
+.cc button{margin-top:auto;height:52px;border:0;border-radius:99px;background:var(--panel);font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}
+.cc button:hover{background:var(--btn);color:var(--btnink)}
+.ok{min-height:1.4em;font-size:13px;color:var(--green);margin:6px 0 0;text-align:center;font-weight:600}
+footer{background:var(--mint);border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent);padding-top:28px!important;padding-bottom:32px!important}
+.fr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.fr nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.fr nav a{text-decoration:none;font-weight:500;padding:10px 0}
+@media(max-width:1080px){.fl{display:none}}
+@media(max-width:860px){.pane,.about{grid-template-columns:minmax(0,1fr)}.cgrid{grid-template-columns:minmax(0,1fr)}.cc{min-height:0}.cc h3{margin-top:8px}.cc button{margin-top:16px}.shot{min-height:320px}}
+@media(max-width:760px){.links{display:none}.menu{display:grid}.nav.open .links{display:flex;flex-direction:column;position:absolute;top:calc(100% + 8px);left:0;right:0;padding:8px;border-radius:18px;background:var(--panel);border:1px solid var(--line);box-shadow:var(--sh)}}
+@media(max-width:640px){.win{grid-template-columns:minmax(0,1fr)}.side{display:none}.me{right:16px;top:-62px}.me svg{width:84px;height:84px}}
+@media(max-width:600px){.tabs{grid-template-columns:minmax(0,1fr)!important}.tab,.tab[aria-selected=true]{flex-direction:row;text-align:left;justify-content:flex-start;min-height:0;gap:16px}.tab .av{width:52px;height:52px}.ph.b2,.flow .x3{display:none}.ui{grid-template-columns:minmax(0,1fr)}.orbit{aspect-ratio:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.ring,.dot{display:none}.core{position:static;width:100%;background:none;box-shadow:none;margin-bottom:8px}.core svg{width:96px}.bub{position:static;translate:none}.logo b{display:none}.ban{padding-inline:12px 48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs{transition:none}.swap{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs><clipPath id="fc"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+<symbol id="face" viewBox="0 0 120 120"><g clip-path="url(#fc)"><rect width="120" height="120" fill="#dcf5e4"/><circle cx="98" cy="20" r="30" fill="#eef8a8"/><path d="M12 124c3-27 22-41 48-41s45 14 48 41z" fill="#5ccf8c"/><path d="M48 84l12 13 12-13z" fill="#e8b48c"/><rect x="52" y="66" width="16" height="22" rx="6" fill="#e8b48c"/><ellipse cx="38" cy="56" rx="5" ry="7" fill="#efc29c"/><ellipse cx="82" cy="56" rx="5" ry="7" fill="#efc29c"/><ellipse cx="60" cy="52" rx="22" ry="25" fill="#f6d2b0"/><path d="M37 55c-4-22 9-34 25-33 17 1 26 14 21 32-3-9-11-15-22-15-11 0-18 5-24 16z" fill="#1d2120"/><g fill="none" stroke="#1d2120" stroke-width="2.4"><circle cx="51" cy="57" r="7"/><circle cx="69" cy="57" r="7"/><path d="M58 57h4"/><path d="M54 69q6 5 12 0" stroke-linecap="round"/></g><circle cx="45" cy="66" r="3.5" fill="#f59a8b" opacity=".5"/><circle cx="75" cy="66" r="3.5" fill="#f59a8b" opacity=".5"/></g></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4.5-1L19 8.5 15.5 5 5 15.5zM13.5 7l3.5 3.5"/></symbol>
+<symbol id="i-ui" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 8h18M7 12h4v5H7zM14 12h4M14 15h3"/></symbol>
+<symbol id="i-tap" viewBox="0 0 24 24"><path d="M6 3l13 7-6 1.5L10.5 18z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-6 4zM8 9.5h8M8 12.5h5"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M9 3h6v5H9zM12 8v4M5 12h14M5 12v3M12 12v3M19 12v3M3 15h4v5H3zM10 15h4v5h-4zM17 15h4v5h-4z"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><path d="M5 19a2 2 0 100-4 2 2 0 000 4zM19 9a2 2 0 100-4 2 2 0 000 4zM7 17h7a3 3 0 000-6h-4a3 3 0 010-6h7"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></symbol>
+<symbol id="i-layer" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 2.5h10v19H7zM11 18h2"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M4 12h13M12 6l6 6-6 6M20 4v16"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 12l3 3 5-6"/></symbol>
+<symbol id="i-team" viewBox="0 0 24 24"><path d="M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M16 5a3 3 0 010 6M18 15c2 .4 3.5 2 3.5 5"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.1 1.2 6L12 16.4l-5.4 3 1.2-6-4.5-4.1 6.1-.7z"/></symbol>
+<symbol id="i-arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></symbol>
+</svg>
+
+<div class="ban" id="ban"><span><span class="z">作品集正在整理中，欢迎先打个招呼</span><span class="e">Portfolio in progress. Say hello in the meantime</span></span><a href="#contact"><span class="z">打个招呼 ↗</span><span class="e">Say hello ↗</span></a><button class="x" id="banx" data-attr="aria-label" data-zh="关闭通知" data-en="Close notice" aria-label="关闭通知"><svg class="ic"><use href="#i-x"/></svg></button></div>
+
+<header class="nav" id="nav">
+<a class="logo" href="#top"><svg><use href="#face"/></svg><b><span class="z">张丹</span><span class="e">Dan Zhang</span></b></a>
+<nav class="links" id="links"><a href="#services"><span class="z">我做什么</span><span class="e">What I do</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系</span><span class="e">Contact</span></a></nav>
+<button class="lang" id="lang" data-attr="aria-label" data-zh="Switch to English" data-en="切换到中文" aria-label="Switch to English"><span>中</span><span>EN</span></button>
+<button class="menu" id="menu" aria-expanded="false" data-attr="aria-label" data-zh="打开导航菜单" data-en="Open menu" aria-label="打开导航菜单"><svg class="ic"><use href="#i-menu"/></svg></button>
+</header>
+
+<main id="top">
+<section class="hero band">
+<h1><span class="z"><u>张丹</u>，<span class="nw">产品 / UI 设计师</span></span><span class="e"><u>Dan Zhang</u>, product &amp; UI designer</span></h1>
+<p class="rot"><span class="z">专注</span><span class="e">Focused on</span> <span id="word">界面设计</span></p>
+<p class="lead"><span class="z">五年多产品与 UI 设计经验。我在意界面背后的逻辑，也在意每一个细节，希望做出来的东西清楚、好用、看着舒服。</span><span class="e">More than five years designing products and interfaces. I care about the logic behind each screen and the details on it, and aim for work that is clear, easy to use and pleasant to look at.</span></p>
+<div class="cta"><a class="btn" href="#about"><span class="z">认识一下我</span><span class="e">Get to know me</span><i><svg class="ic"><use href="#i-arr"/></svg></i></a><a class="ghost" href="#contact"><span class="z">联系我</span><span class="e">Contact me</span></a></div>
+<p class="where"><span class="z">微信、邮件都能找到我</span><span class="e">Find me on WeChat or by email</span></p>
+
+<div class="stage">
+<div class="fl f1"><b><span class="z">产品设计</span><span class="e">Product design</span></b><span><span class="z">从需求到方案</span><span class="e">From brief to plan</span></span><div class="art bars"><i style="height:40%"></i><i style="height:62%"></i><i style="height:50%"></i><i style="height:78%"></i><i style="height:100%"></i></div></div>
+<div class="fl f2"><b><span class="z">UI 设计</span><span class="e">UI design</span></b><span><span class="z">界面与视觉</span><span class="e">Interface and visuals</span></span><div class="art dots"><i style="--c:#111513"></i><i style="--c:#5ccf8c"></i><i style="--c:#2f6fe0"></i><i style="--c:#ffb35c"></i><i style="--c:#f06a6a"></i></div></div>
+<div class="fl f3"><b><span class="z">交互原型</span><span class="e">Prototypes</span></b><span><span class="z">可点击、可验证</span><span class="e">Clickable and testable</span></span><div class="art docs"><i></i><i></i><i></i></div></div>
+<div class="ww">
+<div class="me" aria-hidden="true"><b><span class="z">你好！</span><span class="e">Hi there!</span></b><svg><use href="#face"/></svg></div>
+<div class="win" id="desk">
+<div class="tb"><i></i><i></i><i></i><span>zhangdan · portfolio</span></div>
+<aside class="side"><h4><span class="z">张丹的工作台</span><span class="e">Dan's desk</span></h4><small><span class="z">我的设计流程</span><span class="e">How I design</span></small><p><i style="--c:#5ccf8c"></i><span class="z">理解问题</span><span class="e">Understand the problem</span></p><p><i style="--c:#2f6fe0"></i><span class="z">画出方案</span><span class="e">Sketch solutions</span></p><p><i style="--c:#f08a4b"></i><span class="z">打磨细节</span><span class="e">Polish the details</span></p><em><span class="z">欢迎留言</span><span class="e">Messages welcome</span></em></aside>
+<div class="main">
+<h3><span class="z">嗨，想聊点什么？</span><span class="e">Hi! What would you like to talk about?</span></h3>
+<div class="box"><textarea id="msg" rows="3" data-attr="placeholder" data-zh="想聊的话题、问题或想法……" data-en="A topic, a question or an idea…" placeholder="想聊的话题、问题或想法……" aria-label="Message"></textarea><div class="boxbar"><span><span class="z">写好后会复制，粘贴进邮件或微信即可</span><span class="e">Copies your note for email or WeChat</span></span><button class="send" id="send" data-attr="aria-label" data-zh="复制留言" data-en="Copy message" aria-label="复制留言"><svg class="ic"><use href="#i-send"/></svg></button></div></div>
+<div class="chips"><button class="chip"><span class="z">聊聊设计</span><span class="e">Talk design</span></button><button class="chip"><span class="z">工作机会</span><span class="e">Job opportunity</span></button><button class="chip"><span class="z">项目合作</span><span class="e">Work together</span></button><button class="chip"><span class="z">打个招呼</span><span class="e">Just say hi</span></button></div>
+<p class="stat" id="stat" aria-live="polite"></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="services"><div class="wrap">
+<div class="head"><h2 class="h2"><span class="z">从需求到界面，<br>一步步做清楚</span><span class="e">From brief<br>to polished screens</span></h2><p class="sub"><span class="z">点开卡片，看看每部分具体做什么。</span><span class="e">Open a card to see what each part involves.</span></p></div>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" aria-selected="true" aria-controls="pa0"><span class="av"><svg class="ic"><use href="#i-pen"/></svg></span><span><b><span class="z">产品设计</span><span class="e">Product design</span></b><span class="d"><span class="z">梳理需求和流程，把想法理成清楚的产品方案。</span><span class="e">Shaping needs and flows into a clear product plan.</span></span><small><span class="z">#需求分析 #信息架构</span><span class="e">#requirements #IA</span></small></span></button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="pa1"><span class="av"><svg class="ic"><use href="#i-ui"/></svg></span><span><b><span class="z">UI 设计</span><span class="e">UI design</span></b><span class="d"><span class="z">界面、视觉风格和设计规范，好看也好用。</span><span class="e">Interfaces, visual style and specs that look good and work well.</span></span><small><span class="z">#视觉风格 #设计规范</span><span class="e">#visual style #specs</span></small></span></button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="pa2"><span class="av"><svg class="ic"><use href="#i-tap"/></svg></span><span><b><span class="z">交互与原型</span><span class="e">Interaction &amp; prototypes</span></b><span class="d"><span class="z">把每一步操作想清楚，用原型提前验证。</span><span class="e">Thinking through every step, and testing it early with prototypes.</span></span><small><span class="z">#交互细节 #可点击原型</span><span class="e">#interaction #prototypes</span></small></span></button>
+</div>
+
+<div class="pane" id="pa0" role="tabpanel">
+<div><h3><span class="z">想法很多？先理成一个清楚的方案</span><span class="e">Lots of ideas, shaped into one clear plan</span></h3><div class="rows">
+<div><i><svg class="ic"><use href="#i-chat"/></svg></i><span><b><span class="z">需求梳理</span><span class="e">Understanding needs</span></b><span><span class="z">弄清楚要为谁解决什么问题。</span><span class="e">Work out whose problem we're solving, and why.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-map"/></svg></i><span><b><span class="z">信息架构</span><span class="e">Information architecture</span></b><span><span class="z">梳理页面和流程，让人一眼知道下一步。</span><span class="e">Map screens and flows so the next step is obvious.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-route"/></svg></i><span><b><span class="z">用户流程</span><span class="e">User flows</span></b><span><span class="z">把关键路径走顺，能少一步就少一步。</span><span class="e">Smooth the key paths, one fewer step at a time.</span></span></span></div>
+</div></div>
+<div class="shot cv" aria-hidden="true"><div class="ph"><div class="t"></div><div class="hi"></div><div class="l"></div><div class="l s"></div><div class="r"><i></i><i></i></div><div class="p"></div></div><div class="ph b2"><div class="t"></div><div class="hi"></div><div class="l"></div><div class="l"></div><div class="l s"></div><div class="p"></div></div><div class="note"><span class="z">主按钮再大一点？</span><span class="e">Bigger main button?</span></div><div class="cur"><svg viewBox="0 0 24 24"><path d="M3 2l17 8-7 2-3 7z"/></svg><span><span class="z">张丹</span><span class="e">Dan</span></span></div></div>
+</div>
+
+<div class="pane" id="pa1" role="tabpanel" hidden>
+<div><h3><span class="z">界面好看，更要好用</span><span class="e">Good-looking, and easy to use</span></h3><div class="rows">
+<div><i><svg class="ic"><use href="#i-drop"/></svg></i><span><b><span class="z">视觉风格</span><span class="e">Visual style</span></b><span><span class="z">定下颜色、字体和气质，让产品一眼可认。</span><span class="e">Set colour, type and tone so the product is recognisable at a glance.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-layer"/></svg></i><span><b><span class="z">组件与规范</span><span class="e">Components and specs</span></b><span><span class="z">整理成可复用的组件，团队用起来更一致。</span><span class="e">Reusable components that keep the whole team consistent.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-phone"/></svg></i><span><b><span class="z">多端适配</span><span class="e">Every screen size</span></b><span><span class="z">手机、平板、电脑上都顺手。</span><span class="e">Comfortable on phone, tablet and desktop.</span></span></span></div>
+</div></div>
+<div class="shot ui" aria-hidden="true">
+<div><h5><span class="z">颜色</span><span class="e">Colour</span></h5><div class="sw"><i style="--c:#111513"></i><i style="--c:#5ccf8c"></i><i style="--c:#2f6fe0"></i><i style="--c:#ffb35c"></i><i style="--c:#f06a6a"></i><i style="--c:#f4f6f5"></i></div></div>
+<div class="type"><h5><span class="z">字体</span><span class="e">Type</span></h5><b>Aa 字</b><span><span class="z">标题 32 · 正文 16 · 注释 13</span><span class="e">Title 32 · Body 16 · Caption 13</span></span></div>
+<div><h5><span class="z">按钮</span><span class="e">Buttons</span></h5><div class="cmp"><span><span class="z">主要按钮</span><span class="e">Primary</span></span><span><span class="z">次要按钮</span><span class="e">Secondary</span></span><i class="tg"></i></div></div>
+<div><h5><span class="z">输入框</span><span class="e">Input</span></h5><div class="fld"><span class="z">搜索</span><span class="e">Search</span></div></div>
+</div>
+</div>
+
+<div class="pane" id="pa2" role="tabpanel" hidden>
+<div><h3><span class="z">让用户每一步都知道该做什么</span><span class="e">Every step makes sense</span></h3><div class="rows">
+<div><i><svg class="ic"><use href="#i-tap"/></svg></i><span><b><span class="z">交互细节</span><span class="e">Interaction details</span></b><span><span class="z">按钮反馈、提示文案、出错时怎么办。</span><span class="e">Button feedback, hint copy, and what happens when things go wrong.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-next"/></svg></i><span><b><span class="z">可点击原型</span><span class="e">Clickable prototypes</span></b><span><span class="z">开发之前先点一点，问题早发现。</span><span class="e">Click through before development and catch problems early.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-check"/></svg></i><span><b><span class="z">设计走查</span><span class="e">Design QA</span></b><span><span class="z">和开发一起核对，上线就是设计稿的样子。</span><span class="e">Check builds with engineers so what ships matches the design.</span></span></span></div>
+</div></div>
+<div class="shot flow" aria-hidden="true"><div class="ph"><div class="t"></div><div class="hi"></div><div class="l"></div><div class="l s"></div><div class="p"></div></div><svg class="ic ar"><use href="#i-next"/></svg><div class="ph on"><div class="t"></div><div class="r"><i></i><i></i></div><div class="r"><i></i><i></i></div><div class="l s"></div><div class="p"><span class="tap"></span></div></div><svg class="ic ar x3"><use href="#i-next"/></svg><div class="ph x3"><div class="t"></div><div class="hi" style="background:var(--mint)"></div><div class="l"></div><div class="l"></div><div class="l s"></div><div class="p"></div></div></div>
+</div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+<div class="bio"><h2 class="h2"><span class="z">认识一下，<br>我是张丹</span><span class="e">Nice to meet you,<br>I'm Dan</span></h2>
+<p><span class="z">我是一名产品与 UI 设计师，做设计五年多了。我喜欢从一个还很模糊的需求开始，弄清楚用户真正需要什么，再把它变成清楚、好用的界面。</span><span class="e">I'm a product and UI designer with more than five years in the craft. I like starting from a fuzzy brief, working out what people actually need, and turning it into interfaces that are clear and easy to use.</span></p>
+<p><span class="z">比起「好看」，我更在意「好用」：按钮放在哪里、一句提示怎么写、出错时怎么办，这些小地方决定了一个产品用起来舒不舒服。</span><span class="e">I put usable before pretty: where a button sits, how a hint is worded, what happens when something goes wrong. Small things decide whether a product feels good to use.</span></p>
+<h3><span class="z">我的设计习惯</span><span class="e">How I work</span></h3>
+<div class="rows">
+<div><i><svg class="ic"><use href="#i-chat"/></svg></i><span><b><span class="z">先问为什么</span><span class="e">Ask why first</span></b><span><span class="z">动手画图之前，先弄清楚问题和目标。</span><span class="e">Understand the problem and the goal before drawing anything.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-team"/></svg></i><span><b><span class="z">站在用户这边</span><span class="e">Start from people</span></b><span><span class="z">用用户的眼睛把流程走一遍。</span><span class="e">Walk through every flow as the person using it.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-star"/></svg></i><span><b><span class="z">细节见真章</span><span class="e">Details matter</span></b><span><span class="z">文案、间距、空状态都认真对待。</span><span class="e">Copy, spacing and empty states all get real attention.</span></span></span></div>
+<div><i><svg class="ic"><use href="#i-hand"/></svg></i><span><b><span class="z">和开发好好配合</span><span class="e">Work closely with engineers</span></b><span><span class="z">标注写清楚，一路走查到上线。</span><span class="e">Clear specs, and design QA all the way to launch.</span></span></span></div>
+</div></div>
+<div class="orbit" id="orbit"><i class="ring r1"></i><i class="ring r2"></i><i class="dot" style="left:87%;top:71%;--c:#f08a4b"></i><i class="dot" style="left:14%;top:30%;--c:#5ccf8c"></i><i class="dot" style="left:66%;top:24%;--c:#2f6fe0"></i>
+<div class="core"><svg><use href="#face"/></svg><span class="z">张丹的工具箱</span><span class="e">My toolkit</span><small><span class="z">常用设计工具</span><span class="e">Design tools</span></small></div>
+<span class="bub"><i style="--c:#ff9a00"></i>Illustrator</span><span class="bub"><i style="--c:#f06a6a"></i>Figma</span><span class="bub"><i style="--c:#ffb35c"></i>Sketch</span><span class="bub"><i style="--c:#2f6fe0"></i>Photoshop</span><span class="bub"><i style="--c:#8a6cf0"></i>Axure</span>
+<span class="bub"><i style="--c:#5ccf8c"></i>ProtoPie</span><span class="bub"><i style="--c:#1fa3ff"></i><span class="z">墨刀</span><span class="e">Modao</span></span><span class="bub"><i style="--c:#ffd02f"></i>Miro</span><span class="bub"><i style="--c:#111513"></i>Notion</span>
+</div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+<div class="head"><h2 class="h2"><span class="z">打个招呼吧</span><span class="e">Say hello</span></h2><p class="sub" style="color:inherit;opacity:.8"><span class="z">聊设计、聊机会，或者只是交个朋友，都欢迎。</span><span class="e">Happy to talk design, opportunities, or just say hi.</span></p></div>
+<div class="cgrid">
+<div class="cc"><svg class="mas" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-8 32 34)"><rect x="8" y="16" width="48" height="34" rx="8" fill="#82c4ff" stroke="#1d2120" stroke-width="2.5"/><path d="M11 20l21 15 21-15" fill="none" stroke="#1d2120" stroke-width="2.5" stroke-linejoin="round"/><circle cx="25" cy="42" r="2.6" fill="#1d2120"/><circle cx="39" cy="42" r="2.6" fill="#1d2120"/></g><path d="M52 9l4-5M57 15h6M48 6V1" stroke="#f2c230" stroke-width="3" stroke-linecap="round"/></svg><h3><span class="z">邮件</span><span class="e">Email</span></h3><span class="v">zhangdan0613@gmail.com</span><p><span class="z">适合详细说说来意</span><span class="e">Best for longer messages</span></p><button data-copy="zhangdan0613@gmail.com"><svg class="ic"><use href="#i-copy"/></svg><span class="z">复制邮箱</span><span class="e">Copy email</span></button><p class="ok" aria-live="polite"></p></div>
+<div class="cc"><svg class="mas" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(6 32 32)"><path d="M8 14h48v30H26l-12 10V44H8z" fill="#7fdc9f" stroke="#1d2120" stroke-width="2.5" stroke-linejoin="round"/><circle cx="25" cy="29" r="2.6" fill="#1d2120"/><circle cx="39" cy="29" r="2.6" fill="#1d2120"/><path d="M28 35q4 3 8 0" fill="none" stroke="#1d2120" stroke-width="2.2" stroke-linecap="round"/></g><path d="M4 8l5 4M2 16h5" stroke="#f2c230" stroke-width="3" stroke-linecap="round"/></svg><h3><span class="z">微信</span><span class="e">WeChat</span></h3><span class="v">zhangdan6904</span><p><span class="z">加好友时请备注来意</span><span class="e">Add a note saying who you are</span></p><button data-copy="zhangdan6904"><svg class="ic"><use href="#i-copy"/></svg><span class="z">复制微信号</span><span class="e">Copy WeChat ID</span></button><p class="ok" aria-live="polite"></p></div>
+<div class="cc"><svg class="mas" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-5 32 34)"><rect x="12" y="10" width="40" height="46" rx="6" fill="#eef8a8" stroke="#1d2120" stroke-width="2.5"/><path d="M20 20h24M20 27h16" stroke="#1d2120" stroke-width="2.5" stroke-linecap="round"/><circle cx="26" cy="40" r="2.6" fill="#1d2120"/><circle cx="38" cy="40" r="2.6" fill="#1d2120"/><path d="M29 46q3 2.5 6 0" fill="none" stroke="#1d2120" stroke-width="2.2" stroke-linecap="round"/></g><path d="M56 6l3-4M60 12h4" stroke="#f08a4b" stroke-width="3" stroke-linecap="round"/></svg><h3><span class="z">留言</span><span class="e">Leave a note</span></h3><span class="v"><span class="z">不知道从哪说起？</span><span class="e">Not sure where to start?</span></span><p><span class="z">在页面上方挑个话题，写好后复制发给我。</span><span class="e">Pick a topic at the top, write a line, and send it my way.</span></p><button id="write"><svg class="ic"><use href="#i-pen"/></svg><span class="z">写下你的想法</span><span class="e">Write a note</span></button><p class="ok"></p></div>
+</div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+<div class="fr"><a class="logo" href="#top"><svg><use href="#face"/></svg><span><span class="z">张丹</span><span class="e">Dan Zhang</span> · © 2026</span></a>
+<nav><a href="#services"><span class="z">我做什么</span><span class="e">What I do</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系</span><span class="e">Contact</span></a></nav></div>
+</div></footer>
+
+<script>
+{
+const root=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const MAIL='zhangdan0613@gmail.com',WX='zhangdan6904';
+const WORDS={zh:['界面设计','交互体验','产品细节','视觉表达'],en:['interface design','interaction design','product details','visual craft']};
+const CHIPS={zh:['你好张丹，看了你的网站，想和你聊聊设计。','你好张丹，我们有一个产品设计岗位，想和你聊聊。','你好张丹，我们有个项目，想请你一起参与设计。','嗨张丹，路过你的网站，来打个招呼！'],en:["Hi Dan, I saw your site and would love to talk design.","Hi Dan, we have a product design role and would like to chat.","Hi Dan, we have a project and would love your design help.","Hi Dan, just passing by your site to say hello!"]};
+const MSG={zh:{sent:'已复制你的留言，发到 '+MAIL+' 或微信 '+WX+' 即可。',empty:'先写几句想法，或点下面的快捷话题。',fail:'没能自动复制，请手动选中文字复制。',ok:'已复制',title:'张丹 · 产品设计师'},en:{sent:'Your note is copied. Send it to '+MAIL+' or WeChat '+WX+'.',empty:'Write a few lines first, or tap a topic below.',fail:"Couldn't copy automatically. Please select the text and copy it.",ok:'Copied',title:'Dan Zhang · Designer'}};
+const word=$('#word'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let wi=0;
+const L=()=>root.lang==='en'?'en':'zh';
+const orbit=$('#orbit'),bubs=[...orbit.querySelectorAll('.bub')];
+const place=()=>{const W=orbit.clientWidth,H=orbit.clientHeight,inner=bubs.length-5;bubs.forEach((b,i)=>{const out=i<5,n=out?5:inner,k=out?i:i-5,a=((out?-90:0)+k*360/n)*Math.PI/180,r=(out?.43:.27)*W,bw=b.offsetWidth/2,bh=b.offsetHeight/2;b.style.left=Math.min(Math.max(W/2+r*Math.cos(a),bw),W-bw)+'px';b.style.top=Math.min(Math.max(H/2+r*Math.sin(a),bh),H-bh)+'px'})};
+const ro=new ResizeObserver(place);ro.observe(orbit);
+function setLang(l){root.lang=l==='en'?'en':'zh-CN';document.title=MSG[l].title;for(const el of $$('[data-zh]'))el.setAttribute(el.dataset.attr,el.dataset[l]);wi=0;word.textContent=WORDS[l][0];$('#stat').textContent='';place();try{localStorage.setItem('lang',l)}catch(e){}}
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+setLang(saved==='en'?'en':'zh');
+$('#lang').addEventListener('click',()=>setLang(L()==='en'?'zh':'en'));
+if(!still)setInterval(()=>{const w=WORDS[L()];wi=(wi+1)%w.length;word.textContent=w[wi];word.classList.remove('swap');void word.offsetWidth;word.classList.add('swap')},2600);
+$('#banx').addEventListener('click',()=>{$('#ban').remove()});
+const nav=$('#nav'),menu=$('#menu');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+$$('#links a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+const tabs=$$('.tab'),panes=$$('.pane'),tg=$('.tabs'),COLS=['2fr 1fr 1fr','1fr 2fr 1fr','1fr 1fr 2fr'];
+function pick(i,focus){tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);t.tabIndex=i===j?0:-1});panes.forEach((p,j)=>p.hidden=i!==j);tg.style.setProperty('--cols',COLS[i]);if(focus)tabs[i].focus()}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();pick((i+1)%3,1)}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();pick((i+2)%3,1)}})});
+pick(0);
+const msg=$('#msg'),stat=$('#stat');
+$$('.chip').forEach((c,i)=>c.addEventListener('click',()=>{msg.value=CHIPS[L()][i];stat.textContent='';msg.focus()}));
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){return false}}
+$('#send').addEventListener('click',async()=>{const t=msg.value.trim();if(!t){stat.textContent=MSG[L()].empty;msg.focus();return}stat.textContent=(await copy(t))?MSG[L()].sent:MSG[L()].fail});
+$$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const ok=b.parentElement.querySelector('.ok');ok.textContent=(await copy(b.dataset.copy))?MSG[L()].ok+' · '+b.dataset.copy:MSG[L()].fail}));
+$('#write').addEventListener('click',()=>{$('#desk').scrollIntoView({behavior:still?'auto':'smooth',block:'center'});msg.focus({preventScroll:true})});
+}
+</script>
+</body>
+</html>
