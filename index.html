@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>张丹 · 独立开发者</title>
-<meta name="description" content="我喜欢用技术把日常的小乐趣做成产品。看作品短片，试试 Toevibe 的 3D 印花预览，了解录言·切片和 Petrelic 的开发过程。">
-<meta property="og:title" content="张丹 · 独立开发者">
-<meta property="og:description" content="我喜欢用技术把日常的小乐趣做成产品。">
+<title>张丹 · AI 产品经理 · 独立开发者</title>
+<meta name="description" content="张丹的个人网站。用一张照片试试 3D 袜子定制，或看看我在做 AI 生图、视频剪辑和广告投放助手时遇到的问题。">
+<meta property="og:title" content="张丹 · AI 产品经理 · 独立开发者">
+<meta property="og:description" content="张丹的个人网站。用一张照片试试 3D 袜子定制，或看看我在做 AI 生图、视频剪辑和广告投放助手时遇到的问题。">
 <meta property="og:image" content="https://gdhwdss.com/web/cover.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c120f" media="(prefers-color-scheme: dark)">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image:alt" content="张丹的产品开发作品集，橘猫照片和两款满版印花高筒袜">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="web/site.css">
+<link rel="stylesheet" href="web/site.css?v=481922a878">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -44,7 +44,7 @@
 
 <header class="nav" id="nav">
 <a class="logo" href="#top"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><b><span class="z">张丹</span><span class="e">Dan Zhang</span></b></a>
-<nav class="links" id="links"><a href="#work"><span class="z">作品短片</span><span class="e">Showreel</span></a><a href="#services"><span class="z">开发案例</span><span class="e">Case studies</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav>
+<nav class="links" id="links"><a href="#work"><span class="z">作品短片</span><span class="e">Showreel</span></a><a href="#ai"><span class="z">AI 项目</span><span class="e">AI projects</span></a><a href="#services"><span class="z">独立作品</span><span class="e">My projects</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav>
 <button class="lang" id="lang" data-attr="aria-label" data-zh="Switch to English" data-en="切换到中文" aria-label="Switch to English"><span>中</span><span>EN</span></button>
 <button class="menu" id="menu" aria-controls="links" aria-expanded="false" data-attr="aria-label" data-zh="打开导航菜单" data-en="Open menu" aria-label="打开导航菜单"><svg class="ic"><use href="#i-menu"/></svg></button>
 </header>
@@ -54,11 +54,11 @@
   <div class="wrap">
     <div class="intro2">
       <div>
-        <h1 id="intro"><span class="z">张丹</span><span class="e">Dan Zhang</span><small><span class="z">独立开发者</span><span class="e">Independent Developer</span></small></h1>
-        <p><span class="z">我喜欢用技术把日常的小乐趣做成产品。</span><span class="e">I build products around the little things that make everyday life fun.</span></p>
+        <h1 id="intro"><span class="z">张丹</span><span class="e">Dan Zhang</span><small><span class="z">AI 产品经理 · 独立开发者</span><span class="e">AI Product Manager &amp; Independent Developer</span></small></h1>
+        <p><span class="z">我喜欢用技术把日常的小乐趣做成产品。最近在做 Toevibe，你可以用自家猫的照片设计一双袜子。</span><span class="e">I like building products around the little things that make everyday life fun. Lately I’ve been working on Toevibe, where you can design a pair of socks with a photo of your cat.</span></p>
       </div>
       <div class="pair">
-        <a href="#services"><span class="z">看开发案例</span><span class="e">Explore my work</span> ↓</a>
+        <a href="#ai"><span class="z">看 AI 案例</span><span class="e">Explore my AI work</span> ↓</a>
         <a class="solid" href="#contact"><span class="z">聊聊合作</span><span class="e">Get in touch</span> ↗</a>
       </div>
     </div>
@@ -140,14 +140,47 @@
   </div>
 </section>
 
+<section class="band" id="ai" aria-labelledby="ai-heading">
+  <div class="wrap">
+    <h2 class="h2" id="ai-heading"><span class="z">我做 AI 产品时遇到的几个问题</span><span class="e">A few problems I’ve worked on</span></h2>
+    <div class="ai-examples">
+      <article>
+        <div class="practice"><span class="z">意图分析</span><span class="e">Intent analysis</span><small>Toevibe</small></div>
+        <h3><span class="z">滑雪袜上的雪山</span><span class="e">Mountains on a pair of ski socks</span></h3>
+        <p><span class="z">有一次测试 Toevibe，我问了句“有没有保暖的滑雪袜？”结果 AI 在袜子上画了座雪山，还画了个滑雪的人。</span><span class="e">“Do you have warm socks for skiing?” When I tried that in Toevibe, the model drew a mountain on the socks, complete with a skier.</span></p>
+        <p><span class="z">后来我把用途和图案分开处理。“滑雪”和“保暖”用来选袜子。等用户说“想在袜口加座雪山”，我才把雪山写进生图的提示词里。</span><span class="e">I changed how Toevibe reads the request. Warmth and skiing help narrow down the type of sock. “Put a mountain on the cuff” goes into the image prompt.</span></p>
+      </article>
+      <article>
+        <div class="practice"><span class="z">AI 生图与改图</span><span class="e">Image generation and editing</span><small>Toevibe</small></div>
+        <h3><span class="z">只想换个底色，猫也跟着变了</span><span class="e">A new background, a different cat</span></h3>
+        <p><span class="z">自家的猫，额头上的花纹稍微变一点，主人一眼就能看出来。所以，选好一版再说“底色换成深绿”，我就让 AI 对照原图，只改底色。</span><span class="e">You can tell when even one stripe on your cat’s forehead changes. If you pick a design and ask for a dark green background, I give the model that version as a reference and ask it to change just the background.</span></p>
+        <p><span class="z">第一张图怎么画，还得看袜子怎么做。印花能保留毛色的深浅。换成提花，就得用几种颜色的纱线把猫的花纹织出来。</span><span class="e">I also take the manufacturing process into account when generating the first image. A print can show subtle shading in the fur. In a knitted pattern, a handful of yarn colors have to do the job.</span></p>
+      </article>
+    </div>
+    <article class="enterprise">
+      <div>
+        <div class="practice"><span class="z">投放助手的设计与评测</span><span class="e">Building and testing ad tools</span><small><span class="z">广告投放</span><span class="e">Advertising</span></small></div>
+        <h3><span class="z">“那昨天呢？”</span><span class="e">“What about yesterday?”</span></h3>
+        <p><span class="z">同事查完今天的广告花费，顺口问了句“那昨天呢？”助手得记住上次查的是哪个账户、哪项数据，这回只换个日期。</span><span class="e">A teammate checks what an ad account spent today, then asks “What about yesterday?” The assistant should keep the same account and metric and go back one day.</span></p>
+        <p><span class="z">做投放管家和审核诊断时，我把同事们常问的问题整理成了 4 大类、23 种需求，再逐个理清哪些信息可以沿用，什么时候要多问一句。</span><span class="e">I led product design for our campaign assistant and ad review tool. I grouped my teammates’ questions into 23 tasks across four categories. For each one I worked out which details the assistant could reuse and when it needed to ask a follow-up question.</span></p>
+        <p><span class="z">每两周，我们都会把答错的问题翻出来，看看是助手没听懂，还是听懂了却查错了数据。改完再测一遍。六轮下来，攒了 1,500 多条测试用例。</span><span class="e">Every two weeks we’d look at the answers the assistant got wrong. Sometimes it misunderstood the request. Other times it understood but pulled the wrong data. We ran the same questions again after each fix. Over six releases we collected more than 1,500 test cases.</span></p>
+      </div>
+      <dl class="results">
+        <div><dt><span class="z">意图识别准确率</span><span class="e">Intent accuracy</span></dt><dd>75% <i>→</i> 92%</dd></div>
+        <div><dt><span class="z">回答采纳率</span><span class="e">Answer adoption</span></dt><dd>60% <i>→</i> <span class="z">近 90%</span><span class="e">nearly 90%</span></dd></div>
+        <div><dt><span class="z">复盘报告撰写耗时</span><span class="e">Time to draft a campaign report</span></dt><dd><span class="z">半天</span><span class="e">Half a day</span> <i>→</i> <span class="z">5 分钟</span><span class="e">5 min</span></dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
 <section class="band" id="services"><div class="wrap">
-  <div class="heading"><h2 class="h2"><span class="z">开发案例</span><span class="e">Selected work</span></h2><small>01 — 03</small></div>
+  <div class="heading"><h2 class="h2"><span class="z">独立作品</span><span class="e">My projects</span></h2><small>01 — 03</small></div>
   <article class="feature">
     <div class="feature-body">
       <div class="slug"><b>01</b> Toevibe <span class="z">/ 近期项目</span><span class="e">/ In focus</span></div>
-      <h3><span class="z">照片印在袜子上，<br>转到背面会怎样？</span><span class="e">How does a photo wrap around a sock?</span></h3>
-      <p><span class="z">我用 WebGL 做了一个可以旋转的高筒袜预览。选一张照片，图案就沿着袜筒和脚背铺开。</span><span class="e">I built a rotating knee-high sock preview in WebGL. Pick a photo and the pattern wraps around the calf and over the instep.</span></p>
-      <p><span class="z">最初，后跟的拼色会截掉半张猫脸。我给印花加了一条排版规则，遇到拼色边界，就跳过那一枚图案。</span><span class="e">The contrasting heel cut through a cat’s face. I added a layout rule to skip the motif that crossed the heel panel.</span></p>
+      <h3><span class="z">把袜子转到背面，<br>猫脸只剩一半</span><span class="e">Half a cat on the back of a sock</span></h3>
+      <p><span class="z">我用 WebGL 做了个能转动的袜子预览。第一版从正面看挺好，转到背面才发现，后跟那块拼色正好挡住了半张猫脸。</span><span class="e">I built a rotating sock preview in WebGL. The first version looked fine from the front. Then I turned it around and saw the heel panel covering half the cat’s face.</span></p>
+      <p><span class="z">后来我改了图案的排法。现在排到后跟附近，放不下一张完整猫脸的位置就留空。</span><span class="e">I changed how the pattern repeats. The code now checks whether each cat fits next to the heel and skips that spot if it doesn’t.</span></p>
       <a class="under" href="#studio"><span class="z">换张照片试试</span><span class="e">Try your own photo</span> ↑</a>
     </div>
     <figure class="proof">
@@ -170,8 +203,8 @@
       </figure>
       <div class="copybody">
         <div class="slug"><b>02</b><span class="z">录言·切片</span><span class="e">Luyan</span></div>
-        <h3><span class="z">把访谈里的一段话剪成竖屏短片</span><span class="e">Find the moment worth sharing</span></h3>
-        <p><span class="z">想分享访谈里的一句话，往往得拖着进度条来回找。我把高光识别、竖屏裁切和字幕生成接在一起，选好片段就能导出短视频。</span><span class="e">Sharing one quote from an interview used to mean scrubbing back and forth. I connected highlight detection, vertical cropping and subtitles so you can pick a moment and export a short clip.</span></p>
+        <h3><span class="z">从两小时的访谈里找出那一分钟</span><span class="e">Finding one minute in a two-hour interview</span></h3>
+        <p><span class="z">听完一场访谈，记得有句话说得特别好，偏偏想不起在第几分钟。录言会先挑出几段值得回看的内容。选中想分享的那段，就能剪成带字幕的竖屏短片。</span><span class="e">You remember a great line from an interview, but not where you heard it. I built Luyan to pick out moments worth revisiting. Choose one and it turns into a vertical clip with captions.</span></p>
         <a class="under" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><span class="z">试用录言·切片</span><span class="e">Try Luyan</span> ↗</a>
       </div>
     </article>
@@ -190,24 +223,24 @@
       </figure>
       <div class="copybody">
         <div class="slug"><b>03</b> Petrelic</div>
-        <h3><span class="z">一只橘猫要用几种橙色？</span><span class="e">From fur colors to bead codes</span></h3>
-        <p><span class="z">做拼豆，最费心的是选色和备料。我把照片里的颜色匹配到拼豆色卡，生成逐格标好色号的图纸，再按颜色统计颗数，照着清单就能备料。</span><span class="e">How many shades of orange are in a tabby? I matched photo colors to a bead palette, labeled each cell and counted the beads by shade to make a shopping list.</span></p>
+        <h3><span class="z">拼这只橘猫，光金黄色就要 456 颗</span><span class="e">456 beads just for the golden fur</span></h3>
+        <p><span class="z">这张图纸一共用了 10 种颜色、1,348 颗拼豆。做 Petrelic 时，我给每一格标上色号，也顺手把每种颜色要用多少颗算好了。买材料时，照着清单挑就行。</span><span class="e">This pattern takes 1,348 beads in ten colors. I built Petrelic to label each square with a color code and count the beads by shade, so you have a shopping list before you start.</span></p>
         <a class="under" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><span class="z">用自己的照片做图纸</span><span class="e">Make a pattern</span> ↗</a>
       </div>
     </article>
   </div>
 </div></section>
 <section class="band" id="about"><div class="wrap about-row">
-  <div class="identity"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><div><h2 class="h2"><span class="z">关于我</span><span class="e">About me</span></h2><span class="z">张丹 · 独立开发者</span><span class="e">Dan Zhang · Independent Developer</span></div></div>
+  <div class="identity"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><div><h2 class="h2"><span class="z">关于我</span><span class="e">About me</span></h2><span class="z">张丹 · AI 产品经理 · 独立开发者</span><span class="e">Dan Zhang · AI Product Manager &amp; Independent Developer</span></div></div>
   <div class="bio">
-    <p><span class="z">我喜欢做能让人亲手创作的工具。上传同一张照片，有人想把它拼成一幅画，有人想把它印在袜子上。对我来说，最有意思的部分，是写出让他们能自己动手试的那段代码。</span><span class="e">I like building tools that let people make something of their own. The same photo can become a bead pattern or a pair of socks. My favorite part is writing the code that lets someone try it for themselves.</span></p>
-    <p><span class="z">如果你在筹备一款新产品，我可以和你一起确定第一版最值得做的功能，做出可操作的原型，再把它开发上线。已有网站需要改进，也可以从一个具体问题聊起。</span><span class="e">For a new product, I can help choose what to build first, prototype the interaction, then develop and launch it. For an existing site, we can start with one problem you’d like to solve.</span></p>
+    <p><span class="z">我最早做界面设计，后来做了几年广告投放产品。做投放助手之前，我找了 30 多位投放同事和主管聊，也翻了 2,000 多条工单，想弄清楚大家每天的时间都花在哪儿了。</span><span class="e">I started out designing interfaces, then spent several years building tools for ad teams. To figure out where people were losing time, I spoke to over 30 specialists and managers and read more than 2,000 support tickets.</span></p>
+    <p><span class="z">现在我也写代码，做些自己想用的东西。比如 Toevibe，猫脸印多大合适，绕着袜筒排几只才好看，光看平面图很难判断。我就做了个能转的模型，放在首页，你也可以换张照片试试。</span><span class="e">These days I write code too. On Toevibe, a flat mockup made it hard to tell how big each cat should be or how many would fit around a sock. I built a model I could spin and tried a few photos. You can try it at the top of this page.</span></p>
   </div>
 </div></section>
 <section class="band contact" id="contact"><div class="wrap contact-inner">
   <div class="contact-intro">
-    <h2 class="h2"><span class="z">聊聊你想做的产品。</span><span class="e">What are you building?</span></h2>
-    <p><span class="z">它给谁用？你最希望帮他们解决什么问题？</span><span class="e">Who is it for, and what would you like to help them do?</span></p>
+    <h2 class="h2"><span class="z">聊聊你想做的产品</span><span class="e">Tell me what you’re working on</span></h2>
+    <p><span class="z">有个大概的想法就可以找我聊。如果已经做了一半，卡在某一步，也可以直接发张截图给我。</span><span class="e">A rough idea is enough to start a conversation. If you’ve already built part of it and got stuck, feel free to send me a screenshot.</span></p>
     <div class="contactline">
       <div><small><span class="z">邮箱</span><span class="e">Email</span></small><a href="mailto:zhangdan0613@gmail.com">zhangdan0613@gmail.com</a></div>
       <button type="button" data-copy="zhangdan0613@gmail.com" aria-label="复制邮箱" data-attr="aria-label" data-zh="复制邮箱" data-en="Copy email"><svg class="ic"><use href="#i-copy"/></svg></button>
@@ -220,16 +253,18 @@
     </div>
   </div>
   <div class="main" id="desk">
-    <h3><label for="msg"><span class="z">写一份项目简述</span><span class="e">Draft a project brief</span></label></h3>
+    <h3><label for="msg"><span class="z">简单写几句</span><span class="e">Jot down a few thoughts</span></label></h3>
     <div class="chips">
+      <button class="chip"><span class="z">AI 生图</span><span class="e">AI images</span></button>
+      <button class="chip"><span class="z">AI 助手</span><span class="e">AI assistants</span></button>
       <button class="chip"><span class="z">新产品开发</span><span class="e">New product</span></button>
       <button class="chip"><span class="z">交互原型</span><span class="e">Prototype</span></button>
-      <button class="chip"><span class="z">网站迭代</span><span class="e">Site update</span></button>
+      <button class="chip"><span class="z">网站改版</span><span class="e">Site update</span></button>
     </div>
     <div class="box">
-      <textarea id="msg" rows="4" data-attr="placeholder" data-zh="选一个方向填入提纲，或直接写下你的想法。" data-en="Choose a starting point above, or write your own note." placeholder="选一个方向填入提纲，或直接写下你的想法。"></textarea>
-      <div class="boxbar"><span><span class="z">仅本机编辑，可复制转发</span><span class="e">Private draft for email or WeChat</span></span>
-      <button class="send" id="send" type="button"><span class="z">复制简述</span><span class="e">Copy brief</span></button></div>
+      <textarea id="msg" rows="4" data-attr="placeholder" data-zh="你想做什么？现在最想解决哪个问题？" data-en="What are you working on? Where could you use a hand?" placeholder="你想做什么？现在最想解决哪个问题？"></textarea>
+      <div class="boxbar"><span><span class="z">复制后发到邮箱或微信</span><span class="e">Copy and send by email or WeChat</span></span>
+      <button class="send" id="send" type="button"><span class="z">复制内容</span><span class="e">Copy text</span></button></div>
     </div>
     <p class="stat" id="stat" aria-live="polite"></p>
   </div>
@@ -239,7 +274,7 @@
 
 <footer class="band"><div class="wrap">
 <div class="fr"><a class="logo" href="#top"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><span><span class="z">张丹</span><span class="e">Dan Zhang</span> · © 2026</span></a>
-<nav><a href="#work"><span class="z">作品短片</span><span class="e">Showreel</span></a><a href="#services"><span class="z">开发案例</span><span class="e">Case studies</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav></div>
+<nav><a href="#work"><span class="z">作品短片</span><span class="e">Showreel</span></a><a href="#ai"><span class="z">AI 项目</span><span class="e">AI projects</span></a><a href="#services"><span class="z">独立作品</span><span class="e">My projects</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav></div>
 </div></footer>
 
 <script type="application/json" id="studio-art">{
@@ -254,7 +289,7 @@
   "uv": "web/uv.png",
   "original": "web/original.webp"
 }</script>
-<script src="web/site.js"></script>
+<script src="web/site.js?v=4c7ac907e1"></script>
 <script src="web/studio.js"></script>
 <script src="web/turntable.js" async></script>
 </body>

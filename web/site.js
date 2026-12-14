@@ -1,7 +1,7 @@
 {
 const root=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const MAIL='zhangdan0613@gmail.com',WX='zhangdan6904';
-const MSG={zh:{sent:'已复制项目简述，发到 '+MAIL+' 或微信 '+WX+' 即可。',empty:'先写几句想法，或点上面的项目类型。',fail:'没能自动复制，请手动选中文字复制。',ok:'已复制',title:'张丹 · 独立开发者'},en:{sent:'Your note is copied. Send it to '+MAIL+' or WeChat '+WX+'.',empty:'Write a few lines first, or choose a topic above.',fail:"Couldn't copy automatically. Please select the text and copy it.",ok:'Copied',title:'Dan Zhang · Independent Developer'}};
+const MSG={zh:{sent:'已复制。你可以发到 '+MAIL+'，或加微信 '+WX+'。',empty:'先写几句，或者从上面选个话题。',fail:'没能自动复制，请手动选中文字复制。',ok:'已复制',title:'张丹 · AI 产品经理 · 独立开发者'},en:{sent:'Your note is copied. Send it to '+MAIL+' or WeChat '+WX+'.',empty:'Write a few lines first, or choose a topic above.',fail:"Couldn't copy automatically. Please select the text and copy it.",ok:'Copied',title:'Dan Zhang · AI Product Manager & Independent Developer'}};
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const L=()=>root.lang==='en'?'en':'zh';
 function setLang(l){root.lang=l==='en'?'en':'zh-CN';document.title=MSG[l].title;for(const el of $$('[data-zh]'))el.setAttribute(el.dataset.attr,el.dataset[l]);$('#stat').textContent='';try{localStorage.setItem('lang',l)}catch(e){}}
@@ -193,12 +193,16 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape' && nav.classList.con
     views.forEach((v,j)=>{v.hidden=i!==j;steps[j].setAttribute('aria-pressed',String(i===j))});
   }));
   const drafts={
-    zh:['我想做一款给……用的产品。\n它能帮用户……\n第一版最想实现的功能是……',
-        '我想先做个可操作的原型。\n最想验证的是……\n希望用户可以从……一步步做到……',
-        '目前的网站是……\n用户在……这一步遇到了困难。\n我想把它改成……'],
-    en:['I’m building a product for …\nIt will help them …\nThe first feature we need is …',
-        'I’d like an interactive prototype.\nI want to test whether …\nThe path we have in mind is …',
-        'Our current site is …\nPeople have trouble with …\nWe would like them to be able to …']
+    zh:['我想用……生成一张……\n改图时，希望保留……\n现在总是……',
+        '我想让助手帮我……\n比如我问……\n希望它能……',
+        '我想给……做个……\n他们现在最麻烦的是……',
+        '我有个想法，想先做个能试用的版本。\n最想试的是……',
+        '我的网站是……\n用起来最不方便的地方是……'],
+    en:['I want to turn … into an image of …\nI’d like to keep …\nRight now …',
+        'I’d like an AI assistant to …\nFor example, if I ask …\nIt should …',
+        'I want to build … for …\nThe hardest part for them today is …',
+        'I’d like to try a prototype of …\nThe first thing I want to test is …',
+        'My website is …\nThe part that’s hard to use is …']
   };
   const msg=document.querySelector("#msg"), stat=$('#stat');
   const copy=async t=>{

@@ -303,3 +303,50 @@ footer{background:var(--mint);border-top:1px solid color-mix(in srgb,var(--ink) 
 .hero-film.vertical .play-label time{font-size:12px}
 .hero-film video::cue{background-color:rgba(18,19,20,.84);font-size:90%}
 @media(max-width:620px){.hero-film:not(:has(video[controls])){aspect-ratio:3/4;max-width:460px;margin-inline:auto}}
+
+/* Each project example connects the user's words to a product decision. */
+#ai{border-top:1px solid var(--line);padding-block:clamp(42px,5vw,72px) 0}
+#ai + #services{padding-top:clamp(54px,6vw,86px)}
+#ai h2{margin-bottom:clamp(28px,3vw,42px)}
+#ai h3{font-size:clamp(23px,2vw,30px);letter-spacing:-.025em;line-height:1.34;margin:15px 0 14px;text-wrap:balance}
+#ai p{font-size:clamp(16px,1.18vw,18px);line-height:1.78;color:light-dark(#414844,#c9d2cd);margin:0;text-wrap:pretty}
+#ai p+p{margin-top:8px}
+.ai-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,76px)}
+.ai-examples article{border-top:1px solid var(--line);padding-top:21px}
+.practice{display:flex;align-items:baseline;gap:14px;font-weight:650;color:var(--green);font-size:16px;line-height:1.4}
+.practice small{color:var(--mute);font-size:13px;font-weight:500;padding-left:14px;border-left:1px solid var(--line)}
+.enterprise{margin-top:clamp(30px,3.3vw,48px);background:light-dark(#f7f5ef,#17211c);border-radius:24px;padding:clamp(28px,3vw,46px);display:grid;grid-template-columns:minmax(0,1.65fr) minmax(285px,1fr);gap:clamp(34px,5.4vw,88px);align-items:center}
+.results{margin:0;display:grid;row-gap:14px;font-variant-numeric:tabular-nums}
+.results div+div{border-top:1px solid light-dark(#deddd6,#323d35);padding-top:13px}
+.results dt{font-size:14px;color:var(--mute)}
+.results dd{margin:3px 0 0;font-size:clamp(25px,2.3vw,34px);line-height:1.2;font-weight:760;letter-spacing:-.025em}
+.results dd i{color:var(--green);font-size:.9em;font-weight:500;font-style:normal;padding-inline:5px}
+:lang(en) .intro2 h1 small{white-space:normal;line-height:1.3}
+@media(max-width:1050px){
+  .nav .links a{font-size:14px;padding-inline:10px}
+  .enterprise{gap:28px}
+  :lang(en) .intro2 h1{white-space:normal}
+}
+@media(max-width:850px){
+  .enterprise{grid-template-columns:1fr}
+  .results{grid-template-columns:repeat(3,1fr);gap:16px}
+  .results div,.results div+div{border-top:1px solid var(--line);padding-top:14px}
+  .results dd{font-size:clamp(21px,2.7vw,24px)}
+  .results dd i{padding:0}
+}
+@media(max-width:700px){
+  .ai-examples{grid-template-columns:1fr;gap:24px}
+  .ai-examples article{padding-top:19px}
+  #ai h3{margin:11px 0}
+  .enterprise{padding:24px 20px;border-radius:18px;gap:21px}
+  .practice{font-size:15px;flex-wrap:wrap;gap:9px}
+  .practice small{padding-left:9px}
+  .results{grid-template-columns:1fr;gap:11px}
+  .results div,.results div+div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:11px;border-color:light-dark(#deddd6,#323d35)}
+  .results dd{margin:0;font-size:20px}
+  .results dt{font-size:13px}
+  .results div:last-child dt{max-width:9em}
+  .intro2 h1 small{white-space:normal;line-height:1.35}
+  .intro2 p{max-width:29em;text-wrap:pretty}
+}
+@media(max-width:390px){.intro2 h1{font-size:31px}.intro2 h1 small{font-size:15px}}
