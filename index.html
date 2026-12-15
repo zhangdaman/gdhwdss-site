@@ -8,8 +8,8 @@
 <meta property="og:title" content="张丹 · AI 产品经理 · 独立开发者">
 <meta property="og:description" content="我喜欢用技术把日常的小乐趣做成产品。你可以在这里试试 Toevibe、Luyan 和 Petrelic，或找我聊聊你想做的东西。">
 <meta property="og:image" content="https://gdhwdss.com/web/cover.jpg">
-<meta name="theme-color" content="#fffefa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#2041d8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#142783" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/webp" href="web/zhang-dan.webp">
 <link rel="canonical" href="https://gdhwdss.com/">
 <meta property="og:url" content="https://gdhwdss.com/">
@@ -20,9 +20,8 @@
 <link rel="stylesheet" href="web/site.css?v=481922a878">
 <link rel="stylesheet" href="web/gallery.css?v=04d27d96be">
 <link rel="stylesheet" href="web/bead-picker.css?v=1d4e9d1a57">
-
-</head>
-<body>
+<link rel="stylesheet" href="web/story.css?v=b6eb0baf96">
+<link rel="stylesheet" href="web/post.css?v=e88801ba78"></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4.5-1L19 8.5 15.5 5 5 15.5zM13.5 7l3.5 3.5"/></symbol>
 <symbol id="i-ui" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 8h18M7 12h4v5H7zM14 12h4M14 15h3"/></symbol>
@@ -44,42 +43,123 @@
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 <symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></symbol>
 </svg>
-
 <header class="nav" id="nav">
-<a class="logo" href="#top"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><b>Dan Zhang</b></a>
-<nav class="links" id="links"><a href="#work"><span class="z">作品体验</span><span class="e">Try my work</span></a><a href="#ai"><span class="z">AI 案例</span><span class="e">AI work</span></a><a href="#services"><span class="z">开发手记</span><span class="e">Notes</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav>
-<a class="jump-ai" href="#ai"><span class="z">AI 案例</span><span class="e">AI work</span> ↓</a><button class="lang" id="lang" data-attr="aria-label" data-zh="Switch to English" data-en="切换到中文" aria-label="Switch to English"><span>中</span><span>EN</span></button>
+<a href="#top" class="logo"><span class="helios" aria-hidden="true">
+<svg viewBox="0 0 112 112" fill="none">
+<path d="M56 8Q65 -3 72 12Q87 3 89 20Q105 19 100 36Q116 41 105 54Q118 66 101 72Q107 89 90 88Q89 106 74 100Q65 116 55 104Q43 116 37 100Q21 106 20 90Q2 88 10 73Q-6 65 7 54Q-4 39 12 36Q7 19 24 20Q27 3 41 12Q48 -3 56 8Z" fill="#ffdc42" stroke="none" stroke-width="3.6"/>
+<g fill="#171918"><ellipse cx="43" cy="43" rx="4" ry="10"/><ellipse cx="68" cy="43" rx="4" ry="10"/></g>
+<path d="M29 59Q49 102 82 59M25 63l8-8m45 0 9 6" stroke-width="4.5" stroke-linecap="round" stroke="#171918"/></svg>
+</span>Dan Zhang</a>
+<nav class="links" id="links"><a href="#work"><span class="z">作品</span><span class="e">Work</span></a><a href="#notes"><span class="z">开发手记</span><span class="e">Notes</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#life"><span class="z">生活</span><span class="e">Life</span></a><a href="#contact" class="tiny-contact"><span class="z">聊聊合作</span><span class="e">Contact</span></a></nav>
+<button class="lang" id="lang" data-attr="aria-label" data-zh="Switch to English" data-en="切换到中文" aria-label="Switch to English"><span>中</span><span>EN</span></button>
+<a class="reach" href="#contact"><span class="z">聊聊合作</span><span class="e">Get in touch</span><svg aria-hidden="true" class="out down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
 <button class="menu" id="menu" aria-controls="links" aria-expanded="false" data-attr="aria-label" data-zh="打开导航菜单" data-en="Open menu" aria-label="打开导航菜单"><svg class="ic"><use href="#i-menu"/></svg></button>
 </header>
-
 <main id="top">
-<section class="band gallery stage2" id="work"><div class="wrap newhero">
- <div class="welcome"><h1 id="intro"><span class="z">张丹</span><span class="e">Dan Zhang</span><svg class="spark" width="40" height="40" viewBox="0 0 50 50" aria-hidden="true"><path stroke="#ff542b" stroke-width="8" d="M25 1V49M1 25H49M8 8L42 42M42 8L8 42"/></svg></h1>
- <div class="who"><span class="z">AI 产品经理 · 独立开发者</span><span class="e">AI Product Manager · Independent Developer</span></div>
- <p class="bio-short"><span class="z">我喜欢用技术把日常的小乐趣做成产品。<br>如果你也有个想法，我可以和你一起理清需求，写出第一版，再把它上线。</span><span class="e">I build products around the little things that make everyday life fun. If you have an idea, I can help shape it, code the first version and launch it.</span></p>
- <div class="do"><a class="talk" href="#contact"><span class="z">聊聊合作</span><span class="e">Get in touch</span> <span aria-hidden="true">↗</span></a><button id="open-reel" aria-haspopup="dialog" aria-controls="theater"><span class="playico" aria-hidden="true">▶</span><span class="z">看作品短片</span><span class="e">Showreel</span> <span id="timing">00:30</span></button></div>
- </div>
- <nav class="picker" aria-label="访问产品官网" data-attr="aria-label" data-zh="访问产品官网" data-en="Visit product websites">
-   <a id="choose0" class="choose" href="https://toevibe.com/" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="104 54 331 406" class="symbol" aria-hidden="true">
+<div class="blueprint"><section class="opening page">
+<div class="intro">
+<h1><i aria-label="Hi,"><svg class="hey" viewBox="0 0 159 129" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="9.3" stroke-linecap="round" stroke-linejoin="round"><path d="M16 36Q32 27 49 12Q25 71 14 102M90 6Q62 60 55 89C50 111 67 93 79 78M5 81C27 62 77 40 105 41M92 77L113 53C107 68 89 113 128 79M124 24L122 29M143 90Q144 102 125 116"/></svg></i> <span class="z">我是<span class="marked">张丹<svg class="inkline" aria-hidden="true" viewBox="0 0 204 18" preserveAspectRatio="none"><path d="M4 13Q82 -1 201 6M38 16Q110 8 160 11" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/></svg></span></span><span class="e">I’m <span class="marked">Dan<svg class="inkline" aria-hidden="true" viewBox="0 0 204 18" preserveAspectRatio="none"><path d="M4 13Q82 -1 201 6M38 16Q110 8 160 11" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/></svg></span></span><svg class="rays" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5.5" aria-hidden="true"><path d="M6 25Q8 13 13 3m5 27L37 13M25 41q10-5 21-7"/></svg></h1>
+<div class="role"><span class="z">AI 产品经理 <b>／</b> 独立开发者</span><span class="e">AI Product Manager <b>/</b> Independent Developer</span></div>
+<div class="opening-text">
+<p><span class="z">产品设计出身，脑子里的想法一直挺多的。</span><span class="e">I started out in product design. I’ve always had more ideas than I could keep up with.</span></p><p><span class="z">后来开始自己写代码，最大的好处就是，<br class="phonebreak">今天突然冒出来的一个想法，<br class="phonebreak">过几天可能就真的可以拿来玩了。</span><span class="e">My favorite part of learning to code? An idea that popped into my head today might be something I can play with in a few days.</span></p><p><span class="z">当然，最开心的还是发现，<span class="thought">居然真的有人喜欢我做的东西。</span></span><span class="e">And the best part is finding out someone else actually likes what I made.</span></p>
+</div>
+<div class="hero-cta">
+<a class="inkbtn" href="#work"><span class="z">看看我的作品</span><span class="e">See my work</span><svg aria-hidden="true" class="out down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<button id="open-reel" aria-haspopup="dialog" aria-controls="theater"><span class="play-dot"><svg width="12" height="13" viewBox="0 0 12 13" aria-hidden="true"><path d="M2 1 11 6.5 2 12Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg></span><span class="z">播放短片</span><span class="e">Showreel</span> <span id="timing">00:30</span></button>
+</div></div>
+<div class="mail">
+<svg class="airplane" aria-hidden="true" viewBox="0 0 256 146" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 117C45 135 115 132 107 91C100 63 61 88 93 105C120 121 150 93 176 57" stroke-width="2" stroke-dasharray="4 7"/>
+<g transform="rotate(-9 205 44)" stroke="#1a2670" stroke-width="2.5"><path d="M143 15L250 10 184 78 178 44Z" fill="#fffce9"/><path d="M179 46L160 59 170 36 250 10Z" fill="#ffd43e"/><path d="M160 59l19-13" stroke="#1a2670"/></g></svg>
+<div class="papercard">
+<div class="backing"></div>
+<div class="cardface">
+<div class="scene"><img class="sea" fetchpriority="high" alt="张丹，海边" data-attr="alt" data-zh="张丹，海边" data-en="Dan by the sea" width="904" height="904" src="web/dan-seaside.jpg">
 
-  <clipPath id="sock-path"><path d="M120 54 H234 A16 16 0 0 1 250 70 V248 A54 54 0 0 0 304 302 H356 A79 79 0 0 1 356 460 H138 A34 34 0 0 1 104 426 V70 A16 16 0 0 1 120 54 Z"/></clipPath>
-  <g clip-path="url(#sock-path)">
-    <rect width="512" height="512" fill="#ff5227"/>
-    <rect x="344" y="290" width="9" height="180" fill="#f3f2f2"/>
-    <rect x="353" y="290" width="140" height="180" fill="#201e1d"/>
-  </g>
-</svg><b>Toevibe</b><span class="method"><span class="z">把照片印在袜子上</span><span class="e">Custom socks in 3D</span></span><span class="dir" aria-hidden="true">↗</span></a>
-   <a id="choose1" class="choose" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4m4-7v10m4-15v20m4-15v10m4-7v4" stroke="#ff5227" stroke-width="2.6" stroke-linecap="round"/></svg><b>Luyan</b><span class="method"><span class="z">长视频剪成短片</span><span class="e">Video highlights</span></span><span class="dir" aria-hidden="true">↗</span></a>
-   <a id="choose2" class="choose" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><svg class="symbol" viewBox="6 6 50 50" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="#FF6B4B"/><circle cx="42" cy="20" r="11" fill="#FFC93C"/><circle cx="20" cy="42" r="11" fill="#4D9FFF"/><circle cx="41" cy="41" r="12" fill="#3ECF8E"/></svg><b>Petrelic</b><span class="method"><span class="z">照片变拼豆图纸</span><span class="e">Bead patterns</span></span><span class="dir" aria-hidden="true">↗</span></a>
- </nav>
- <div class="exhibit">
-  <div class="preview-switch" role="group" aria-label="切换预览" data-attr="aria-label" data-zh="切换预览" data-en="Switch previews">
-    <span class="preview-label"><span class="z">切换预览</span><span class="e">Preview</span></span>
-    <button type="button" id="preview0" aria-pressed="true" aria-controls="panel0"><span class="z">3D 印花</span><span class="e">3D socks</span></button>
-    <button type="button" id="preview1" aria-pressed="false" aria-controls="panel1"><span class="z">视频切片</span><span class="e">Clips</span></button>
-    <button type="button" id="preview2" aria-pressed="false" aria-controls="panel2"><span class="z">拼豆图纸</span><span class="e">Beads</span></button>
+<canvas id="beadface" width="1840" height="1440" aria-hidden="true"></canvas>
+<svg class="camera-stars" aria-hidden="true" viewBox="0 0 100 110"><g transform="translate(2 28) scale(1.15)"><path fill="currentColor" d="M30 0C33 23 36 26 59 30C36 34 33 37 30 60C26 37 22 34 1 30C23 26 26 23 30 0Z"/></g><g transform="translate(63 0) scale(.53)"><path fill="currentColor" d="M30 0C33 23 36 26 59 30C36 34 33 37 30 60C26 37 22 34 1 30C23 26 26 23 30 0Z"/></g></svg>
+</div>
+<div class="cardbase"><span class="own-caption">Wish you were here!</span><svg class="sign" aria-hidden="true" viewBox="0 0 262 60" stroke="#202523" fill="none" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-4 118 26)">
+    <path d="M31 6C26 18 12 44 13 45M4 19C19 1 58 -3 49 19C43 34 11 45 8 41C5 37 44 33 51 24M63 24C61 16 46 27 47 34C49 42 65 21 64 22C56 42 69 30 76 22L71 35C100 6 74 40 95 30Q104 25 109 20"/>
+    <path d="M109 12Q127 4 152 5C128 22 112 31 101 41Q117 36 153 36M131 28C144 23 167 1 160 4C154 5 140 26 137 33C159 11 143 45 164 25M177 24C174 16 158 24 159 31C160 37 171 28 177 22C168 39 181 32 187 21L183 33C207 6 185 44 209 22C202 13 191 33 199 33Q202 34 214 20C197 80 161 53 197 40Q220 33 229 23"/>
+    </g><path stroke="#f54c29" d="M240 37C232 30 219 11 237 18L241 23C248 7 261 16 240 37Z"/>
+  </svg><svg viewBox="0 0 110 22" class="waves" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"><path d="M2 9Q9 -2 17 6T32 6Q39 -2 47 6T62 6Q69 -2 77 6T92 6Q99 -2 107 6M2 18Q9 7 17 15T32 15Q39 7 47 15T62 15Q69 7 77 15T92 15Q99 7 107 15"/></svg></div></div>
+<button id="choose-stamp" type="button"><img alt="" hidden><svg class="sunstamp" aria-hidden="true" viewBox="0 0 138 172" id="sunprint">
+<defs><pattern id="seaweed" width="4" height="4" patternUnits="userSpaceOnUse"><circle r=".9" cx="1" cy="1" fill="#08153b" opacity=".35"/></pattern>
+<path id="wavy" d="M14 103Q22 97 30 103T46 103 62 103 78 103 94 103 110 103 125 103"/>
+</defs>
+<path fill="#fff9df" stroke="#fff9df" stroke-width="9" stroke-dasharray="6.5 3.5" d="M5 5H133V167H5Z"/>
+<path fill="#ff542d" d="M11 11H127V161H11Z"/>
+<text x="19" y="34" fill="#fff9e6" font-size="17" font-weight="900" font-family="Arial, sans-serif" letter-spacing="-.4">DAN</text>
+<text x="117" y="34" fill="#fff9e6" text-anchor="end" font-size="16" font-weight="700" font-family="Georgia,serif">01</text>
+<path d="M17 41H121" stroke="#fff8db" stroke-width="1.2"/>
+<circle cx="68" cy="89" r="35" fill="#ffdb38"/>
+<g stroke="#151f45" fill="none" stroke-linecap="round" stroke-width="3.5"><path d="M54 86Q68 106 83 85M59 72V78M76 72V78"/></g>
+<path fill="#203ed8" d="M12 99Q22 93 30 99T46 99 62 99 78 99 94 99 110 99 126 99V160H12Z"/>
+<g stroke="#fffadc" stroke-width="2.6" fill="none"><use href="#wavy"/><use href="#wavy" y="9"/><use href="#wavy" y="18"/><use href="#wavy" y="27"/></g>
+<path d="M14 89H126V159H14Z" fill="url(#seaweed)"/>
+<text x="69" y="151" text-anchor="middle" font-size="13" font-weight="700" font-family="monospace" letter-spacing="2" fill="#fffadc">AIR MAIL</text>
+</svg></button>
+<svg class="frank" aria-hidden="true" viewBox="0 0 210 102" stroke="currentColor" stroke-width="2.3" fill="none">
+ <g transform="rotate(-12 157 53)"><circle cx="157" cy="52" r="47"/><circle cx="157" cy="52" r="42" stroke-width="1.1"/><path id="arc" d="M123 55a34 34 0 1 1 68 0" stroke="none"/><text fill="currentColor" stroke="none" font-family="monospace" font-size="10.6" font-weight="bold" letter-spacing="2.1"><textPath href="#arc" startOffset="50%" text-anchor="middle">DAN ZHANG</textPath></text><path d="M119 39h76m-76 24h76" stroke-width="1.4"/><text x="157" y="57" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1">HELLO!</text><path d="M154 78l3-9 3 9 9 0-7 5 2 8-7-5-7 5 2-8-7-5Z" fill="currentColor" stroke="none"/></g>
+<path id="frankline" d="M5 33Q23 15 61 28T124 26"/>
+<use href="#frankline" y="10"/><use href="#frankline" y="20"/><use href="#frankline" y="30"/>
+</svg>
+</div>
+<svg class="lower-arrow" viewBox="0 0 92 58" aria-hidden="true"><path d="M2 4C22 47 31 10 17 15C3 22 25 67 87 44M70 37L88 44 76 56" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg>
+<div class="printtools">
+<button id="flip" aria-pressed="false"><svg viewBox="0 0 20 20" width="17" height="17" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="2.2"/><circle cx="10" cy="4" r="2.2"/><circle cx="16" cy="4" r="2.2"/><circle cx="4" cy="10" r="2.2"/><circle cx="10" cy="10" r="2.2"/><circle cx="16" cy="10" r="2.2"/><circle cx="4" cy="16" r="2.2"/><circle cx="10" cy="16" r="2.2"/><circle cx="16" cy="16" r="2.2"/></svg><span class="z">把我变成拼豆</span><span class="e">Make me out of beads</span></button>
+<button id="use-photo" hidden><span class="z">换照片</span><span class="e">Photo</span></button>
+<button id="get-card" hidden aria-label="保存明信片 / Save postcard" title="保存明信片 / Save postcard"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/></svg></button>
+</div>
+<input type="file" id="local-photo" accept="image/jpeg,image/png,image/webp,image/heic,image/avif" hidden>
+<div class="photo-note" role="status" hidden></div>
+</div>
+</section><svg class="torn" viewBox="0 0 1600 27" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 0H1600V13L1599 16.6L1597 13.9L1595 15.2L1593 13.3L1591 16.0L1589 13.3L1587 15.4L1585 16.4L1583 18.4L1581 21.2L1579 19.8L1577 18.9L1575 20.0L1573 18.8L1571 17.5L1569 16.0L1567 18.0L1565 20.1L1563 21.7L1561 20.2L1559 22.0L1557 22.0L1555 20.5L1553 20.2L1551 19.8L1549 17.4L1547 17.8L1545 17.0L1543 17.4L1541 19.8L1539 20.6L1537 20.1L1535 22.0L1533 22.0L1531 21.9L1529 22.0L1527 19.3L1525 17.3L1523 15.5L1521 17.9L1519 19.0L1517 20.2L1515 19.0L1513 19.0L1511 21.1L1509 18.9L1507 16.8L1505 14.2L1503 14.0L1501 16.0L1499 16.3L1497 15.7L1495 15.7L1493 13.9L1491 16.4L1489 15.6L1487 14.1L1485 13.1L1483 14.9L1481 13.9L1479 16.1L1477 15.2L1475 14.9L1473 12.5L1471 14.8L1469 16.5L1467 16.3L1465 14.2L1463 14.1L1461 13.4L1459 15.3L1457 17.7L1455 19.1L1453 17.9L1451 15.3L1449 17.5L1447 20.0L1445 18.1L1443 18.1L1441 18.0L1439 20.7L1437 18.1L1435 15.6L1433 17.6L1431 18.0L1429 17.7L1427 19.3L1425 19.8L1423 20.9L1421 19.5L1419 17.2L1417 14.5L1415 13.5L1413 14.4L1411 13.7L1409 12.8L1407 13.5L1405 14.6L1403 15.2L1401 14.1L1399 15.9L1397 17.6L1395 19.8L1393 22.0L1391 19.3L1389 20.2L1387 19.4L1385 18.8L1383 18.9L1381 16.9L1379 15.5L1377 18.2L1375 17.2L1373 19.5L1371 20.6L1369 19.5L1367 18.5L1365 19.1L1363 20.2L1361 19.4L1359 16.9L1357 15.0L1355 17.1L1353 18.3L1351 16.2L1349 18.0L1347 18.5L1345 17.5L1343 19.7L1341 17.7L1339 15.4L1337 14.5L1335 15.9L1333 16.1L1331 16.0L1329 18.3L1327 17.7L1325 19.3L1323 16.6L1321 18.2L1319 16.2L1317 17.1L1315 19.0L1313 19.9L1311 20.3L1309 20.6L1307 22.0L1305 21.3L1303 19.8L1301 20.1L1299 20.2L1297 18.0L1295 18.2L1293 18.0L1291 16.1L1289 17.3L1287 18.8L1285 17.9L1283 20.0L1281 22.0L1279 22.0L1277 21.5L1275 20.2L1273 18.1L1271 16.9L1269 19.7L1267 17.2L1265 19.5L1263 20.6L1261 22.0L1259 19.8L1257 20.6L1255 18.9L1253 19.9L1251 21.6L1249 22.0L1247 22.0L1245 22.0L1243 20.5L1241 18.6L1239 20.6L1237 18.1L1235 17.7L1233 17.2L1231 19.3L1229 18.6L1227 19.0L1225 19.0L1223 18.9L1221 18.7L1219 18.6L1217 19.1L1215 18.7L1213 18.3L1211 20.7L1209 22.0L1207 20.6L1205 22.0L1203 19.3L1201 18.4L1199 20.6L1197 18.8L1195 19.7L1193 22.0L1191 22.0L1189 21.8L1187 19.1L1185 18.9L1183 18.7L1181 20.3L1179 19.7L1177 21.4L1175 20.9L1173 21.6L1171 22.0L1169 20.1L1167 22.0L1165 21.7L1163 21.6L1161 22.0L1159 22.0L1157 22.0L1155 20.4L1153 18.8L1151 20.3L1149 20.3L1147 21.2L1145 22.0L1143 22.0L1141 21.0L1139 22.0L1137 21.7L1135 19.9L1133 22.0L1131 22.0L1129 19.9L1127 22.0L1125 22.0L1123 20.7L1121 21.1L1119 22.0L1117 20.1L1115 20.9L1113 19.5L1111 17.5L1109 20.1L1107 22.0L1105 22.0L1103 22.0L1101 21.4L1099 21.0L1097 21.7L1095 22.0L1093 22.0L1091 21.8L1089 22.0L1087 21.5L1085 22.0L1083 22.0L1081 22.0L1079 21.0L1077 20.3L1075 22.0L1073 21.3L1071 22.0L1069 19.7L1067 17.7L1065 16.1L1063 17.1L1061 15.6L1059 16.5L1057 14.1L1055 15.1L1053 16.3L1051 14.9L1049 13.4L1047 12.1L1045 12.0L1043 10.3L1041 8.8L1039 10.5L1037 12.9L1035 11.0L1033 11.1L1031 12.0L1029 14.5L1027 14.9L1025 15.0L1023 16.6L1021 18.2L1019 19.4L1017 20.1L1015 21.8L1013 19.2L1011 20.7L1009 19.2L1007 18.4L1005 17.8L1003 17.9L1001 18.4L999 18.9L997 17.8L995 17.1L993 17.9L991 20.3L989 19.7L987 16.9L985 18.9L983 21.1L981 22.0L979 22.0L977 21.5L975 19.1L973 21.5L971 21.1L969 19.0L967 19.7L965 17.1L963 16.5L961 17.1L959 18.8L957 18.0L955 16.3L953 15.4L951 17.2L949 14.9L947 12.9L945 12.1L943 14.6L941 16.7L939 19.3L937 16.8L935 16.8L933 14.8L931 15.3L929 17.0L927 16.9L925 17.9L923 18.9L921 19.0L919 18.4L917 16.9L915 18.1L913 20.8L911 22.0L909 22.0L907 22.0L905 22.0L903 22.0L901 19.9L899 21.5L897 19.8L895 22.0L893 22.0L891 20.8L889 22.0L887 22.0L885 22.0L883 19.8L881 18.5L879 16.6L877 19.1L875 17.6L873 17.3L871 18.7L869 18.2L867 18.9L865 19.6L863 18.9L861 21.3L859 22.0L857 22.0L855 22.0L853 22.0L851 20.1L849 22.0L847 22.0L845 19.8L843 19.0L841 17.3L839 15.2L837 15.7L835 15.3L833 13.2L831 13.1L829 14.2L827 12.2L825 13.0L823 13.9L821 15.8L819 18.6L817 20.7L815 20.0L813 17.6L811 16.7L809 14.9L807 16.8L805 16.1L803 16.4L801 17.7L799 17.5L797 20.3L795 21.2L793 21.7L791 19.8L789 18.4L787 19.4L785 19.1L783 19.5L781 21.7L779 22.0L777 22.0L775 21.3L773 18.8L771 17.6L769 19.9L767 18.4L765 16.3L763 13.9L761 16.7L759 15.0L757 12.7L755 11.9L753 9.3L751 10.6L749 11.7L747 11.2L745 12.5L743 9.8L741 11.5L739 12.3L737 13.7L735 11.7L733 14.2L731 16.9L729 16.8L727 15.8L725 15.9L723 17.1L721 16.8L719 17.1L717 19.6L715 20.8L713 20.2L711 22.0L709 22.0L707 19.3L705 19.3L703 18.2L701 17.1L699 16.3L697 18.2L695 18.8L693 17.4L691 15.0L689 13.0L687 12.3L685 12.6L683 12.6L681 12.2L679 12.3L677 11.2L675 13.8L673 12.2L671 11.5L669 12.4L667 14.3L665 13.7L663 14.5L661 13.1L659 10.4L657 13.0L655 10.6L653 12.0L651 9.4L649 8.3L647 8.4L645 10.6L643 12.3L641 11.2L639 8.4L637 9.8L635 11.2L633 13.6L631 11.6L629 12.5L627 13.2L625 15.3L623 17.2L621 18.7L619 20.7L617 18.4L615 21.1L613 21.7L611 22.0L609 20.0L607 20.1L605 22.0L603 22.0L601 22.0L599 22.0L597 19.3L595 17.1L593 15.7L591 17.8L589 19.0L587 18.6L585 20.9L583 21.0L581 19.0L579 21.5L577 22.0L575 22.0L573 22.0L571 22.0L569 22.0L567 19.9L565 17.2L563 15.9L561 18.4L559 16.1L557 17.5L555 17.7L553 15.7L551 14.0L549 15.3L547 14.6L545 16.8L543 14.3L541 14.7L539 16.6L537 15.2L535 13.9L533 14.4L531 12.6L529 13.4L527 15.7L525 14.7L523 12.9L521 15.0L519 12.5L517 14.5L515 14.0L513 15.7L511 15.0L509 17.6L507 18.5L505 19.0L503 16.6L501 17.1L499 15.6L497 16.8L495 15.7L493 14.2L491 12.2L489 10.8L487 8.7L485 7.5L483 7.7L481 9.7L479 11.3L477 10.5L475 12.9L473 12.0L471 11.6L469 11.9L467 12.4L465 12.4L463 13.3L461 11.6L459 10.0L457 9.1L455 8.7L453 7.4L451 7.7L449 5.3L447 5.0L445 5.0L443 5.6L441 5.0L439 5.9L437 5.7L435 8.0L433 6.0L431 5.5L429 7.0L427 9.5L425 11.2L423 13.4L421 13.1L419 11.5L417 10.2L415 10.9L413 11.8L411 11.4L409 9.7L407 11.8L405 10.8L403 9.3L401 11.2L399 12.8L397 13.7L395 15.4L393 16.0L391 16.7L389 16.1L387 14.3L385 16.7L383 14.5L381 16.0L379 15.0L377 16.4L375 18.6L373 20.2L371 17.6L369 19.6L367 18.1L365 16.8L363 19.5L361 21.5L359 19.6L357 21.5L355 20.2L353 20.9L351 22.0L349 19.6L347 17.8L345 15.7L343 13.7L341 16.0L339 13.4L337 12.4L335 14.3L333 11.6L331 11.4L329 13.3L327 15.6L325 17.4L323 14.9L321 12.3L319 13.7L317 13.4L315 13.4L313 14.4L311 16.1L309 14.9L307 17.4L305 16.3L303 18.4L301 16.0L299 13.4L297 14.0L295 15.4L293 16.1L291 13.7L289 16.1L287 18.5L285 20.7L283 21.9L281 19.1L279 18.8L277 17.1L275 15.5L273 15.4L271 17.4L269 18.2L267 20.9L265 20.1L263 17.8L261 19.5L259 21.6L257 21.6L255 20.1L253 20.9L251 19.5L249 19.0L247 19.5L245 20.7L243 22.0L241 19.8L239 19.2L237 19.3L235 18.2L233 15.8L231 14.4L229 14.1L227 14.8L225 17.5L223 15.8L221 16.2L219 14.6L217 12.5L215 11.3L213 10.9L211 12.8L209 11.8L207 14.3L205 15.9L203 15.3L201 17.4L199 16.2L197 13.4L195 13.2L193 13.9L191 14.9L189 12.2L187 9.5L185 10.5L183 12.9L181 12.9L179 14.4L177 12.5L175 10.5L173 10.3L171 12.9L169 10.8L167 11.0L165 12.0L163 9.3L161 11.1L159 9.3L157 11.2L155 11.8L153 9.2L151 7.6L149 7.2L147 5.0L145 6.3L143 5.9L141 5.0L139 5.0L137 6.0L135 5.6L133 5.8L131 5.0L129 5.0L127 5.0L125 5.0L123 5.0L121 5.0L119 7.5L117 10.2L115 7.6L113 9.8L111 8.6L109 8.8L107 8.9L105 6.6L103 5.7L101 5.2L99 5.5L97 5.8L95 5.0L93 5.1L91 5.0L89 6.1L87 6.6L85 5.0L83 5.0L81 5.0L79 5.0L77 5.0L75 5.0L73 5.3L71 8.0L69 10.1L67 11.6L65 10.8L63 10.9L61 9.9L59 10.4L57 12.1L55 13.6L53 16.1L51 17.6L49 19.2L47 19.0L45 17.5L43 16.8L41 16.9L39 16.8L37 16.8L35 14.0L33 16.7L31 16.1L29 15.1L27 17.0L25 16.4L23 18.0L21 15.8L19 15.9L17 13.4L15 13.4L13 15.1L11 13.8L9 14.6L7 15.9L5 15.4L3 13.6L1 14.8L0 12Z"/></svg></div>
+<dialog id="theater" aria-labelledby="open-reel"><button id="dismiss" aria-label="关闭短片" data-attr="aria-label" data-zh="关闭短片" data-en="Close film" autofocus>×</button><figure class="reel hero-film">
+        <video id="film" controls playsinline preload="none" src="web/showreel.mp4" width="1600" height="900" data-attr="aria-label" data-zh="张丹的作品短片《产品开发作品集》" data-en="Selected work by Dan Zhang" aria-label="张丹的作品短片《产品开发作品集》">
+          <a href="web/showreel.mp4">产品开发作品集 · MP4</a>
+        </video>
+        <div class="film-actions">
+        <button type="button" id="play" class="reel-play" hidden aria-controls="film" data-attr="aria-label" data-zh="播放短片《产品开发作品集》，30 秒" data-en="Play the 30-second showreel" aria-label="播放短片《产品开发作品集》，30 秒">
+          <span class="play-label"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.6Q2 .6 4 1.5L14 7Q15.6 8 14 9L4 14.5Q2 15.4 2 13.4Z" fill="currentColor"/></svg><span class="z">播放短片</span><span class="e">Play film</span><time datetime="PT30S">00:30</time></span>
+        </button>
+        <a href="#contact" id="film-cta" hidden><span class="z">聊聊合作 ↓</span><span class="e">Get in touch ↓</span></a>
+        </div>
+      </figure></dialog>
+<nav class="shortcuts page" aria-label="产品官网 / Product websites">
+<a class="quick" href="https://toevibe.com/" id="choose0" target="_blank" rel="noopener noreferrer"><span class="trinket sockpin"><img src="web/cat-3.webp" alt=""></span><span class="word"><b>Toevibe</b><small>toevibe.com</small></span><span class="what"><span class="z">AI 定制袜子</span><span class="e">Custom socks</span></span> <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="quick" href="https://luyanzhi.com/" id="choose1" target="_blank" rel="noopener noreferrer"><svg class="trinket filmart" aria-hidden="true" viewBox="0 0 94 82" fill="none"><rect x="5" y="10" rx="7" width="84" height="62" fill="#101322" stroke="#fff" stroke-width="4"/><path d="M11 18H85M11 65H85" stroke="#fffbe8" stroke-dasharray="5 4" stroke-width="4"/><path d="M12 24H82V59H12Z" fill="#fb582b"/><path d="M73 24L42 59H58L80 36V24Z" fill="#ff7541"/><path d="M41 31L57 41.5 41 52Z" stroke="#fff" stroke-width="2" stroke-linejoin="round" fill="#fff"/></svg>
+<span class="word"><b>Luyan</b><small>luyanzhi.com</small></span><span class="what"><span class="z">长视频剪短片</span><span class="e">Video highlights</span></span> <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="quick" href="https://trypetrelic.com/" id="choose2" target="_blank" rel="noopener noreferrer"><span class="trinket beadpin"><img src="web/beads.webp" alt=""></span><span class="word"><b>Petrelic</b><small>trypetrelic.com</small></span><span class="what"><span class="z">照片变拼豆</span><span class="e">Bead patterns</span></span> <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a></nav>
+<section class="page showcase" id="work">
+<div class="leadstory">
+  <div class="leadcopy">
+  <div class="kicker"><i>01</i><em></em><span class="z">最近在忙什么？</span><span class="e">What I’m working on</span></div>
+  <h2 class="headline"><span class="z">为了做一个袜子定制网站，<br>我快成了<span class="sketch wool">半个袜子专家<svg class="ink" viewBox="0 0 344 94" fill="none" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 78Q120 66 202 72C263 77 265 90 278 81S266 62 253 73C241 83 271 95 296 72" stroke="#ff5729" stroke-width="4"/>
+<g transform="translate(3 -2) rotate(-28 306 45)" stroke="#182040" stroke-width="3">
+<path d="M292 63 308 5M305 63 331 10" stroke-width="5"/>
+<g fill="#ffdf48"><circle cx="308" cy="6" r="4.5"/><circle cx="332" cy="8" r="4.5"/></g>
+<circle cx="305" cy="51" r="31.5" fill="#ff5829"/>
+<path d="M279 33Q310 27 334 62M275 41Q309 38 328 71M275 50Q295 43 321 77M278 59Q298 56 313 81M283 71Q292 65 303 82M290 32Q300 24 316 23M304 37Q314 29 325 28M313 42Q320 36 331 35M321 47Q326 43 334 44" stroke="#192047" stroke-width="2.4"/>
+</g></svg>
+</span>。</span><span class="e">Making a website turned me into a bit of <span class="sketch wool">a sock nerd<svg class="ink" viewBox="0 0 344 94" fill="none" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 78Q120 66 202 72C263 77 265 90 278 81S266 62 253 73C241 83 271 95 296 72" stroke="#ff5729" stroke-width="4"/>
+<g transform="translate(3 -2) rotate(-28 306 45)" stroke="#182040" stroke-width="3">
+<path d="M292 63 308 5M305 63 331 10" stroke-width="5"/>
+<g fill="#ffdf48"><circle cx="308" cy="6" r="4.5"/><circle cx="332" cy="8" r="4.5"/></g>
+<circle cx="305" cy="51" r="31.5" fill="#ff5829"/>
+<path d="M279 33Q310 27 334 62M275 41Q309 38 328 71M275 50Q295 43 321 77M278 59Q298 56 313 81M283 71Q292 65 303 82M290 32Q300 24 316 23M304 37Q314 29 325 28M313 42Q320 36 331 35M321 47Q326 43 334 44" stroke="#192047" stroke-width="2.4"/>
+</g></svg>
+</span>.</span></h2>
+  <div class="prose opening-story">
+  <p><span class="z">最近在做一个面向海外用户的袜子定制网站，叫 Toevibe。</span><span class="e">I’ve been building Toevibe, a custom sock website for customers overseas.</span></p><p><span class="z">我希望大家只需要上传一个 Logo，说说自己想要什么样的袜子，剩下的设计工作就可以交给 AI。满意之后，直接下单生产。</span><span class="e">I wanted people to be able to upload a logo, describe the socks they had in mind and let AI handle the design. Once they liked it, they could place an order.</span></p><p><span class="z">听起来好像还挺简单的。</span><span class="e">Sounds simple enough, right?</span></p>
+  </div></div>
+  <div class="prose leadmore">
+  <p><span class="z">实际上，光是让 AI <a class="note-jump" href="#ai">搞明白用户到底想要什么</a>，我就来来回回改了好几轮。</span><span class="e">It took several rounds of changes just to get the AI to <a class="note-jump" href="#ai">understand what people were asking for</a>.</span></p><p><span class="z">好不容易画出来一双挺好看的袜子，拿去跟工厂沟通，又发现有些地方根本织不出来。</span><span class="e">Then I’d finally get a design I liked, send it to the factory, and find out parts of it couldn’t be knitted.</span></p><p><span class="z">于是我又开始研究袜子的针数、纱线、提花、印花、颜色限制……以前买袜子的时候，哪想过这些。</span><span class="e">So I started learning about needle counts, yarn, jacquard, printing and color limits. None of that used to cross my mind when I bought socks.</span></p><p><span class="z"><strong>网站和后台都是我一个人开发的</strong>。上线后，我自己试着投了 Meta 广告，陆陆续续有了海外用户和真实的订单。</span><span class="e">I built the website and the back office myself. After launch, I ran ads on Meta. People overseas started visiting, and orders began coming in.</span></p><p><span class="z">想到在世界的另一个地方，有人用我做的网站定制了袜子，我就觉得这件事特别有意思。</span><span class="e">Somewhere on the other side of the world, someone designed a pair of socks using a site I made. I still get a kick out of that.</span></p><p><span class="z">最近还在和工厂一起琢磨，怎么让大家拿到手的袜子，和当初选中的设计再像一点。</span><span class="e">These days I’m working with the factory to get the finished socks even closer to the designs people choose.</span></p>
+  <a class="paperlink" href="https://toevibe.com/"  target="_blank" rel="noopener noreferrer"><span class="z">去 Toevibe 定制一双</span><span class="e">Create a pair on Toevibe</span> <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
   </div>
-  <div class="demo" role="region" id="panel0" aria-labelledby="choose0"><section id="studio" aria-labelledby="try-heading" style="--studio-color:#e7eeea">
+  <div class="playground"><div class="sticky-demo"><div class="demo" role="region" id="panel0" aria-labelledby="choose0"><section id="studio" aria-labelledby="try-heading" style="--studio-color:#e7eeea">
         <div class="studiohead">
           <h2 id="try-heading"><span class="z"><a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe<span class="site-to" aria-hidden="true">↗</span></a> <small>3D 预览</small></span><span class="e"><a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe<span class="site-to" aria-hidden="true">↗</span></a> <small>3D preview</small></span></h2>
           <button type="button" id="rotate" aria-controls="spin-hit" hidden>
@@ -118,8 +198,30 @@
           <a aria-describedby="local-status" href="https://toevibe.com/customize" target="_blank" rel="noopener noreferrer"><span class="z">去定制</span><span class="e">Toevibe</span><svg class="ic"><use href="#i-arr"/></svg></a>
         </div>
         <p class="scope" id="local-status" role="status"><span class="z">照片不上传。去定制时请重新选图。</span><span class="e">Your photo stays on this device. Select it again on Toevibe.</span></p>
-      </section></div>
-  <section class="demo altfilm" id="panel1" aria-labelledby="choose1" hidden><header><h2><a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer">Luyan<span class="site-to" aria-hidden="true">↗</span></a></h2><span><span class="z">作品短片演示 · 45 秒</span><span class="e">Demo · 45s portfolio film</span></span></header>
+      </section></div></div></div>
+</div></section>
+<section class="sideprojects page">
+<div class="kicker"><i>02</i><em></em><span class="z">其他作品</span><span class="e">Side projects</span></div>
+<div class="sideintro"><h2 class="ch"><span class="z">还有一些<span class="sketch idea">其他的想法<svg class="ink" aria-hidden="true" viewBox="0 0 103 104" fill="none" stroke="#182040" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <g transform="rotate(19 51 56)"><path d="M41 74C39 56 28 58 28 39C28 9 76 8 76 39C76 57 64 58 62 74Z" fill="#ffde40"/>
+ <path d="M45 73 41 44Q51 57 63 42L56 73" stroke-width="3"/><path d="M41 71 62 69 60 85Q52 98 43 86Z" fill="#fff9ed"/><path d="m42 77 19-3m-18 9 17-3m-15 8 13-2"/>
+ <path stroke="#fff9ed" stroke-width="5" d="M36 39Q36 31 44 28"/></g>
+ <path stroke="#ff562a" stroke-width="5" d="m28 19-6-7M56 9l1-6M84 18l7-7M9 50l8-1M92 48l7 1"/>
+</svg>
+</span>。</span><span class="e">A couple <span class="sketch idea">more ideas<svg class="ink" aria-hidden="true" viewBox="0 0 103 104" fill="none" stroke="#182040" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <g transform="rotate(19 51 56)"><path d="M41 74C39 56 28 58 28 39C28 9 76 8 76 39C76 57 64 58 62 74Z" fill="#ffde40"/>
+ <path d="M45 73 41 44Q51 57 63 42L56 73" stroke-width="3"/><path d="M41 71 62 69 60 85Q52 98 43 86Z" fill="#fff9ed"/><path d="m42 77 19-3m-18 9 17-3m-15 8 13-2"/>
+ <path stroke="#fff9ed" stroke-width="5" d="M36 39Q36 31 44 28"/></g>
+ <path stroke="#ff562a" stroke-width="5" d="m28 19-6-7M56 9l1-6M84 18l7-7M9 50l8-1M92 48l7 1"/>
+</svg>
+</span>.</span></h2>
+<p><span class="z">有些是自己平时会遇到的问题，有些纯粹是觉得好玩。<br>既然能做，就做出来试试。</span><span class="e">Some solve a problem I kept running into. Others just sounded fun. Either way, I wanted to try building them.</span></p></div>
+<div class="pair-work">
+<article><div class="projecttext">
+<a class="pname" href="https://luyanzhi.com/"  target="_blank" rel="noopener noreferrer"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4m4-7v10m4-15v20m4-15v10m4-7v4" stroke="#ff5227" stroke-width="2.6" stroke-linecap="round"/></svg>Luyan <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<h3><span class="z">那句话说得特别好，等等，在哪儿来着？</span><span class="e">Wait, where was that great line?</span></h3>
+<div class="prose"><p><span class="z">有时候看完一两个小时的访谈，真正想分享给朋友的，可能就那么一两分钟。等我想回去找的时候，已经完全不记得在哪儿了。</span><span class="e">After a two-hour interview I usually want to send a friend just a minute or two. When I go back, I can never find it.</span></p><p><span class="z">所以做了 Luyan。</span><span class="e">So I made Luyan.</span></p><p><span class="z">把一段长视频交给它，让 AI 帮忙找出值得分享的片段。看看文字，点一下就能回到视频里的那个位置，选好之后再剪成一条竖屏短视频。</span><span class="e">Give it a long video and AI will pick out moments worth sharing. Read the transcript, click a line to go there, then turn the bit you like into a vertical clip.</span></p><p><span class="z">省去了拖着进度条来来回回找的过程。</span><span class="e">No more scrubbing back and forth.</span></p></div>
+</div><section class="demo altfilm" id="panel1" aria-labelledby="choose1"><header><h2><a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer">Luyan<span class="site-to" aria-hidden="true">↗</span></a></h2><span><span class="z">作品短片演示 · 45 秒</span><span class="e">Demo · 45s portfolio film</span></span></header>
    <h3><span class="z">点一句字幕，回到视频里的那一刻</span><span class="e">Pick a line to find the moment</span></h3>
    <div class="cutroom">
      <div class="cut-display">
@@ -138,8 +240,12 @@
      </div>
    </div>
    <div class="cut-end"><p><span class="z">先选中想分享的那句话，再看它剪成竖屏是什么样。</span><span class="e">Pick a line in my film, then see how it looks as a vertical clip.</span></p><a class="visit" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><span class="z">试试 Luyan</span><span class="e">Try Luyan</span> ↗</a></div>
-  </section>
-  <section class="demo altbeads" id="panel2" aria-labelledby="choose2" hidden><header><h2><a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer">Petrelic<span class="site-to" aria-hidden="true">↗</span></a></h2><span><span class="z">10 种颜色 · 1,348 颗</span><span class="e">10 colors · 1,348 beads</span></span></header>
+  </section></article>
+<article><div class="projecttext">
+<a class="pname" href="https://trypetrelic.com/"  target="_blank" rel="noopener noreferrer"><svg class="symbol" viewBox="6 6 50 50" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="#FF6B4B"/><circle cx="42" cy="20" r="11" fill="#FFC93C"/><circle cx="20" cy="42" r="11" fill="#4D9FFF"/><circle cx="41" cy="41" r="12" fill="#3ECF8E"/></svg>Petrelic <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<h3><span class="z">想把自己喜欢的照片拼出来。</span><span class="e">I wanted to make a photo out of beads.</span></h3>
+<div class="prose"><p><span class="z">把一张照片变成像素图，好像就可以开始拼豆了。</span><span class="e">I figured turning a photo into pixel art was enough to start a bead project.</span></p><p><span class="z">然后发现，还有几个很实际的问题。这是什么色号？每种颜色要买多少颗？拼完大概有多大？</span><span class="e">Then came the practical questions. What shade is that? How many beads do I need in each color? How big will it be?</span></p><p><span class="z">于是有了 Petrelic。上传一张喜欢的照片，生成拼豆图纸，再照着色号和每种颜色的用量去买材料就好了。</span><span class="e">That’s how Petrelic started. Upload a photo you love and get a pattern, the color codes and a shopping list with counts for each shade.</span></p><p><span class="z">我还挺喜欢一张照片慢慢变成一颗颗小豆子的过程。</span><span class="e">I love watching a photo turn into hundreds of little beads.</span></p></div>
+</div><section class="demo altbeads" id="panel2" aria-labelledby="choose2"><header><h2><a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer">Petrelic<span class="site-to" aria-hidden="true">↗</span></a></h2><span><span class="z">10 种颜色 · 1,348 颗</span><span class="e">10 colors · 1,348 beads</span></span></header>
    <figure class="frame gridart">
         <div class="prints">
           <img loading="lazy" src="web/photo.webp" alt="原照" data-attr="alt" data-zh="原照" data-en="Source photo" hidden />
@@ -154,36 +260,28 @@
       </figure>
    <div id="bead-picker"></div>
    <div class="kit-end"><p><span class="z">也可以点图纸查色号。</span><span class="e">Tap the chart to look up a color.</span></p><a class="visit" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><span class="z">用照片做图纸</span><span class="e">Make a pattern</span> ↗</a></div>
-  </section>
- </div>
- <nav class="destinations" aria-label="产品官网直达" data-attr="aria-label" data-zh="产品官网直达" data-en="Visit the product websites">
-    <a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer" aria-label="Toevibe · toevibe.com">toevibe.com<svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></a>
-    <a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer" aria-label="Luyan · luyanzhi.com">luyanzhi.com<svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></a>
-    <a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer" aria-label="Petrelic · trypetrelic.com">trypetrelic.com<svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></a>
-  </nav>
-</div>
-<dialog id="theater" aria-labelledby="open-reel"><button id="dismiss" aria-label="关闭短片" data-attr="aria-label" data-zh="关闭短片" data-en="Close film" autofocus>×</button><figure class="reel hero-film">
-        <video id="film" controls playsinline preload="none" src="web/showreel.mp4" width="1600" height="900" data-attr="aria-label" data-zh="张丹的作品短片《产品开发作品集》" data-en="Selected work by Dan Zhang" aria-label="张丹的作品短片《产品开发作品集》">
-          <a href="web/showreel.mp4">产品开发作品集 · MP4</a>
-        </video>
-        <div class="film-actions">
-        <button type="button" id="play" class="reel-play" hidden aria-controls="film" data-attr="aria-label" data-zh="播放短片《产品开发作品集》，30 秒" data-en="Play the 30-second showreel" aria-label="播放短片《产品开发作品集》，30 秒">
-          <span class="play-label"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.6Q2 .6 4 1.5L14 7Q15.6 8 14 9L4 14.5Q2 15.4 2 13.4Z" fill="currentColor"/></svg><span class="z">播放短片</span><span class="e">Play film</span><time datetime="PT30S">00:30</time></span>
-        </button>
-        <a href="#contact" id="film-cta" hidden><span class="z">聊聊合作 ↗</span><span class="e">Get in touch ↗</span></a>
-        </div>
-      </figure></dialog>
-</section>
-<section class="band" id="ai" aria-labelledby="ai-heading">
-  <div class="wrap">
-    <h2 class="h2" id="ai-heading"><span class="z">我做 AI 产品时遇到的几个问题</span><span class="e">A few puzzles from my AI projects</span></h2>
-    <div class="ai-examples">
-      <article>
-        <div class="practice"><span class="z">意图分析</span><span class="e">Intent analysis</span><small>Toevibe</small></div>
-        <h3><span class="z">滑雪袜上的雪山</span><span class="e">Mountains on a pair of ski socks</span></h3>
-        <p><span class="z">有一次测试 Toevibe，我问了句“有没有保暖的滑雪袜？”结果 AI 在袜子上画了座雪山，还画了个滑雪的人。</span><span class="e">“Do you have warm socks for skiing?” When I tried that in Toevibe, the model drew a mountain on the socks, complete with a skier.</span></p>
-        <p><span class="z">后来我把用途和图案分开处理。“滑雪”和“保暖”用来选袜子。等用户说“想在袜口加座雪山”，我才把雪山写进生图的提示词里。</span><span class="e">I changed how Toevibe reads the request. Warmth and skiing help narrow down the type of sock. “Put a mountain on the cuff” goes into the image prompt.</span></p>
-      <div class="case-sample" id="intent-example">
+  </section></article>
+</div></section>
+<section class="page journal" id="notes">
+<div class="kicker" id="services"><i>03</i><em></em><span class="z">开发手记</span><span class="e">Development notes</span></div>
+<div class="sideintro"><h2 class="ch"><span class="z">做产品时<span class="sketch pencil">遇到的一些事<svg class="ink" aria-hidden="true" viewBox="0 0 272 88" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M4 75Q81 68 140 71Q190 73 178 77Q162 78 123 81Q175 80 209 81" stroke="#2146e6" stroke-width="3.5"/>
+ <g transform="rotate(-4 242 52)" stroke="#182040" stroke-width="3">
+ <path d="M211 76 220 54 251 10Q256 4 268 18L235 65Z" fill="#ffd83d"/>
+ <path d="M211 76 220 54 235 65Z" fill="#fff9ed"/><path d="m211 76 4-9 5 5Z" fill="#172141"/>
+ <path d="M245 19 250 11Q253 4 263 10Q272 16 267 21L261 29Z" fill="#ff572e"/><path d="m242 24 16 10M226 58 246 28" stroke-width="2.5"/></g>
+</svg>
+</span>。</span><span class="e">Things I didn’t <span class="sketch pencil">see coming<svg class="ink" aria-hidden="true" viewBox="0 0 272 88" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M4 75Q81 68 140 71Q190 73 178 77Q162 78 123 81Q175 80 209 81" stroke="#2146e6" stroke-width="3.5"/>
+ <g transform="rotate(-4 242 52)" stroke="#182040" stroke-width="3">
+ <path d="M211 76 220 54 251 10Q256 4 268 18L235 65Z" fill="#ffd83d"/>
+ <path d="M211 76 220 54 235 65Z" fill="#fff9ed"/><path d="m211 76 4-9 5 5Z" fill="#172141"/>
+ <path d="M245 19 250 11Q253 4 263 10Q272 16 267 21L261 29Z" fill="#ff572e"/><path d="m242 24 16 10M226 58 246 28" stroke-width="2.5"/></g>
+</svg>
+</span>.</span></h2><p><span class="z">有些问题，自己没动手做之前，真的想不到。</span><span class="e">Some things only show up once you start building.</span></p></div>
+<div class="notes-list"><details class="entry" id="ai" open>
+    <summary><span class="kind"><i>01</i><span class="z">意图分析</span><span class="e">Understanding intent</span></span><strong><span class="z">我问 AI 有没有保暖的滑雪袜，它给我画了座雪山。</span><span class="e">I asked for warm ski socks. AI drew a mountain.</span></strong><span class="plus" aria-hidden="true"></span></summary>
+    <div class="paper"><div class="prose"><p><span class="z">真的，还顺便画了一个正在滑雪的人。</span><span class="e">It even drew a skier.</span></p><p><span class="z">这是我在测试 Toevibe 的时候遇到的一个问题。用户说想要一双滑雪袜，可能只是想要一双适合滑雪时穿的袜子，跟袜子上要不要有雪山，其实是两回事。</span><span class="e">This happened while I was testing Toevibe. Most of the time, someone asking about ski socks just wants socks they can ski in. Mountains on the cuff are a separate question.</span></p><p><span class="z">后来我把用户的需求拆开来处理。哪些是在描述袜子的用途，哪些是在选择产品，哪些才是想让 AI 画出来的内容。</span><span class="e">I separated how the socks will be used from which product someone wants and what the design should look like.</span></p><p><span class="z">还有些时候，用户只是想问问价格，根本没打算开始设计。让 AI 学会什么时候应该动手，什么时候应该先问一句，花了我不少时间。</span><span class="e">Sometimes people just want a price. Teaching the AI when to start drawing and when to ask a question took a while.</span></p></div><div class="sample"><div class="case-sample" id="intent-example">
   <div class="case-tag"><span class="z">意图分析示例 · 点一句试试</span><span class="e">Intent example · Choose a request</span></div>
   <div class="requests" role="group" data-attr="aria-label" data-zh="选择一句话" data-en="Select a request" aria-label="选择一句话">
    <button aria-pressed="true" aria-controls="meaning0"><span class="z">有没有保暖的滑雪袜？</span><span class="e">Do you have warm socks for skiing?</span></button>
@@ -201,14 +299,9 @@
    <div id="meaning0"><strong><span class="z">先选袜子</span><span class="e">Find the right socks</span></strong><p><span class="z">滑雪是用途，保暖是要求。图案先不动。</span><span class="e">Skiing is the activity. Warmth is the requirement. Keep the print as is.</span></p></div>
    <div id="meaning1" hidden><strong><span class="z">只改袜口</span><span class="e">Change only the cuff</span></strong><p><span class="z">雪山是图案。把它放在袜口，袜身和配色都保留。</span><span class="e">Place the mountain on the cuff. Keep the body and colors unchanged.</span></p></div>
   </div>
- </div>
-      </article>
-      <article>
-        <div class="practice"><span class="z">AI 生图与改图</span><span class="e">Image generation and editing</span><small>Toevibe</small></div>
-        <h3><span class="z">只想换个底色，猫也跟着变了</span><span class="e">A new background, a different cat</span></h3>
-        <p><span class="z">自家的猫，额头上的花纹稍微变一点，主人一眼就能看出来。所以，选好一版再说“底色换成深绿”，我就让 AI 对照原图，只改底色。</span><span class="e">You can tell when even one stripe on your cat’s forehead changes. If you pick a design and ask for a dark green background, I give the model that version as a reference and ask it to change just the background.</span></p>
-        <p><span class="z">第一张图怎么画，还得看袜子怎么做。印花能保留毛色的深浅。换成提花，就得用几种颜色的纱线把猫的花纹织出来。</span><span class="e">I also take the manufacturing process into account when generating the first image. A print can show subtle shading in the fur. In a knitted pattern, a handful of yarn colors have to do the job.</span></p>
-      <div class="case-sample" id="keep-cat">
+ </div></div></div></details><details class="entry" id="generation" >
+    <summary><span class="kind"><i>02</i><span class="z">AI 生图</span><span class="e">Image generation</span></span><strong><span class="z">我只是想换个颜色，怎么连猫都换了？</span><span class="e">I only asked for a new color. Where did my cat go?</span></strong><span class="plus" aria-hidden="true"></span></summary>
+    <div class="paper"><div class="prose"><p><span class="z">如果是你自己养的猫，哪怕额头上的花纹变了一点，你应该也能一眼认出来。</span><span class="e">If it’s your cat, you notice when even one stripe on the forehead changes.</span></p><p><span class="z">但 AI 有时候就很喜欢自由发挥。</span><span class="e">AI sometimes takes a little too much creative license.</span></p><p><span class="z">用户好不容易挑中了一版设计，想把袜子的底色从米白换成深绿，结果重新生成之后，猫变了，排版也变了。</span><span class="e">A customer finally picks a design, asks for dark green instead of cream, and gets a different cat in a different layout.</span></p><p><span class="z">后来我在做多轮修改的时候，会让 AI 尽可能沿用用户已经确认的设计。人家说了只改底色，那就只改底色。</span><span class="e">Now I pass the design they approved back in as a reference as they make edits. They asked for a new background, so that’s all we should change.</span></p><p><span class="z">这件事听起来很理所当然，做起来还挺费劲的。</span><span class="e">It sounds obvious. Getting it to work took some doing.</span></p></div><div class="sample"><div class="case-sample" id="keep-cat">
   <div class="case-tag"><span class="z">换色示意 · 同一张照片</span><span class="e">Color example · One source photo</span></div>
   <div class="cat-line">
    <figure><img src="web/original.webp" loading="lazy" alt="原照" data-attr="alt" data-zh="原照" data-en="Source photo"><figcaption><span class="z">原照</span><span class="e">Photo</span></figcaption></figure>
@@ -216,36 +309,9 @@
    <figure><img src="web/cat-3.webp" loading="lazy" alt="深绿底" data-attr="alt" data-zh="深绿底" data-en="Green"><figcaption><span class="z">深绿</span><span class="e">Green</span></figcaption></figure>
   </div>
   <a href="#work" class="under" data-choose="0"><span class="z">用自己的照片试试</span><span class="e">Try your own photo</span> ↑</a>
- </div>
-      </article>
-    </div>
-    <article class="enterprise" id="assistant-work">
-      <div>
-        <div class="practice"><span class="z">投放助手的设计与评测</span><span class="e">Building and testing ad tools</span><small><span class="z">广告投放</span><span class="e">Advertising</span></small></div>
-        <h3><span class="z">“那昨天呢？”</span><span class="e">“What about yesterday?”</span></h3>
-        <p><span class="z">同事查完今天的广告花费，顺口问了句“那昨天呢？”助手得记住上次查的是哪个账户、哪项数据，这回只换个日期。</span><span class="e">A teammate checks what an ad account spent today, then asks “What about yesterday?” The assistant should keep the same account and metric and go back one day.</span></p>
-        <p><span class="z">做投放管家和审核诊断时，我把同事们常问的问题整理成了 4 大类、23 种需求，再逐个理清哪些信息可以沿用，什么时候要多问一句。</span><span class="e">I led product design for our campaign assistant and ad review tool. I grouped my teammates’ questions into 23 tasks across four categories. For each one I worked out which details the assistant could reuse and when it needed to ask a follow-up question.</span></p>
-        <p><span class="z">每两周，我们都会把答错的问题翻出来，看看是助手没听懂，还是听懂了却查错了数据。改完再测一遍。六轮下来，攒了 1,500 多条测试用例。</span><span class="e">Every two weeks we’d look at the answers the assistant got wrong. Sometimes it misunderstood the request. Other times it understood but pulled the wrong data. We ran the same questions again after each fix. Over six releases we collected more than 1,500 test cases.</span></p>
-      </div>
-      <dl class="results">
-        <div><dt><span class="z">意图识别准确率</span><span class="e">Intent accuracy</span></dt><dd>75% <i>→</i> 92%</dd></div>
-        <div><dt><span class="z">回答采纳率</span><span class="e">Answer adoption</span></dt><dd>60% <i>→</i> <span class="z">近 90%</span><span class="e">nearly 90%</span></dd></div>
-        <div><dt><span class="z">复盘报告撰写耗时</span><span class="e">Time to draft a campaign report</span></dt><dd><span class="z">半天</span><span class="e">Half a day</span> <i>→</i> <span class="z">5 分钟</span><span class="e">5 min</span></dd></div>
-      </dl>
-    </article>
-  </div>
-</section>
-<section class="band" id="services"><div class="wrap">
-  <div class="heading"><h2 class="h2"><span class="z">开发手记</span><span class="e">Development notes</span></h2><small>01 — 03</small></div>
-  <article class="feature">
-    <div class="feature-body">
-      <div class="slug"><b>01</b> Toevibe <span class="z">/ 近期项目</span><span class="e">/ In focus</span></div>
-      <h3><span class="z">把袜子转到背面，<br>猫脸只剩一半</span><span class="e">Half a cat on the back of a sock</span></h3>
-      <p><span class="z">我用 WebGL 做了个能转动的袜子预览。第一版从正面看挺好，转到背面才发现，后跟那块拼色正好挡住了半张猫脸。</span><span class="e">I built a rotating sock preview in WebGL. The first version looked fine from the front. Then I turned it around and saw the heel panel covering half the cat’s face.</span></p>
-      <p><span class="z">后来我改了图案的排法。现在排到后跟附近，放不下一张完整猫脸的位置就留空。</span><span class="e">I changed how the pattern repeats. The code now checks whether each cat fits next to the heel and skips that spot if it doesn’t.</span></p>
-      <a class="under" href="#work" data-choose="0"><span class="z">换张照片试试</span><span class="e">Try your own photo</span> ↑</a>
-    </div>
-    <figure class="proof">
+ </div></div></div></details><details class="entry" id="heel" >
+    <summary><span class="kind"><i>03</i><span class="z">3D 与生产</span><span class="e">3D and production</span></span><strong><span class="z">袜子转到背面，猫脸只剩一半了。</span><span class="e">I turned the sock around and found half a cat.</span></strong><span class="plus" aria-hidden="true"></span></summary>
+    <div class="paper"><div class="prose"><p><span class="z">平面图看着挺好看的。</span><span class="e">The flat artwork looked great.</span></p><p><span class="z">直到我把它套在一个可以旋转的 3D 袜子模型上，才发现袜跟的拼色刚好挡住了半张猫脸。还有一些猫，到了脚踝的位置就被拉长了。</span><span class="e">Then I wrapped it around a 3D sock and turned it around. The contrast heel had cut through a cat’s face. The cats near the ankle had stretched, too.</span></p><p><span class="z">后来我又去调整模型、图案的排布和印花区域，尽量让每一只猫都能完整地出现在合适的位置。</span><span class="e">I changed the model, the spacing and the printable area so the cats would stay in one piece.</span></p><p><span class="z">现在看到一双满版印花的袜子，我可能会下意识地先看看它的后跟。</span><span class="e">These days the heel is the first place I look on a pair of printed socks.</span></p></div><div class="sample"><figure class="proof">
       <div class="split" style="--x:67%">
         <img width="785" height="426" src="web/after.webp" loading="lazy" alt="" />
         <img width="785" height="426" src="web/before.webp" loading="lazy" alt="" />
@@ -255,41 +321,177 @@
         <input type="range" id="reveal" min="0" max="100" value="67" aria-label="调整前画面占比" data-attr="aria-label" data-zh="调整前画面占比" data-en="Percentage showing the original print">
       </div>
       <figcaption><span class="z">左右拖动，比较后跟的印花</span><span class="e">Drag to compare the print at the heel</span></figcaption>
-    </figure>
-  </article>
-  <div class="twins more-notes">
-    <article>
+    </figure></div></div></details><details class="entry" id="assistant-work" >
+    <summary><span class="kind"><i>04</i><span class="z">AI 投放助手</span><span class="e">An AI assistant for ads</span></span><strong><span class="z">「那昨天呢？」</span><span class="e">“What about yesterday?”</span></strong><span class="plus" aria-hidden="true"></span></summary>
+    <div class="paper"><div class="prose"><p><span class="z">之前做广告投放助手的时候，有一类问题让我印象挺深的。用户问完今天的广告消耗，接着就问了一句，「那昨天呢？」</span><span class="e">When I worked on an assistant for ad teams, one type of question stuck with me. Someone would check today’s ad spend and follow up with “What about yesterday?”</span></p><p><span class="z">就这么四个字，AI 得知道刚刚聊的是哪个广告账户、哪项数据、什么时间范围，还得明白现在只需要把日期换成昨天。</span><span class="e">Three little words. The assistant had to remember the account and the metric, and realize only the date had changed.</span></p><p><span class="z">为了弄清楚大家平时到底是怎么工作的，我找了 30 多位投放同事和主管聊了聊，也翻了 2,000 多条工单。</span><span class="e">I spoke with over 30 ad specialists and managers and went through more than 2,000 support tickets to understand their day.</span></p><p><span class="z">后来整理出了 4 大类、23 种需求，和团队一起做了六轮迭代，攒下了 1,500 多条测试用例。</span><span class="e">I grouped 23 needs into four categories. Over six iterations, our team collected more than 1,500 test cases.</span></p><p><span class="z">有时候觉得，做 AI 产品还挺像研究人是怎么说话的。</span><span class="e">Sometimes building AI products feels a lot like studying how people talk.</span></p></div><div class="sample"><dl class="results">
+        <div><dt><span class="z">意图识别准确率</span><span class="e">Intent accuracy</span></dt><dd>75% <i>→</i> 92%</dd></div>
+        <div><dt><span class="z">回答采纳率</span><span class="e">Answer adoption</span></dt><dd>60% <i>→</i> <span class="z">近 90%</span><span class="e">nearly 90%</span></dd></div>
+        <div><dt><span class="z">复盘报告撰写耗时</span><span class="e">Time to draft a campaign report</span></dt><dd><span class="z">半天</span><span class="e">Half a day</span> <i>→</i> <span class="z">5 分钟</span><span class="e">5 min</span></dd></div>
+      </dl></div></div></details></div></section><section class="offscreen" id="about"><div class="page">
+<div class="kicker"><i>04</i><em></em><span class="z">关于我</span><span class="e">About me</span></div>
+<div class="bio-section">
+<div class="byline"><h2><span class="z">有点小聪明，<br>有点小创意，<br>有点小执行。</span><span class="e">A little clever.<br>A little creative.<br>I get things done, too.</span></h2>
+<p><span class="z">审美嘛，我觉得还不错。</span><span class="e">And I like to think I have a pretty good eye.</span></p></div>
+<div class="prose"><p><span class="z">我最早是做产品设计的，后来做了几年产品经理，现在也自己写代码。</span><span class="e">I started out designing products, spent a few years in product management, and now I write code too.</span></p><p><span class="z">一直都挺喜欢学新东西的，尤其是那些学完马上就能拿来用的东西。</span><span class="e">I’ve always liked learning things, especially things I can put to use right away.</span></p><p><span class="z">独立开发对我来说，刚好是一种很适合我的方式。因为我脑子里经常会冒出一些想法，以前可能想想就过去了，现在可以自己动手把它做出来，放到网上，看看有没有人跟我一样觉得它有意思。</span><span class="e">Building independently suits me. I used to have an idea, think about it for a bit and move on. Now I can build it, put it online and see if anyone else finds it as interesting as I do.</span></p><p><span class="z">如果刚好有人愿意用，还告诉我他很喜欢，我真的会开心很久。</span><span class="e">When someone tries something I made and tells me they liked it, it makes my day. More like my week.</span></p><p><span class="z">对我来说，这也是一种很大的自我认同。</span><span class="e">It means a lot to me.</span></p></div>
+</div>
+<div id="life">
+<h2 class="ch"><span class="z">关掉电脑之后</span><span class="e">Away from my desk</span></h2>
 
-      <div class="copybody">
-        <div class="slug"><b>02</b>Luyan</div>
-        <h3><span class="z">记得那句话，想不起在第几分钟</span><span class="e">Finding the line you remember</span></h3>
-        <p><span class="z">听完一场访谈，我常常只想分享其中一小段。所以做 Luyan 时，我把挑片段放在了剪辑前面。先看看哪几段值得回放，选好之后再裁成竖屏、加字幕。</span><span class="e">You remember a great line from an interview, but not where you heard it. I built Luyan to pick out moments worth revisiting. Choose one and it turns into a vertical clip with captions.</span></p>
-        <a class="under" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><span class="z">试用 Luyan</span><span class="e">Try Luyan</span> ↗</a>
-      </div>
-    </article>
-    <article>
+<div class="stamp-sheet" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" class="life-stamp" style="--stamp-tilt:-6deg" viewBox="0 0 268 328" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <mask id="dzDnc-edge" maskUnits="userSpaceOnUse" x="0" y="0" width="268" height="328">
+   <path fill="white" d="M8 8h252v312H8z"/>
+   <path stroke="black" stroke-width="7.8" stroke-dasharray=".01 11.99" stroke-dashoffset="6" d="M8 8h252v312H8z"/>
+  </mask>
+  <pattern id="dzDnc-tone" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)"><circle cx="2" cy="2" r="1.15" fill="#8a2722"/></pattern>
+  <clipPath id="dzDnc-art"><path d="M21 21h226v239H21z"/></clipPath>
+ </defs>
+ <path mask="url(#dzDnc-edge)" fill="#fff9e9" d="M8 8h252v312H8z"/>
+ <g clip-path="url(#dzDnc-art)">
+  <path fill="#ff5029" d="M20 20h228v241H20z"/>
+  <circle cx="133" cy="127" r="82" fill="url(#dzDnc-tone)" opacity=".64"/>
+  <circle cx="130" cy="121" r="81" fill="#ffda43"/>
+  <path fill="#ffb21f" d="M53 145q26 38 66 43 47 7 88-41a81 81 0 0 1-154-2Z"/>
+  <path fill="#18244c" d="M26 258q100-54 224-24v28H26Z"/>
+  <path fill="#2146ed" d="M20 243q136-45 235 10v14H20Z"/>
+  <path fill="#13275a" d="M42 241q36-14 117-11c22 0 39 2 42 4q-76-3-159 7Z"/>
+  <g fill="#fff9e9">
+   <path d="m43 105 3 11 8 3-8 3-3 10-3-10-9-3 9-3ZM200 34l3 12 10 3-10 3-3 11-3-11-10-3 10-3ZM215 180l3 14 11 3-11 3-3 13-3-13-11-3 11-3Z"/>
+   <circle cx="57" cy="38" r="2.4"/><circle cx="42" cy="146" r="2"/><circle cx="227" cy="63" r="2.4"/>
+  </g>
+  <!-- A step on the ball of the left foot, the other leg lifted behind. -->
+  <path fill="#18244c" d="M105 135q7 28-8 49l-13 40 6 4 24-40q14-19 23-40Zm25 7q21 14 48 13c11-1 28-15 38-16l1-7q-25 6-38 6l-19-12Z"/>
+  <path fill="#fff9e9" d="M84 219l10 5-2 8-12 7-3-1q3-15 7-19Zm124-86 12-5q7-3 10-10c2 12-3 19-17 23Z"/>
+  <path stroke="#ff5029" stroke-width="2" d="m83 224 6 4m127-97 3 5"/>
+  <path fill="#18244c" d="M114 94q-27 4-43-3L44 76l-9 1 3-5-6-4q-4-3 3-2l12 4 31 12 31 1ZM125 81q25-12 26-24l7-11q4-8 3 0l-2 5c6-5 8-4 4 2l-5 7q-4 25-29 34Z"/>
+  <path fill="#18244c" d="M117 83c1-7 6-15 15-17l9 4 5 4-4 1q-3 11-12 9l-4 7-11-6Z"/>
+  <path fill="#fff9e9" d="M109 68c0-10 15-15 20-5 7-4 14 1 13 6l-11 2q1 10-10 10l-6-5q-8 0-6-8Z"/>
+  <path fill="#18244c" d="M111 67c-2-7 10-14 16-2 8-5 14 1 12 4l-10 2q2 8-7 11l-7-7q-6-1-4-8Z"/>
+  <path fill="#ff5029" d="M114 80q7 8 16 5l-1 7-13-2Z"/>
+  <path fill="#2146ed" d="M103 82q13 0 19 6l12-13 5 11-5 8 2 7c-2 7-9 7-12 14l-21 1q6-14 2-23l-6 1Z"/>
+  <path stroke="#fff9e9" stroke-width="2" d="m107 90 14 6 9-10"/>
+  <path fill="#fff9e9" d="M102 111c-11 16-35 14-47 45q17-2 29 14l22-10q33 16 58-5 6-9 25-13-23-4-34-17-12-14-31-13Z"/>
+  <path fill="#2146ed" d="M91 134q-11 19-10 29l9-5Zm18-15-6 38 13-2q-6-12-7-36Zm13 4q7 22 24 31l9-3q-22-9-33-28Z"/>
+  <path stroke="#ff5029" stroke-width="3" d="M71 154q9 2 14 8l20-7q36 13 56-7"/>
+  <path stroke="#18244c" stroke-width="4" d="m104 112 20 1"/>
+  <path stroke="#fff9e9" stroke-width="2.3" d="M50 175q-32 10-5 18t102-19M66 197l23-6M139 40l9-8M132 38l2-9"/>
+  <path fill="#18244c" d="m188 89 29-10 1 28c1 10-14 13-15 5 0-5 5-8 11-8V90l-22 7v20c-1 11-17 11-15 3q1-6 11-7Z"/>
+ </g>
+ <path stroke="#18244c" d="M21 21h226v286H21zM21 260h226m-52 0v47"/>
+ <g fill="#18244c"><text class="stamp-type" x="35" y="290">DANCE</text><text class="stamp-num" x="207" y="292">01</text></g>
+ <path stroke="#ff5029" stroke-width="3" d="M171 275v17m-8-8h16m-14-6 12 12m0-12-12 12"/>
+</svg>
 
-      <div class="copybody">
-        <div class="slug"><b>03</b> Petrelic</div>
-        <h3><span class="z">做完图纸，还缺一张买豆子的清单</span><span class="e">A shopping list for every pattern</span></h3>
-        <p><span class="z">拿到图纸后，下一步就是备料。我让 Petrelic 在生成图纸时顺手数一遍每种颜色用了多少颗，照着清单就能买齐。</span><span class="e">This pattern takes 1,348 beads in ten colors. I built Petrelic to label each square with a color code and count the beads by shade, so you have a shopping list before you start.</span></p>
-        <a class="under" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><span class="z">用自己的照片做图纸</span><span class="e">Make a pattern</span> ↗</a>
-      </div>
-    </article>
-  </div>
-</div></section>
-<section class="band" id="about"><div class="wrap about-row">
-  <div class="identity"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><div><h2 class="h2"><span class="z">关于我</span><span class="e">About me</span></h2><span class="z">张丹 · AI 产品经理 · 独立开发者</span><span class="e">Dan Zhang · AI Product Manager &amp; Independent Developer</span></div></div>
-  <div class="bio">
-    <p><span class="z">我最早做界面设计，后来做了几年广告投放产品。做投放助手之前，我找了 30 多位投放同事和主管聊，也翻了 2,000 多条工单，想弄清楚大家每天的时间都花在哪儿了。</span><span class="e">I started out designing interfaces, then spent several years building tools for ad teams. To figure out where people were losing time, I spoke to over 30 specialists and managers and read more than 2,000 support tickets.</span></p>
-    <p><span class="z">现在我也写代码，做些自己想用的东西。比如 Toevibe，猫脸印多大合适，绕着袜筒排几只才好看，光看平面图很难判断。我就做了个能转的模型，放在首页，你也可以换张照片试试。</span><span class="e">These days I write code too. On Toevibe, a flat mockup made it hard to tell how big each cat should be or how many would fit around a sock. I built a model I could spin and tried a few photos. You can try it at the top of this page.</span></p>
-  </div>
-</div></section>
-<section class="band contact" id="contact"><div class="wrap contact-inner">
-  <div class="contact-intro">
-    <h2 class="h2"><span class="z">聊聊你想做的产品</span><span class="e">Tell me what you’re working on</span></h2>
-    <p><span class="z">有个大概的想法就可以找我聊。一张总改不对的图、一段 AI 答偏了的对话，也都可以发给我。</span><span class="e">Start with an idea, an image that never edits quite right, or a chat where the AI misunderstood you. I’d love to hear about it.</span></p>
-    <div class="contactline">
+<svg xmlns="http://www.w3.org/2000/svg" class="life-stamp" style="--stamp-tilt:3deg" viewBox="0 0 268 328" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <mask id="dzCnm-edge" maskUnits="userSpaceOnUse" x="0" y="0" width="268" height="328">
+   <path fill="white" d="M8 8h252v312H8z"/>
+   <path stroke="black" stroke-width="7.8" stroke-dasharray=".01 11.99" stroke-dashoffset="6" d="M8 8h252v312H8z"/>
+  </mask>
+  <pattern id="dzCnm-tone" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="2" cy="2" r="1.1" fill="#18244c"/></pattern>
+  <g id="dzCnm-reel">
+   <circle cx="1" cy="4" r="32" fill="#18244c"/><circle r="31.5" fill="#fff9e9" stroke="#18244c" stroke-width="2"/>
+   <circle r="27.8" stroke="#18244c" stroke-width=".8"/>
+   <circle r="4" fill="#18244c"/><circle r="1.5" fill="#ffda43"/>
+   <g fill="#18244c">
+    <circle cx="0" cy="-17" r="7.5"/><circle cx="-16" cy="-5" r="7.5"/><circle cx="16" cy="-5" r="7.5"/><circle cx="-10" cy="14" r="7.5"/><circle cx="10" cy="14" r="7.5"/>
+   </g>
+  </g>
+  <clipPath id="dzCnm-art"><path d="M21 21h226v239H21z"/></clipPath>
+ </defs>
+ <path mask="url(#dzCnm-edge)" fill="#fff9e9" d="M8 8h252v312H8z"/>
+ <g clip-path="url(#dzCnm-art)">
+  <path fill="#2146ed" d="M20 20h228v241H20z"/>
+  <path fill="url(#dzCnm-tone)" d="M21 21h200L21 194Z"/>
+  <g fill="#ffda43">
+   <path d="M183 118 252 55v118l-69-40Z"/>
+   <path d="m166 30 2 9 9 2-9 2-2 9-2-9-9-2 9-2ZM209 169l3 11 10 3-10 3-3 11-3-11-10-3 10-3ZM40 45l2 6 6 2-6 2-2 7-2-7-6-2 6-2Z"/>
+   <circle cx="48" cy="100" r="2.5"/><circle cx="197" cy="65" r="2"/><circle cx="141" cy="42" r="2.1"/>
+  </g>
+  <path fill="#fff9e9" d="M184 123 252 82v70l-68-22Z"/>
+  <path stroke="#ff5029" stroke-width="2" d="M202 119l56-15m-46 23 42 6"/>
+  <path fill="#18244c" d="M44 251l61-84h23l47 85h-15l-44-72-2 67h-11l4-65-50 76Z"/>
+  <path stroke="#fff9e9" stroke-width="3" d="m104 183-29 40m47-43 18 33"/>
+  <path stroke="#18244c" stroke-width="4" d="M84 108c-2-25 77-61 83-7l-7 33"/>
+  <path fill="#18244c" d="m134 119 34-1 21-10v36l-22-8-32 7Z"/>
+  <path fill="#ff5029" d="m158 119 9-1v19l-9 1Zm16-3 9-4v28l-9-2Z"/>
+  <ellipse cx="188" cy="126" rx="4" ry="18" fill="#fff9e9" stroke="#18244c" stroke-width="2.4"/>
+  <g transform="rotate(-5 113 128)">
+   <rect x="64" y="100" width="92" height="81" rx="8" fill="#18244c"/>
+   <rect x="58" y="96" width="92" height="77" rx="6" fill="#ff5029" stroke="#18244c" stroke-width="2.5"/>
+   <path d="M59 151h90v16q0 5-6 5H65q-6 0-6-6Z" fill="url(#dzCnm-tone)"/>
+   <circle cx="81" cy="131" r="12" fill="#ffda43" stroke="#18244c" stroke-width="3"/>
+   <path stroke="#18244c" stroke-width="3" d="m81 131 6-5m22-8h27m-27 7h27m-27 7h27m-27 7h27"/>
+   <path stroke="#fff9e9" stroke-width="3" d="M68 149h72"/>
+   <circle cx="73" cy="160" r="3" fill="#fff9e9"/><circle cx="85" cy="160" r="3" fill="#ffda43"/>
+  </g>
+  <use href="#dzCnm-reel" transform="translate(72 83) rotate(20)"/>
+  <use href="#dzCnm-reel" transform="translate(138 78) rotate(-22) scale(.93)"/>
+  <path d="M2 153C37 213 89 155 148 211S246 251 267 183" stroke="#18244c" stroke-width="35"/>
+  <g stroke="#fff9e9">
+   <path d="M5 142C37 195 94 141 156 201S234 239 259 174M-1 164C38 231 84 169 140 221S258 263 275 192" stroke-width="3.5" stroke-dasharray="4 6"/>
+   <path d="M3 153C37 213 89 155 148 211S246 251 267 183" stroke-width="15" stroke-dasharray="21 7" stroke-linecap="butt"/>
+  </g>
+  <g fill="#fff9e9"><circle cx="217" cy="48" r="3"/><circle cx="50" cy="223" r="2.5"/><path d="m38 122 3 11 9 3-9 3-3 11-3-11-9-3 9-3Z"/></g>
+ </g>
+ <path stroke="#18244c" d="M21 21h226v286H21zM21 260h226m-52 0v47"/>
+ <g fill="#18244c"><text class="stamp-type" x="35" y="290">CINEMA</text><text class="stamp-num" x="207" y="292">02</text></g>
+ <path stroke="#2146ed" stroke-width="3" d="M171 275v17m-8-8h16m-14-6 12 12m0-12-12 12"/>
+</svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" class="life-stamp" style="--stamp-tilt:-3deg" viewBox="0 0 268 328" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <mask id="dzTrv-edge" maskUnits="userSpaceOnUse" x="0" y="0" width="268" height="328">
+   <path fill="white" d="M8 8h252v312H8z"/>
+   <path stroke="black" stroke-width="7.8" stroke-dasharray=".01 11.99" stroke-dashoffset="6" d="M8 8h252v312H8z"/>
+  </mask>
+  <pattern id="dzTrv-tone" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)"><circle cx="2" cy="2" r="1.1" fill="#18244c"/></pattern>
+  <clipPath id="dzTrv-art"><path d="M21 21h226v239H21z"/></clipPath>
+ </defs>
+ <path mask="url(#dzTrv-edge)" fill="#fff9e9" d="M8 8h252v312H8z"/>
+ <g clip-path="url(#dzTrv-art)">
+  <path fill="#ffda43" d="M20 20h228v241H20z"/>
+  <circle cx="83" cy="86" r="48" fill="#ff5029"/>
+  <path fill="#fff9e9" d="M20 84q14-14 25-4 14-28 32 2 17-2 22 10H20Zm165 27q9-13 18-10 4-8 11-7 14-22 37-9v26Z"/>
+  <path stroke="#18244c" stroke-width="2.7" d="M173 66q12-1 17 7 1-10 12-14m-11-17q8-2 13 3 3-8 11-9M44 110q9-2 14 5 1-7 10-9"/>
+  <path fill="#18244c" d="M20 124q24 5 45 21l48 10 76-10 59-26v52H20Z"/>
+  <path fill="#2146ed" d="M20 157h228v104H20Z"/>
+  <path fill="url(#dzTrv-tone)" d="M20 174q60-1 115 39t114-16v66H20Z"/>
+  <g stroke="#fff9e9" stroke-width="2.4"><path d="M31 165h32m99 1h70m-30 6h18m-81 5h28M31 188h10m174 6h29m-190 5h17m111 11 15-2"/></g>
+  <g transform="rotate(-7 137 144)" stroke="#18244c" stroke-width="2.5">
+   <path d="M143 184V50" stroke-width="4"/>
+   <path d="m145 49 35 10-35 8Z" fill="#ff5029"/>
+   <path d="M136 58Q81 113 65 169q26-5 71-1Z" fill="#fff9e9"/>
+   <path fill="#ff5029" stroke="none" d="M135 78q-26 14-32 22l-14 22q22-21 46-25Z"/>
+   <path d="M136 60Q121 109 111 166" stroke-width="1.5"/>
+   <path fill="url(#dzTrv-tone)" stroke="none" d="M135 118v48l-20-1Z"/>
+   <path d="m150 78 48 92q-25-5-48-3Z" fill="#ff5029"/>
+   <path fill="#fff9e9" stroke="none" d="m152 113 16 9 11 19-27-11Z"/>
+   <path fill="#fff9e9" d="M113 179v-14h38l19 14Z"/>
+   <path fill="#18244c" d="m56 177 154-2q-9 20-43 28l-88-4Z"/>
+   <path d="m68 183 126-1" stroke="#fff9e9"/>
+   <path d="M88 191h12m6 0h9m6 0h11" stroke="#ffda43"/>
+  </g>
+  <path fill="#2146ed" d="M20 201q31-11 66-2t62-1q29-9 60-4t49-4v30H20Z"/>
+  <g stroke="#fff9e9" stroke-width="3"><path d="M18 202q26-9 47-4t46 3q15 3 33-2t40-2q25 6 65-3M30 217q33-7 58-1m13-4 27 1m44 2q29-6 55 0M61 238q21-9 44-3m96 5 18-3"/></g>
+  <path stroke="#ffda43" stroke-width="3.5" d="M43 226h26m99 5h19m-66 14h26"/>
+  <path fill="#fff9e9" d="m149 211 3 12 10 3-10 4-3 12-3-12-11-4 11-3Zm83 7 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z"/>
+ </g>
+ <path stroke="#18244c" d="M21 21h226v286H21zM21 260h226m-52 0v47"/>
+ <g fill="#18244c"><text class="stamp-type" x="35" y="290">TRAVEL</text><text class="stamp-num" x="207" y="292">03</text></g>
+ <path stroke="#ff5029" stroke-width="3" d="M171 275v17m-8-8h16m-14-6 12 12m0-12-12 12"/>
+</svg>
+</div>
+<p class="post-invite"><span class="z">挑一枚邮票，给我写封信吧。</span><span class="e">Pick a stamp and write me a note.</span></p><div class="pastime"><div class="prose"><h3><span class="z">跳舞</span><span class="e">Dancing</span></h3><p><span class="z">我很喜欢跳舞，也很喜欢学一支新舞的过程。</span><span class="e">I love dancing, especially learning a new routine.</span></p><p><span class="z">每一支舞其实都是一次快速学习。从一开始有点跟不上，到慢慢记住动作，再到有余力去感受音乐、调整自己的表达。</span><span class="e">Each one is a little crash course. First I’m just trying to keep up. Then I remember the steps, and finally I have room to feel the music and make the movement my own.</span></p><p><span class="z">我很享受这种和自己身体做交互的感觉。可能也是一种职业习惯吧，跳个舞都能想到交互。</span><span class="e">I love that back-and-forth with my own body. Maybe it’s an occupational hazard that I think about interaction even when I dance.</span></p></div>
+<div class="prose"><h3><span class="z">电影和旅行</span><span class="e">Movies and travel</span></h3><p><span class="z">我喜欢看电影，也喜欢旅行。</span><span class="e">I love going to the movies and traveling.</span></p><p><span class="z">仔细想想，这两件事吸引我的地方还挺像的。</span><span class="e">Come to think of it, I’m drawn to both for pretty much the same reason.</span></p><p><span class="z">我很喜欢看到人的多样性。不同的成长环境、不同的选择，还有一些我之前完全没有想过的生活方式。</span><span class="e">I love seeing how different people are. Where they grew up, the choices they make and the ways they live that I’d never even considered.</span></p><p><span class="z">有时候看完一部电影，或者去到一个新的地方，就会觉得……</span><span class="e">Sometimes a film or a new place leaves me thinking…</span></p></div></div>
+<blockquote><span class="z">原来人还可以这样生活啊。<br>那我应该也有<span class="marked">很多可能性<svg class="inkline" aria-hidden="true" viewBox="0 0 204 18" preserveAspectRatio="none"><path d="M4 13Q82 -1 201 6M38 16Q110 8 160 11" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/></svg></span>。</span><span class="e">So that’s another way to live.<br>Imagine what else <span class="marked">I could do<svg class="inkline" aria-hidden="true" viewBox="0 0 204 18" preserveAspectRatio="none"><path d="M4 13Q82 -1 201 6M38 16Q110 8 160 11" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/></svg></span>.</span></blockquote>
+</div>
+</div></section><section id="contact"><div class="page contact-inner"><div class="contact-intro">
+<div class="kicker"><i>05</i><em></em><span class="z">联系我</span><span class="e">Get in touch</span></div>
+<h2 class="ch"><span class="z">最近有什么<br>有意思的想法吗？</span><span class="e">What have you been<br>thinking about lately?</span></h2>
+<div class="prose"><p><span class="z">我还挺喜欢听别人聊自己想做的东西的。</span><span class="e">I like hearing about the things people want to make.</span></p><p><span class="z">如果你刚好有个产品想法，想找人一起捋一捋，或者已经开始做了，遇到一些产品设计、AI 应用、开发上的问题，都可以来找我聊聊。</span><span class="e">If you’re looking for someone to think through an idea with you, or if you’ve started building and could use a hand with design, AI or development, drop me a line.</span></p><p><span class="z">只有一个很模糊的想法也没关系。我的很多产品，一开始也就只有一句话。</span><span class="e">A rough idea is plenty. A lot of my own projects started as a single sentence.</span></p></div>
+<div class="contactline">
       <div><small><span class="z">邮箱</span><span class="e">Email</span></small><a href="mailto:zhangdan0613@gmail.com">zhangdan0613@gmail.com</a></div>
       <button type="button" data-copy="zhangdan0613@gmail.com" aria-label="复制邮箱" data-attr="aria-label" data-zh="复制邮箱" data-en="Copy email"><svg class="ic"><use href="#i-copy"/></svg></button>
       <span class="ok" aria-live="polite"></span>
@@ -300,8 +502,9 @@
       <span class="ok" aria-live="polite"></span>
     </div>
   </div>
-  <div class="main" id="desk">
-    <h3><label for="msg"><span class="z">简单写几句</span><span class="e">Jot down a few thoughts</span></label></h3>
+  <div class="main" id="desk"><button id="letter-stamp" type="button"><img alt="" width="88" height="108"><span class="z">换邮票</span><span class="e">Swap stamp</span></button>
+
+    <h3><label for="msg"><span class="z">给张丹的信</span><span class="e">A note for Dan</span></label></h3>
     <div class="chips">
       <button class="chip"><span class="z">AI 生图</span><span class="e">AI images</span></button>
       <button class="chip"><span class="z">AI 助手</span><span class="e">AI assistants</span></button>
@@ -316,22 +519,15 @@
     </div>
     <p class="stat" id="stat" aria-live="polite"></p>
   </div>
-</div></section>
-
-</main>
-
-<footer class="band"><div class="wrap">
-<div class="fr"><a class="logo" href="#top"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><span><span class="z">张丹</span><span class="e">Dan Zhang</span> · © 2026</span></a>
-<nav><a href="#work"><span class="z">作品体验</span><span class="e">Try my work</span></a><a href="#ai"><span class="z">AI 案例</span><span class="e">AI work</span></a><a href="#services"><span class="z">开发手记</span><span class="e">Development notes</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav></div>
-<nav class="product-footer" aria-label="打开产品官网" data-attr="aria-label" data-zh="打开产品官网" data-en="Product websites">
-  <span><span class="z">产品官网</span><span class="e">Product sites</span></span>
-  <a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe <span aria-hidden="true">↗</span></a>
-  <a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer">Luyan <span aria-hidden="true">↗</span></a>
-  <a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer">Petrelic <span aria-hidden="true">↗</span></a>
-</nav>
-</div></footer>
-
-<script type="application/json" id="studio-art">{
+</div></section></main>
+<footer><div class="page">
+<div class="footline"><a href="#top" class="logo"><span class="helios" aria-hidden="true">
+<svg viewBox="0 0 112 112" fill="none">
+<path d="M56 8Q65 -3 72 12Q87 3 89 20Q105 19 100 36Q116 41 105 54Q118 66 101 72Q107 89 90 88Q89 106 74 100Q65 116 55 104Q43 116 37 100Q21 106 20 90Q2 88 10 73Q-6 65 7 54Q-4 39 12 36Q7 19 24 20Q27 3 41 12Q48 -3 56 8Z" fill="#ffdc42" stroke="none" stroke-width="3.6"/>
+<g fill="#171918"><ellipse cx="43" cy="43" rx="4" ry="10"/><ellipse cx="68" cy="43" rx="4" ry="10"/></g>
+<path d="M29 59Q49 102 82 59M25 63l8-8m45 0 9 6" stroke-width="4.5" stroke-linecap="round" stroke="#171918"/></svg>
+</span>Dan Zhang</a><span><span class="z">还有好多想法，慢慢做。</span><span class="e">Plenty more ideas. One at a time.</span></span><a href="#top"><span class="z">回到顶部</span><span class="e">Back to top</span> ↑</a></div>
+<div class="lastrow"><span>© 2026 Dan Zhang</span><a class="ext" href="https://toevibe.com/"  target="_blank" rel="noopener noreferrer">Toevibe <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="ext" href="https://luyanzhi.com/"  target="_blank" rel="noopener noreferrer">Luyan <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="ext" href="https://trypetrelic.com/"  target="_blank" rel="noopener noreferrer">Petrelic <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a></div></div></footer><script type="application/json" id="studio-art">{
   "cat-0": "web/cat-0.webp",
   "cat-1": "web/cat-1.webp",
   "cat-2": "web/cat-2.webp",
@@ -345,8 +541,8 @@
 }</script>
 <script src="web/site.js?v=e3c356bdbf"></script>
 <script src="web/studio.js?v=e9b17c578c"></script>
-<script src="web/turntable.js?v=3597f00337" async></script>
+<script src="web/turntable.js?v=3597f00337"></script>
 <script src="web/gallery.js?v=560e07dc10"></script>
 <script src="web/bead-picker.js?v=cb37d4fb30"></script>
-</body>
-</html>
+<script src="web/story.js?v=7537a256cc"></script>
+<script src="web/post.js?v=4a46c5312b"></script></body></html>
