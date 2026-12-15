@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="张丹的产品开发作品集，橘猫照片和两款满版印花高筒袜">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="web/site.css?v=481922a878">
-<link rel="stylesheet" href="web/gallery.css?v=7fa116652f">
+<link rel="stylesheet" href="web/gallery.css?v=04d27d96be">
 <link rel="stylesheet" href="web/bead-picker.css?v=1d4e9d1a57">
 
 </head>
@@ -59,8 +59,8 @@
  <p class="bio-short"><span class="z">我喜欢用技术把日常的小乐趣做成产品。<br>如果你也有个想法，我可以和你一起理清需求，写出第一版，再把它上线。</span><span class="e">I build products around the little things that make everyday life fun. If you have an idea, I can help shape it, code the first version and launch it.</span></p>
  <div class="do"><a class="talk" href="#contact"><span class="z">聊聊合作</span><span class="e">Get in touch</span> <span aria-hidden="true">↗</span></a><button id="open-reel" aria-haspopup="dialog" aria-controls="theater"><span class="playico" aria-hidden="true">▶</span><span class="z">看作品短片</span><span class="e">Showreel</span> <span id="timing">00:30</span></button></div>
  </div>
- <div class="picker" role="group" aria-label="切换作品" data-attr="aria-label" data-zh="切换作品" data-en="Select a project">
-   <button id="choose0" class="choose" aria-pressed="true" aria-controls="panel0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="104 54 331 406" class="symbol" aria-hidden="true">
+ <nav class="picker" aria-label="访问产品官网" data-attr="aria-label" data-zh="访问产品官网" data-en="Visit product websites">
+   <a id="choose0" class="choose" href="https://toevibe.com/" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="104 54 331 406" class="symbol" aria-hidden="true">
 
   <clipPath id="sock-path"><path d="M120 54 H234 A16 16 0 0 1 250 70 V248 A54 54 0 0 0 304 302 H356 A79 79 0 0 1 356 460 H138 A34 34 0 0 1 104 426 V70 A16 16 0 0 1 120 54 Z"/></clipPath>
   <g clip-path="url(#sock-path)">
@@ -68,10 +68,17 @@
     <rect x="344" y="290" width="9" height="180" fill="#f3f2f2"/>
     <rect x="353" y="290" width="140" height="180" fill="#201e1d"/>
   </g>
-</svg><b>Toevibe</b><span class="method"><span class="z">把照片印在袜子上</span><span class="e">Custom socks in 3D</span></span><span class="dir" aria-hidden="true">→</span></button>
-   <button id="choose1" class="choose" aria-pressed="false" aria-controls="panel1"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4m4-7v10m4-15v20m4-15v10m4-7v4" stroke="#ff5227" stroke-width="2.6" stroke-linecap="round"/></svg><b>Luyan</b><span class="method"><span class="z">长视频剪成短片</span><span class="e">Video highlights</span></span><span class="dir" aria-hidden="true">→</span></button>
-   <button id="choose2" class="choose" aria-pressed="false" aria-controls="panel2"><svg class="symbol" viewBox="6 6 50 50" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="#FF6B4B"/><circle cx="42" cy="20" r="11" fill="#FFC93C"/><circle cx="20" cy="42" r="11" fill="#4D9FFF"/><circle cx="41" cy="41" r="12" fill="#3ECF8E"/></svg><b>Petrelic</b><span class="method"><span class="z">照片变拼豆图纸</span><span class="e">Bead patterns</span></span><span class="dir" aria-hidden="true">→</span></button></div>
+</svg><b>Toevibe</b><span class="method"><span class="z">把照片印在袜子上</span><span class="e">Custom socks in 3D</span></span><span class="dir" aria-hidden="true">↗</span></a>
+   <a id="choose1" class="choose" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4m4-7v10m4-15v20m4-15v10m4-7v4" stroke="#ff5227" stroke-width="2.6" stroke-linecap="round"/></svg><b>Luyan</b><span class="method"><span class="z">长视频剪成短片</span><span class="e">Video highlights</span></span><span class="dir" aria-hidden="true">↗</span></a>
+   <a id="choose2" class="choose" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><svg class="symbol" viewBox="6 6 50 50" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="#FF6B4B"/><circle cx="42" cy="20" r="11" fill="#FFC93C"/><circle cx="20" cy="42" r="11" fill="#4D9FFF"/><circle cx="41" cy="41" r="12" fill="#3ECF8E"/></svg><b>Petrelic</b><span class="method"><span class="z">照片变拼豆图纸</span><span class="e">Bead patterns</span></span><span class="dir" aria-hidden="true">↗</span></a>
+ </nav>
  <div class="exhibit">
+  <div class="preview-switch" role="group" aria-label="切换预览" data-attr="aria-label" data-zh="切换预览" data-en="Switch previews">
+    <span class="preview-label"><span class="z">切换预览</span><span class="e">Preview</span></span>
+    <button type="button" id="preview0" aria-pressed="true" aria-controls="panel0"><span class="z">3D 印花</span><span class="e">3D socks</span></button>
+    <button type="button" id="preview1" aria-pressed="false" aria-controls="panel1"><span class="z">视频切片</span><span class="e">Clips</span></button>
+    <button type="button" id="preview2" aria-pressed="false" aria-controls="panel2"><span class="z">拼豆图纸</span><span class="e">Beads</span></button>
+  </div>
   <div class="demo" role="region" id="panel0" aria-labelledby="choose0"><section id="studio" aria-labelledby="try-heading" style="--studio-color:#e7eeea">
         <div class="studiohead">
           <h2 id="try-heading"><span class="z"><a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe<span class="site-to" aria-hidden="true">↗</span></a> <small>3D 预览</small></span><span class="e"><a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe<span class="site-to" aria-hidden="true">↗</span></a> <small>3D preview</small></span></h2>
@@ -339,7 +346,7 @@
 <script src="web/site.js?v=e3c356bdbf"></script>
 <script src="web/studio.js?v=e9b17c578c"></script>
 <script src="web/turntable.js?v=3597f00337" async></script>
-<script src="web/gallery.js?v=c17efbfea7"></script>
+<script src="web/gallery.js?v=560e07dc10"></script>
 <script src="web/bead-picker.js?v=cb37d4fb30"></script>
 </body>
 </html>

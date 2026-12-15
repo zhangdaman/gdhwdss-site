@@ -2,7 +2,7 @@
 (() => {
   const $ = selector => document.querySelector(selector);
   const all = selector => [...document.querySelectorAll(selector)];
-  const tabs = all('.choose');
+  const tabs = all('.preview-switch button');
   const video = $('#example');
   const film = $('#film');
   const theatre = $('#theater');

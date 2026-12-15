@@ -23,13 +23,28 @@
 #open-reel:hover{color:var(--orange)}
 .talk:hover{background:#393d37}
 .picker{display:grid;grid-template-rows:repeat(3,1fr);border-top:1px solid #d8d9d2;align-self:end}
-.choose{display:flex;align-items:center;gap:13px;width:100%;color:var(--ink);background:transparent;border:none;border-bottom:1px solid #d8d9d2;text-align:left;padding:0 7px 0 3px;height:clamp(60px,5vw,73px);font-size:clamp(16px,1.5vw,21px);letter-spacing:-.025em}
+.choose{display:flex;align-items:center;text-decoration:none;gap:13px;width:100%;color:var(--ink);background:transparent;border:none;border-bottom:1px solid #d8d9d2;text-align:left;padding:0 7px 0 3px;height:clamp(60px,5vw,73px);font-size:clamp(16px,1.5vw,21px);letter-spacing:-.025em}
 .choose .symbol{width:24px;height:24px;flex-shrink:0}
 .method{margin-left:auto;color:var(--mute);font-size:15px;letter-spacing:0}
 .dir{font-size:24px;font-weight:400;color:#858682;line-height:1;margin:0 0 2px 4px}
-.choose[aria-pressed=true]{border-color:var(--orange)}
-.choose[aria-pressed=true] .dir,.choose[aria-pressed=true] .method,.choose:hover .dir,.choose:hover .method{color:var(--orange)}
-.exhibit{grid-row:1/3;grid-column:2;display:grid}
+.choose:is(:hover,:focus-visible){border-color:var(--orange)}
+.choose:is(:hover,:focus-visible) :is(.dir,.method,b){color:var(--orange)}
+.exhibit{grid-row:1/3;grid-column:2;display:grid;grid-template-rows:auto 1fr;gap:12px}
+.preview-switch{display:flex;gap:4px;align-items:center;padding:4px;border-radius:28px;background:var(--card)}
+.preview-switch button{min-height:38px;flex:1;padding:4px 6px;border:0;border-radius:22px;background:transparent;line-height:1.25;font-size:14px;font-weight:600}
+.preview-switch button:hover{background:var(--panel)}
+.preview-switch button[aria-pressed=true]{background:var(--btn);color:var(--btnink)}
+.preview-label{font-size:14px;color:var(--mute);padding:0 18px 0 14px}
+@media(max-width:900px){
+ .exhibit{gap:9px}
+ .preview-switch{padding:3px;gap:2px}
+ .preview-label{font-size:12px;padding:0 8px}
+ .preview-switch button{font-size:13px;min-height:36px;padding:4px 2px}
+}
+@media(max-width:374px){
+ .preview-label{padding:0 5px;font-size:11px}
+ .preview-switch button{font-size:12px}
+}
 .demo[hidden],#theater:not([open]){display:none}
 .demo,#studio{border-radius:27px}
 .demo{display:grid;position:relative;overflow:hidden}
@@ -102,10 +117,9 @@ html:has(dialog[open]){overflow:hidden}
 .do>*{font-size:15px;gap:8px}
 .picker{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto;align-self:stretch;border:0;margin:5px 0 -6px;gap:3px}
 .choose{height:66px;font-size:16px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;row-gap:2px;column-gap:5px;letter-spacing:-.03em;padding:0 0 7px;border-bottom:2px solid var(--line);line-height:1.35}
-.choose[aria-pressed=true]{border-bottom-width:3px}
 .choose .symbol{width:17px;height:17px}
-.choose .method,:root:lang(en) .choose .method{width:100%;text-align:center;font-size:12px;margin:2px 0 0;letter-spacing:0}
-.choose .dir{display:none}
+.choose .method,:root:lang(en) .choose .method{order:1;width:100%;text-align:center;font-size:12px;margin:2px 0 0;letter-spacing:0}
+.choose .dir{font-size:15px;margin:0;color:var(--mute)}
 #studio{min-height:0;padding:14px 16px 12px}
 #studio .product{min-height:0;height:clamp(210px,32svh,306px);margin:6px -3px}
 #studio .halo{height:77%;width:auto;max-width:65%}
@@ -147,7 +161,7 @@ html:has(dialog[open]){overflow:hidden}
 .who{font-size:13px;margin-left:9px}
 .welcome h1{font-size:33px}
 .bio-short{font-size:14px}
-.choose{font-size:13px}.choose .symbol{width:14px;height:14px}
+.choose{font-size:13px;column-gap:3px}.choose .symbol{width:14px;height:14px}
 .choose .method,:root:lang(en) .choose .method{font-size:11px}
 #studio .drag-tip{display:none}.demo header>span{font-size:10px}
 #studio #compare{width:20%}
@@ -175,7 +189,7 @@ html:has(dialog[open]){overflow:hidden}
 .demo header h2 a:hover,#try-heading a:hover{text-decoration:underline;text-underline-offset:3px}
 .site-to{font-weight:500;vertical-align:top;font-size:.7em;display:inline-block;margin:.1em 0 0 .16em}
 
-/* The domain row always leaves the portfolio. The selectors above it never do. */
+/* All three product rows and the domain links lead to their own sites. */
 .destinations{display:flex;gap:6px;justify-content:space-between;align-items:center}
 .destinations a{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:3px;font-size:clamp(13px,1.03vw,15px);font-weight:580;line-height:1;min-height:44px;text-decoration:none;letter-spacing:-.025em;color:#28483f}
 .destinations .ic{width:16px;height:16px;transition:transform .2s ease}
@@ -198,7 +212,7 @@ html:has(dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:no-preference){
  .demo:not([hidden]){animation:arrive .27s cubic-bezier(.2,.8,.2,1)}
  .choose .dir{transition:transform .2s ease}
- .choose:hover .dir{transform:translateX(3px)}
+ .choose:hover .dir{transform:translate(2px,-2px)}
  .spark{transition:transform .6s cubic-bezier(.16,1,.3,1)}
  .welcome h1:hover .spark{transform:rotate(99deg)}
  @keyframes arrive{from{opacity:.55;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
