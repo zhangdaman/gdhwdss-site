@@ -30,7 +30,7 @@
     if(!cache.has(key)) cache.set(key,image(assets[key]));
     return cache.get(key);
   }
-  let shade=0, photo=null, map=null, task=0, fileRevision=0, error='';
+  let shade=3, photo=null, map=null, task=0, fileRevision=0, error='';
   let latest=null, comparing=false, localURL=null;
   // Keep one decoded file locally for the uncropped comparison. Releasing a
   // previous blob never affects the separate, already sampled sock pixels.

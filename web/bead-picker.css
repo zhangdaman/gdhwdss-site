@@ -1,0 +1,42 @@
+/* The mask shares the chart's center, intrinsic square and object-fit box. */
+#panel2.has-bead-picker{gap:12px}
+#panel2.has-bead-picker .gridart{min-height:225px}
+#panel2.has-bead-picker .prints{inset:12px 4% 57px}
+#panel2.has-bead-picker .prints .bp-mask{position:absolute;place-self:center;width:98%;height:100%;object-fit:contain;pointer-events:none}
+#panel2.has-bead-picker .prints img:nth-child(2){cursor:crosshair;user-select:none;-webkit-user-drag:none}
+#panel2.has-bead-picker .steps{bottom:10px;display:flex;align-items:center}
+#panel2.has-bead-picker .steps button{padding:9px 15px}
+#panel2.has-bead-picker .steps button:focus-visible{outline:2px solid #3244d5;outline-offset:0}
+#bead-picker{font-size:13px;color:#1a1c31;font-variant-numeric:tabular-nums;container-type:inline-size}
+#bead-picker .bp-clear[hidden],#bead-picker [hidden],#panel2 .bp-mask[hidden]{display:none}
+#bead-picker button{padding:0;border:none;background:transparent;color:inherit;touch-action:manipulation}
+#bead-picker button:focus-visible{outline:2px solid #3140c4;outline-offset:1px}
+#bead-picker .bp-row{display:flex;align-items:center;gap:5px;min-height:30px}
+#bead-picker .bp-readout{font-weight:600;line-height:1.3;letter-spacing:-.01em}
+#bead-picker .bp-copy{display:inline-flex;gap:5px;align-items:center;justify-content:center;white-space:nowrap;font-size:13px;font-weight:600;color:#3240bd;margin-left:auto;min-height:30px;padding:0 7px;border-radius:8px}
+#bead-picker .bp-copy:hover,#bead-picker .bp-clear:hover{background:#fff9}
+#bead-picker .bp-clear{display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;line-height:1;font-size:18px;color:#535678}
+#bead-picker .bp-swatches{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:2px;align-items:center}
+#bead-picker .bp-swatch{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border-radius:9px;min-height:52px;font-size:11px;line-height:1;font-weight:600;letter-spacing:.015em;color:#555670}
+#bead-picker .bp-swatch:before{content:"";width:24px;height:24px;box-sizing:border-box;border-radius:50%;background:radial-gradient(circle at 50% 53%,#f1f1ff 0 14%,#0005 16%,#0001 22%,transparent 26%),radial-gradient(ellipse at 32% 19%,#fffa,transparent 40%),var(--bead);box-shadow:inset 0 -2px 2px #0002,inset 0 0 0 1px #151a301a,0 2px 3px #20214c13;transition:transform .16s}
+#bead-picker .bp-swatch[aria-pressed=true]{color:#12142d;font-weight:750}
+#bead-picker .bp-swatch[aria-pressed=true]:before{outline:2px solid #262943;outline-offset:2px}
+#bead-picker .bp-fallback{width:100%;margin-top:6px;padding:9px 12px;font:inherit;resize:vertical;border:1px solid #cccde6;border-radius:8px;color:#1a1c31;background:#fff}
+@media(hover:hover){#bead-picker .bp-swatch:hover:before{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){#bead-picker .bp-swatch:before{transition:none}}
+@media(max-width:520px){
+  #panel2.has-bead-picker .gridart{min-height:clamp(186px,51vw,233px)}
+  #panel2.has-bead-picker .steps button{padding:9px 12px;font-size:13px}
+  #panel2.has-bead-picker{gap:8px}
+}
+@container(max-width:365px){
+  #bead-picker .bp-swatches{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:1px}
+  #bead-picker .bp-swatch{min-height:36px;flex-direction:row;gap:6px;font-size:11px}
+  #bead-picker .bp-swatch:before{width:21px;height:21px}
+}
+@container(max-width:285px){
+  #bead-picker .bp-row,#bead-picker .bp-copy{font-size:12px}
+  #bead-picker .bp-copy{padding:0 2px}
+  #bead-picker .bp-swatch{font-size:10px;gap:4px}
+  #bead-picker .bp-swatch:before{width:19px;height:19px}
+}

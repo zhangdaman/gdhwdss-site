@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>张丹 · AI 产品经理 · 独立开发者</title>
-<meta name="description" content="张丹的个人网站。用一张照片试试 3D 袜子定制，或看看我在做 AI 生图、视频剪辑和广告投放助手时遇到的问题。">
+<meta name="description" content="张丹，AI 产品经理、独立开发者。试试 Toevibe 的 3D 袜子定制、录言的视频切片和 Petrelic 的拼豆图纸，看看我怎么做 AI 生图和意图分析。">
 <meta property="og:title" content="张丹 · AI 产品经理 · 独立开发者">
-<meta property="og:description" content="张丹的个人网站。用一张照片试试 3D 袜子定制，或看看我在做 AI 生图、视频剪辑和广告投放助手时遇到的问题。">
+<meta property="og:description" content="我喜欢用技术把日常的小乐趣做成产品。你可以在这里试试 Toevibe、录言·切片和 Petrelic，或找我聊聊你想做的东西。">
 <meta property="og:image" content="https://gdhwdss.com/web/cover.jpg">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c120f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fffefa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/webp" href="web/zhang-dan.webp">
 <link rel="canonical" href="https://gdhwdss.com/">
 <meta property="og:url" content="https://gdhwdss.com/">
@@ -18,6 +18,9 @@
 <meta property="og:image:alt" content="张丹的产品开发作品集，橘猫照片和两款满版印花高筒袜">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="web/site.css?v=481922a878">
+<link rel="stylesheet" href="web/gallery.css?v=7fa116652f">
+<link rel="stylesheet" href="web/bead-picker.css?v=1d4e9d1a57">
+
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -43,40 +46,35 @@
 </svg>
 
 <header class="nav" id="nav">
-<a class="logo" href="#top"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><b><span class="z">张丹</span><span class="e">Dan Zhang</span></b></a>
-<nav class="links" id="links"><a href="#work"><span class="z">作品短片</span><span class="e">Showreel</span></a><a href="#ai"><span class="z">AI 项目</span><span class="e">AI projects</span></a><a href="#services"><span class="z">独立作品</span><span class="e">My projects</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav>
-<button class="lang" id="lang" data-attr="aria-label" data-zh="Switch to English" data-en="切换到中文" aria-label="Switch to English"><span>中</span><span>EN</span></button>
+<a class="logo" href="#top"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><b>Dan Zhang</b></a>
+<nav class="links" id="links"><a href="#work"><span class="z">作品体验</span><span class="e">Try my work</span></a><a href="#ai"><span class="z">AI 案例</span><span class="e">AI work</span></a><a href="#services"><span class="z">开发手记</span><span class="e">Notes</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav>
+<a class="jump-ai" href="#ai"><span class="z">AI 案例</span><span class="e">AI work</span> ↓</a><button class="lang" id="lang" data-attr="aria-label" data-zh="Switch to English" data-en="切换到中文" aria-label="Switch to English"><span>中</span><span>EN</span></button>
 <button class="menu" id="menu" aria-controls="links" aria-expanded="false" data-attr="aria-label" data-zh="打开导航菜单" data-en="Open menu" aria-label="打开导航菜单"><svg class="ic"><use href="#i-menu"/></svg></button>
 </header>
 
 <main id="top">
-<section class="band stage2" id="work" aria-labelledby="intro">
-  <div class="wrap">
-    <div class="intro2">
-      <div>
-        <h1 id="intro"><span class="z">张丹</span><span class="e">Dan Zhang</span><small><span class="z">AI 产品经理 · 独立开发者</span><span class="e">AI Product Manager &amp; Independent Developer</span></small></h1>
-        <p><span class="z">我喜欢用技术把日常的小乐趣做成产品。最近在做 Toevibe，你可以用自家猫的照片设计一双袜子。</span><span class="e">I like building products around the little things that make everyday life fun. Lately I’ve been working on Toevibe, where you can design a pair of socks with a photo of your cat.</span></p>
-      </div>
-      <div class="pair">
-        <a href="#ai"><span class="z">看 AI 案例</span><span class="e">Explore my AI work</span> ↓</a>
-        <a class="solid" href="#contact"><span class="z">聊聊合作</span><span class="e">Get in touch</span> ↗</a>
-      </div>
-    </div>
-    <div class="screen">
-      <figure class="reel hero-film">
-        <video id="film" controls playsinline preload="none" src="web/showreel.mp4" width="1600" height="900" data-attr="aria-label" data-zh="张丹的作品短片《产品开发作品集》" data-en="Selected work by Dan Zhang" aria-label="张丹的作品短片《产品开发作品集》">
-          <a href="web/showreel.mp4">产品开发作品集 · MP4</a>
-        </video>
-        <div class="film-actions">
-        <button type="button" id="play" class="reel-play" hidden aria-controls="film" data-attr="aria-label" data-zh="播放短片《产品开发作品集》，30 秒" data-en="Play the 30-second showreel" aria-label="播放短片《产品开发作品集》，30 秒">
-          <span class="play-label"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.6Q2 .6 4 1.5L14 7Q15.6 8 14 9L4 14.5Q2 15.4 2 13.4Z" fill="currentColor"/></svg><span class="z">播放短片</span><span class="e">Play film</span><time datetime="PT30S">00:30</time></span>
-        </button>
-        <a href="#contact" id="film-cta" hidden><span class="z">聊聊合作 ↗</span><span class="e">Get in touch ↗</span></a>
-        </div>
-      </figure>
-      <section id="studio" aria-labelledby="try-heading" style="--studio-color:#f3efe8">
+<section class="band gallery stage2" id="work"><div class="wrap newhero">
+ <div class="welcome"><h1 id="intro"><span class="z">张丹</span><span class="e">Dan Zhang</span><svg class="spark" width="40" height="40" viewBox="0 0 50 50" aria-hidden="true"><path stroke="#ff542b" stroke-width="8" d="M25 1V49M1 25H49M8 8L42 42M42 8L8 42"/></svg></h1>
+ <div class="who"><span class="z">AI 产品经理 · 独立开发者</span><span class="e">AI Product Manager · Independent Developer</span></div>
+ <p class="bio-short"><span class="z">我喜欢用技术把日常的小乐趣做成产品。<br>如果你也有个想法，我可以和你一起理清需求，写出第一版，再把它上线。</span><span class="e">I build products around the little things that make everyday life fun. If you have an idea, I can help shape it, code the first version and launch it.</span></p>
+ <div class="do"><a class="talk" href="#contact"><span class="z">聊聊合作</span><span class="e">Get in touch</span> <span aria-hidden="true">↗</span></a><button id="open-reel" aria-haspopup="dialog" aria-controls="theater"><span class="playico" aria-hidden="true">▶</span><span class="z">看作品短片</span><span class="e">Showreel</span> <span id="timing">00:30</span></button></div>
+ </div>
+ <div class="picker" role="group" aria-label="切换作品" data-attr="aria-label" data-zh="切换作品" data-en="Select a project">
+   <button id="choose0" class="choose" aria-pressed="true" aria-controls="panel0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="104 54 331 406" class="symbol" aria-hidden="true">
+
+  <clipPath id="sock-path"><path d="M120 54 H234 A16 16 0 0 1 250 70 V248 A54 54 0 0 0 304 302 H356 A79 79 0 0 1 356 460 H138 A34 34 0 0 1 104 426 V70 A16 16 0 0 1 120 54 Z"/></clipPath>
+  <g clip-path="url(#sock-path)">
+    <rect width="512" height="512" fill="#ff5227"/>
+    <rect x="344" y="290" width="9" height="180" fill="#f3f2f2"/>
+    <rect x="353" y="290" width="140" height="180" fill="#201e1d"/>
+  </g>
+</svg><b>Toevibe</b><span class="method"><span class="z">把照片印在袜子上</span><span class="e">Custom socks in 3D</span></span><span class="dir" aria-hidden="true">→</span></button>
+   <button id="choose1" class="choose" aria-pressed="false" aria-controls="panel1"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4m4-7v10m4-15v20m4-15v10m4-7v4" stroke="#ff5227" stroke-width="2.6" stroke-linecap="round"/></svg><b><span class="z">录言·切片</span><span class="e">Luyan</span></b><span class="method"><span class="z">长视频剪成短片</span><span class="e">Video highlights</span></span><span class="dir" aria-hidden="true">→</span></button>
+   <button id="choose2" class="choose" aria-pressed="false" aria-controls="panel2"><svg class="symbol" viewBox="6 6 50 50" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="#FF6B4B"/><circle cx="42" cy="20" r="11" fill="#FFC93C"/><circle cx="20" cy="42" r="11" fill="#4D9FFF"/><circle cx="41" cy="41" r="12" fill="#3ECF8E"/></svg><b>Petrelic</b><span class="method"><span class="z">照片变拼豆图纸</span><span class="e">Bead patterns</span></span><span class="dir" aria-hidden="true">→</span></button></div>
+ <div class="exhibit">
+  <div class="demo" role="region" id="panel0" aria-labelledby="choose0"><section id="studio" aria-labelledby="try-heading" style="--studio-color:#e7eeea">
         <div class="studiohead">
-          <h2 id="try-heading"><span class="z">Toevibe 预览</span><span class="e">Toevibe</span></h2>
+          <h2 id="try-heading"><span class="z"><a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe<span class="site-to" aria-hidden="true">↗</span></a> <small>3D 预览</small></span><span class="e"><a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe<span class="site-to" aria-hidden="true">↗</span></a> <small>3D preview</small></span></h2>
           <button type="button" id="rotate" aria-controls="spin-hit" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6C4 6.8 2 9 2 12c0 3.3 4.5 6 10 6s10-2.7 10-6c0-2.8-2.6-5.1-6.4-5.8M4.8 3.6l3.7 2.2-2.1 3.9"/><path d="M12 2.5v7m0 5v7" stroke-opacity=".55"/></svg>
             <span>360°</span>
@@ -86,7 +84,7 @@
           </button>
         </div>
         <div class="product">
-          <div class="halo"></div>
+          <div class="halo"></div><div class="drag-tip" aria-hidden="true"><svg viewBox="0 0 90 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M88 6Q57 37 4 19m12-7L3 19l9 11"/></svg><span class="z">拖动看背面</span><span class="e">Drag to rotate</span></div>
           <canvas id="knit" width="900" height="900" aria-label="Toevibe 袜子预览"></canvas>
           <canvas id="spin-view" width="900" height="900" aria-hidden="true" hidden></canvas>
           <div id="source-frame" hidden>
@@ -101,63 +99,120 @@
           <button type="button" id="resetArt" hidden><span class="z">恢复小猫</span><span class="e">Restore cat</span></button>
         </div>
         <div class="tints" role="group" aria-label="选择款式">
-          <button class="tone" style="--tone:#eee0c6;--stripe:#592e2a" aria-label="燕麦拿铁" data-attr="aria-label" data-zh="燕麦拿铁" data-en="Oat Latte" aria-pressed="true"></button>
+          <button class="tone" style="--tone:#eee0c6;--stripe:#592e2a" aria-label="燕麦拿铁" data-attr="aria-label" data-zh="燕麦拿铁" data-en="Oat Latte" aria-pressed="false"></button>
           <button class="tone" style="--tone:#adbfcc;--stripe:#1a293a" aria-label="海盐雾蓝" data-attr="aria-label" data-zh="海盐雾蓝" data-en="Mist Blue" aria-pressed="false"></button>
           <button class="tone" style="--tone:#e4c0b8;--stripe:#733641" aria-label="蔷薇粉" data-attr="aria-label" data-zh="蔷薇粉" data-en="Rose Pink" aria-pressed="false"></button>
-          <button class="tone" style="--tone:#25483f;--stripe:#142d2b" aria-label="松林绿" data-attr="aria-label" data-zh="松林绿" data-en="Pine Green" aria-pressed="false"></button>
-          <span id="shadeName" aria-live="polite">燕麦拿铁</span>
+          <button class="tone" style="--tone:#25483f;--stripe:#142d2b" aria-label="松林绿" data-attr="aria-label" data-zh="松林绿" data-en="Pine Green" aria-pressed="true"></button>
+          <span id="shadeName" aria-live="polite">松林绿</span>
         </div>
         <div class="actions">
           <input type="file" id="pickfile" accept="image/jpeg,image/png,image/webp,image/avif,image/heic" hidden/>
-          <button type="button" id="try" aria-describedby="local-status"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m4 17 5-5 4 4 2-2 5 5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="15.5" cy="9" r="2" fill="currentColor"/></svg><span class="z">选张照片</span><span class="e">Add photo</span></button>
+          <button type="button" id="try" aria-describedby="local-status"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m4 17 5-5 4 4 2-2 5 5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="15.5" cy="9" r="2" fill="currentColor"/></svg><span class="z">换张照片</span><span class="e">Use my photo</span></button>
           <a aria-describedby="local-status" href="https://toevibe.com/customize" target="_blank" rel="noopener noreferrer"><span class="z">去定制</span><span class="e">Toevibe</span><svg class="ic"><use href="#i-arr"/></svg></a>
         </div>
         <p class="scope" id="local-status" role="status"><span class="z">照片不上传。去定制时请重新选图。</span><span class="e">Your photo stays on this device. Select it again on Toevibe.</span></p>
-      </section>
-    </div>
-    <nav class="project-links" data-attr="aria-label" data-zh="我的作品" data-en="My projects" aria-label="我的作品">
-    <a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="104 54 331 406" class="symbol" aria-hidden="true">
-
-  <clipPath id="sock-path"><path d="M120 54 H234 A16 16 0 0 1 250 70 V248 A54 54 0 0 0 304 302 H356 A79 79 0 0 1 356 460 H138 A34 34 0 0 1 104 426 V70 A16 16 0 0 1 120 54 Z"/></clipPath>
-  <g clip-path="url(#sock-path)">
-    <rect width="512" height="512" fill="#ff5227"/>
-    <rect x="344" y="290" width="9" height="180" fill="#f3f2f2"/>
-    <rect x="353" y="290" width="140" height="180" fill="#201e1d"/>
-  </g>
-</svg>
-      <b>Toevibe</b><small><span class="z">3D 袜子定制</span><span class="e">Custom socks</span></small><svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg>
-    </a>
-    <a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer">
-      <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4m4-7v10m4-15v20m4-15v10m4-7v4" stroke="#ff5227" stroke-width="2.6" stroke-linecap="round"/></svg>
-      <b><span class="z">录言·切片</span><span class="e">Luyan</span></b><small><span class="z">长视频剪成短片</span><span class="e">Video highlights</span></small><svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg>
-    </a>
-    <a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer">
-      <svg class="symbol" viewBox="6 6 50 50" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="#FF6B4B"/><circle cx="42" cy="20" r="11" fill="#FFC93C"/><circle cx="20" cy="42" r="11" fill="#4D9FFF"/><circle cx="41" cy="41" r="12" fill="#3ECF8E"/></svg>
-      <b>Petrelic</b><small><span class="z">照片变拼豆图纸</span><span class="e">Bead patterns</span></small><svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg>
-    </a>
+      </section></div>
+  <section class="demo altfilm" id="panel1" aria-labelledby="choose1" hidden><header><h2><a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><span class="z">录言·切片</span><span class="e">Luyan</span><span class="site-to" aria-hidden="true">↗</span></a></h2><span><span class="z">作品短片演示 · 45 秒</span><span class="e">Demo · 45s portfolio film</span></span></header>
+   <h3><span class="z">点一句字幕，回到视频里的那一刻</span><span class="e">Pick a line to find the moment</span></h3>
+   <div class="cutroom">
+     <div class="cut-display">
+      <video id="example" width="399" height="532" poster="web/quote-poster.jpg" preload="none" muted playsinline aria-label="原片和竖屏片段" data-attr="aria-label" data-zh="原片和竖屏片段" data-en="Source video and vertical clips"></video>
+      <button class="launch-cut" id="watch" aria-controls="example" aria-label="播放所选片段" data-attr="aria-label" data-zh="播放所选片段" data-en="Play this moment"><span aria-hidden="true">▶</span></button>
+     </div>
+     <div class="cut-choices">
+      <div class="cut-list" role="group" aria-label="选择字幕" data-attr="aria-label" data-zh="选择字幕" data-en="Pick a line">
+        <button data-start="3" data-clip="web/clip-beads.mp4" aria-pressed="false"><time datetime="PT3S">00:03</time><span class="z">拼这只猫，该买哪些颜色？</span><span class="e">Which bead colors do I need?</span></button>
+        <button data-start="24.21" data-clip="web/clip-quote.mp4" aria-pressed="true"><time datetime="PT24.21S">00:24</time><span class="z">别只看正面。</span><span class="e">Don’t just check the front.</span></button>
+        <button data-start="35.52" data-clip="web/clip-heel.mp4" aria-pressed="false"><time datetime="PT35.52S">00:35</time><span class="z">后跟的拼色，会切掉猫脸吗？</span><span class="e">Will the heel cut through the cat’s face?</span></button>
+      </div>
+      <div class="cut-mode" role="group" aria-label="切换视频比例" data-attr="aria-label" data-zh="切换视频比例" data-en="Choose a format">
+       <button aria-pressed="true"><span class="z">看原片</span><span class="e">Original</span></button><button aria-pressed="false"><span class="z">竖屏片段</span><span class="e">9:16 clip</span></button>
+      </div>
+     </div>
+   </div>
+   <div class="cut-end"><p><span class="z">先选中想分享的那句话，再看它剪成竖屏是什么样。</span><span class="e">Pick a line in my film, then see how it looks as a vertical clip.</span></p><a class="visit" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><span class="z">试试录言</span><span class="e">Try Luyan</span> ↗</a></div>
+  </section>
+  <section class="demo altbeads" id="panel2" aria-labelledby="choose2" hidden><header><h2><a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer">Petrelic<span class="site-to" aria-hidden="true">↗</span></a></h2><span><span class="z">10 种颜色 · 1,348 颗</span><span class="e">10 colors · 1,348 beads</span></span></header>
+   <figure class="frame gridart">
+        <div class="prints">
+          <img loading="lazy" src="web/photo.webp" alt="原照" data-attr="alt" data-zh="原照" data-en="Source photo" hidden />
+          <img loading="lazy" src="web/pattern.webp" alt="橘猫拼豆图纸" data-attr="alt" data-zh="橘猫拼豆图纸" data-en="Bead pattern" />
+          <img loading="lazy" src="web/beads.webp" alt="橘猫拼豆效果" data-attr="alt" data-zh="橘猫拼豆效果" data-en="Bead preview" hidden />
+        </div>
+        <div class="steps" role="group" aria-label="拼豆步骤" data-attr="aria-label" data-zh="拼豆步骤" data-en="Bead pattern steps">
+          <button type="button" aria-pressed="false"><span class="z">原照</span><span class="e">Photo</span></button>
+          <button type="button" aria-pressed="true"><span class="z">图纸</span><span class="e">Pattern</span></button>
+          <button type="button" aria-pressed="false"><span class="z">效果</span><span class="e">Preview</span></button>
+        </div>
+      </figure>
+   <div id="bead-picker"></div>
+   <div class="kit-end"><p><span class="z">也可以点图纸查色号。</span><span class="e">Tap the chart to look up a color.</span></p><a class="visit" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><span class="z">用照片做图纸</span><span class="e">Make a pattern</span> ↗</a></div>
+  </section>
+ </div>
+ <nav class="destinations" aria-label="产品官网直达" data-attr="aria-label" data-zh="产品官网直达" data-en="Visit the product websites">
+    <a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer" aria-label="Toevibe · toevibe.com">toevibe.com<svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></a>
+    <a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer" aria-label="录言 · Luyan · luyanzhi.com">luyanzhi.com<svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></a>
+    <a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer" aria-label="Petrelic · trypetrelic.com">trypetrelic.com<svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></a>
   </nav>
-  </div>
+</div>
+<dialog id="theater" aria-labelledby="open-reel"><button id="dismiss" aria-label="关闭短片" data-attr="aria-label" data-zh="关闭短片" data-en="Close film" autofocus>×</button><figure class="reel hero-film">
+        <video id="film" controls playsinline preload="none" src="web/showreel.mp4" width="1600" height="900" data-attr="aria-label" data-zh="张丹的作品短片《产品开发作品集》" data-en="Selected work by Dan Zhang" aria-label="张丹的作品短片《产品开发作品集》">
+          <a href="web/showreel.mp4">产品开发作品集 · MP4</a>
+        </video>
+        <div class="film-actions">
+        <button type="button" id="play" class="reel-play" hidden aria-controls="film" data-attr="aria-label" data-zh="播放短片《产品开发作品集》，30 秒" data-en="Play the 30-second showreel" aria-label="播放短片《产品开发作品集》，30 秒">
+          <span class="play-label"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.6Q2 .6 4 1.5L14 7Q15.6 8 14 9L4 14.5Q2 15.4 2 13.4Z" fill="currentColor"/></svg><span class="z">播放短片</span><span class="e">Play film</span><time datetime="PT30S">00:30</time></span>
+        </button>
+        <a href="#contact" id="film-cta" hidden><span class="z">聊聊合作 ↗</span><span class="e">Get in touch ↗</span></a>
+        </div>
+      </figure></dialog>
 </section>
-
 <section class="band" id="ai" aria-labelledby="ai-heading">
   <div class="wrap">
-    <h2 class="h2" id="ai-heading"><span class="z">我做 AI 产品时遇到的几个问题</span><span class="e">A few problems I’ve worked on</span></h2>
+    <h2 class="h2" id="ai-heading"><span class="z">我做 AI 产品时遇到的几个问题</span><span class="e">A few puzzles from my AI projects</span></h2>
     <div class="ai-examples">
       <article>
         <div class="practice"><span class="z">意图分析</span><span class="e">Intent analysis</span><small>Toevibe</small></div>
         <h3><span class="z">滑雪袜上的雪山</span><span class="e">Mountains on a pair of ski socks</span></h3>
         <p><span class="z">有一次测试 Toevibe，我问了句“有没有保暖的滑雪袜？”结果 AI 在袜子上画了座雪山，还画了个滑雪的人。</span><span class="e">“Do you have warm socks for skiing?” When I tried that in Toevibe, the model drew a mountain on the socks, complete with a skier.</span></p>
         <p><span class="z">后来我把用途和图案分开处理。“滑雪”和“保暖”用来选袜子。等用户说“想在袜口加座雪山”，我才把雪山写进生图的提示词里。</span><span class="e">I changed how Toevibe reads the request. Warmth and skiing help narrow down the type of sock. “Put a mountain on the cuff” goes into the image prompt.</span></p>
+      <div class="case-sample" id="intent-example">
+  <div class="case-tag"><span class="z">意图分析示例 · 点一句试试</span><span class="e">Intent example · Choose a request</span></div>
+  <div class="requests" role="group" data-attr="aria-label" data-zh="选择一句话" data-en="Select a request" aria-label="选择一句话">
+   <button aria-pressed="true" aria-controls="meaning0"><span class="z">有没有保暖的滑雪袜？</span><span class="e">Do you have warm socks for skiing?</span></button>
+   <button aria-pressed="false" aria-controls="meaning1"><span class="z">给袜口加座雪山，别的地方不动。</span><span class="e">Add mountains to the cuff. Leave the rest alone.</span></button>
+  </div>
+  <div class="meaning" aria-live="polite">
+   <div class="mini-sock" aria-hidden="true">
+    <svg viewBox="0 0 94 110" fill="none">
+     <path d="M33 5H79V76Q79 86 69 90L27 104C5 111-4 84 16 77L33 70Z" fill="#24584b"/>
+     <path d="M33 5H79V26H33Z" fill="#153f36"/>
+     <path d="M15 77Q30 80 27 104C5 111-4 84 15 77M79 62Q54 65 62 92L69 90Q79 86 79 76Z" fill="#183d36"/>
+     <g class="mountains"><path d="M33 26L48 15L54 19L65 8L79 26Z" fill="#9cbabc"/><path d="M57 16L65 8L72 17L65 14L62 17ZM40 21L48 15L54 19L49 18L46 20Z" fill="#fff"/></g>
+    </svg>
+   </div>
+   <div id="meaning0"><strong><span class="z">先选袜子</span><span class="e">Find the right socks</span></strong><p><span class="z">滑雪是用途，保暖是要求。图案先不动。</span><span class="e">Skiing is the activity. Warmth is the requirement. Keep the print as is.</span></p></div>
+   <div id="meaning1" hidden><strong><span class="z">只改袜口</span><span class="e">Change only the cuff</span></strong><p><span class="z">雪山是图案。把它放在袜口，袜身和配色都保留。</span><span class="e">Place the mountain on the cuff. Keep the body and colors unchanged.</span></p></div>
+  </div>
+ </div>
       </article>
       <article>
         <div class="practice"><span class="z">AI 生图与改图</span><span class="e">Image generation and editing</span><small>Toevibe</small></div>
         <h3><span class="z">只想换个底色，猫也跟着变了</span><span class="e">A new background, a different cat</span></h3>
         <p><span class="z">自家的猫，额头上的花纹稍微变一点，主人一眼就能看出来。所以，选好一版再说“底色换成深绿”，我就让 AI 对照原图，只改底色。</span><span class="e">You can tell when even one stripe on your cat’s forehead changes. If you pick a design and ask for a dark green background, I give the model that version as a reference and ask it to change just the background.</span></p>
         <p><span class="z">第一张图怎么画，还得看袜子怎么做。印花能保留毛色的深浅。换成提花，就得用几种颜色的纱线把猫的花纹织出来。</span><span class="e">I also take the manufacturing process into account when generating the first image. A print can show subtle shading in the fur. In a knitted pattern, a handful of yarn colors have to do the job.</span></p>
+      <div class="case-sample" id="keep-cat">
+  <div class="case-tag"><span class="z">换色示意 · 同一张照片</span><span class="e">Color example · One source photo</span></div>
+  <div class="cat-line">
+   <figure><img src="web/original.webp" loading="lazy" alt="原照" data-attr="alt" data-zh="原照" data-en="Source photo"><figcaption><span class="z">原照</span><span class="e">Photo</span></figcaption></figure>
+   <figure><img src="web/cat-0.webp" loading="lazy" alt="米色底" data-attr="alt" data-zh="米色底" data-en="Cream"><figcaption><span class="z">米白</span><span class="e">Cream</span></figcaption></figure>
+   <figure><img src="web/cat-3.webp" loading="lazy" alt="深绿底" data-attr="alt" data-zh="深绿底" data-en="Green"><figcaption><span class="z">深绿</span><span class="e">Green</span></figcaption></figure>
+  </div>
+  <a href="#work" class="under" data-choose="0"><span class="z">用自己的照片试试</span><span class="e">Try your own photo</span> ↑</a>
+ </div>
       </article>
     </div>
-    <article class="enterprise">
+    <article class="enterprise" id="assistant-work">
       <div>
         <div class="practice"><span class="z">投放助手的设计与评测</span><span class="e">Building and testing ad tools</span><small><span class="z">广告投放</span><span class="e">Advertising</span></small></div>
         <h3><span class="z">“那昨天呢？”</span><span class="e">“What about yesterday?”</span></h3>
@@ -174,14 +229,14 @@
   </div>
 </section>
 <section class="band" id="services"><div class="wrap">
-  <div class="heading"><h2 class="h2"><span class="z">独立作品</span><span class="e">My projects</span></h2><small>01 — 03</small></div>
+  <div class="heading"><h2 class="h2"><span class="z">开发手记</span><span class="e">Development notes</span></h2><small>01 — 03</small></div>
   <article class="feature">
     <div class="feature-body">
       <div class="slug"><b>01</b> Toevibe <span class="z">/ 近期项目</span><span class="e">/ In focus</span></div>
       <h3><span class="z">把袜子转到背面，<br>猫脸只剩一半</span><span class="e">Half a cat on the back of a sock</span></h3>
       <p><span class="z">我用 WebGL 做了个能转动的袜子预览。第一版从正面看挺好，转到背面才发现，后跟那块拼色正好挡住了半张猫脸。</span><span class="e">I built a rotating sock preview in WebGL. The first version looked fine from the front. Then I turned it around and saw the heel panel covering half the cat’s face.</span></p>
       <p><span class="z">后来我改了图案的排法。现在排到后跟附近，放不下一张完整猫脸的位置就留空。</span><span class="e">I changed how the pattern repeats. The code now checks whether each cat fits next to the heel and skips that spot if it doesn’t.</span></p>
-      <a class="under" href="#studio"><span class="z">换张照片试试</span><span class="e">Try your own photo</span> ↑</a>
+      <a class="under" href="#work" data-choose="0"><span class="z">换张照片试试</span><span class="e">Try your own photo</span> ↑</a>
     </div>
     <figure class="proof">
       <div class="split" style="--x:67%">
@@ -195,36 +250,22 @@
       <figcaption><span class="z">左右拖动，比较后跟的印花</span><span class="e">Drag to compare the print at the heel</span></figcaption>
     </figure>
   </article>
-  <div class="twins">
+  <div class="twins more-notes">
     <article>
-      <figure class="frame clip">
-        <video playsinline muted preload="none" width="1120" height="630" src="web/clip.mp4" poster="web/clip.webp" id="example" aria-label="录言·切片动画示例" data-attr="aria-label" data-zh="录言·切片动画示例" data-en="Luyan animation demo"></video>
-        <button type="button" id="watch" aria-controls="example"><span class="z">▶　看切片示例</span><span class="e">▶　Play demo</span></button>
-      </figure>
+
       <div class="copybody">
         <div class="slug"><b>02</b><span class="z">录言·切片</span><span class="e">Luyan</span></div>
-        <h3><span class="z">从两小时的访谈里找出那一分钟</span><span class="e">Finding one minute in a two-hour interview</span></h3>
-        <p><span class="z">听完一场访谈，记得有句话说得特别好，偏偏想不起在第几分钟。录言会先挑出几段值得回看的内容。选中想分享的那段，就能剪成带字幕的竖屏短片。</span><span class="e">You remember a great line from an interview, but not where you heard it. I built Luyan to pick out moments worth revisiting. Choose one and it turns into a vertical clip with captions.</span></p>
+        <h3><span class="z">记得那句话，想不起在第几分钟</span><span class="e">Finding the line you remember</span></h3>
+        <p><span class="z">听完一场访谈，我常常只想分享其中一小段。所以做录言时，我把挑片段放在了剪辑前面。先看看哪几段值得回放，选好之后再裁成竖屏、加字幕。</span><span class="e">You remember a great line from an interview, but not where you heard it. I built Luyan to pick out moments worth revisiting. Choose one and it turns into a vertical clip with captions.</span></p>
         <a class="under" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><span class="z">试用录言·切片</span><span class="e">Try Luyan</span> ↗</a>
       </div>
     </article>
     <article>
-      <figure class="frame gridart">
-        <div class="prints">
-          <img loading="lazy" src="web/photo.webp" alt="原照" data-attr="alt" data-zh="原照" data-en="Source photo" hidden />
-          <img loading="lazy" src="web/pattern.webp" alt="橘猫拼豆图纸" data-attr="alt" data-zh="橘猫拼豆图纸" data-en="Bead pattern" />
-          <img loading="lazy" src="web/beads.webp" alt="橘猫拼豆效果" data-attr="alt" data-zh="橘猫拼豆效果" data-en="Bead preview" hidden />
-        </div>
-        <div class="steps" role="group" aria-label="拼豆步骤" data-attr="aria-label" data-zh="拼豆步骤" data-en="Bead pattern steps">
-          <button type="button" aria-pressed="false"><span class="z">原照</span><span class="e">Photo</span></button>
-          <button type="button" aria-pressed="true"><span class="z">图纸</span><span class="e">Pattern</span></button>
-          <button type="button" aria-pressed="false"><span class="z">效果</span><span class="e">Preview</span></button>
-        </div>
-      </figure>
+
       <div class="copybody">
         <div class="slug"><b>03</b> Petrelic</div>
-        <h3><span class="z">拼这只橘猫，光金黄色就要 456 颗</span><span class="e">456 beads just for the golden fur</span></h3>
-        <p><span class="z">这张图纸一共用了 10 种颜色、1,348 颗拼豆。做 Petrelic 时，我给每一格标上色号，也顺手把每种颜色要用多少颗算好了。买材料时，照着清单挑就行。</span><span class="e">This pattern takes 1,348 beads in ten colors. I built Petrelic to label each square with a color code and count the beads by shade, so you have a shopping list before you start.</span></p>
+        <h3><span class="z">做完图纸，还缺一张买豆子的清单</span><span class="e">A shopping list for every pattern</span></h3>
+        <p><span class="z">拿到图纸后，下一步就是备料。我让 Petrelic 在生成图纸时顺手数一遍每种颜色用了多少颗，照着清单就能买齐。</span><span class="e">This pattern takes 1,348 beads in ten colors. I built Petrelic to label each square with a color code and count the beads by shade, so you have a shopping list before you start.</span></p>
         <a class="under" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><span class="z">用自己的照片做图纸</span><span class="e">Make a pattern</span> ↗</a>
       </div>
     </article>
@@ -240,7 +281,7 @@
 <section class="band contact" id="contact"><div class="wrap contact-inner">
   <div class="contact-intro">
     <h2 class="h2"><span class="z">聊聊你想做的产品</span><span class="e">Tell me what you’re working on</span></h2>
-    <p><span class="z">有个大概的想法就可以找我聊。如果已经做了一半，卡在某一步，也可以直接发张截图给我。</span><span class="e">A rough idea is enough to start a conversation. If you’ve already built part of it and got stuck, feel free to send me a screenshot.</span></p>
+    <p><span class="z">有个大概的想法就可以找我聊。一张总改不对的图、一段 AI 答偏了的对话，也都可以发给我。</span><span class="e">Start with an idea, an image that never edits quite right, or a chat where the AI misunderstood you. I’d love to hear about it.</span></p>
     <div class="contactline">
       <div><small><span class="z">邮箱</span><span class="e">Email</span></small><a href="mailto:zhangdan0613@gmail.com">zhangdan0613@gmail.com</a></div>
       <button type="button" data-copy="zhangdan0613@gmail.com" aria-label="复制邮箱" data-attr="aria-label" data-zh="复制邮箱" data-en="Copy email"><svg class="ic"><use href="#i-copy"/></svg></button>
@@ -263,7 +304,7 @@
     </div>
     <div class="box">
       <textarea id="msg" rows="4" data-attr="placeholder" data-zh="你想做什么？现在最想解决哪个问题？" data-en="What are you working on? Where could you use a hand?" placeholder="你想做什么？现在最想解决哪个问题？"></textarea>
-      <div class="boxbar"><span><span class="z">复制后发到邮箱或微信</span><span class="e">Copy and send by email or WeChat</span></span>
+      <div class="boxbar"><a id="draft" href="mailto:zhangdan0613@gmail.com"><span class="z">打开邮件草稿</span><span class="e">Open email draft</span> ↗</a>
       <button class="send" id="send" type="button"><span class="z">复制内容</span><span class="e">Copy text</span></button></div>
     </div>
     <p class="stat" id="stat" aria-live="polite"></p>
@@ -274,7 +315,13 @@
 
 <footer class="band"><div class="wrap">
 <div class="fr"><a class="logo" href="#top"><img class="portrait" width="96" height="96" src="web/zhang-dan.webp" alt=""><span><span class="z">张丹</span><span class="e">Dan Zhang</span> · © 2026</span></a>
-<nav><a href="#work"><span class="z">作品短片</span><span class="e">Showreel</span></a><a href="#ai"><span class="z">AI 项目</span><span class="e">AI projects</span></a><a href="#services"><span class="z">独立作品</span><span class="e">My projects</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav></div>
+<nav><a href="#work"><span class="z">作品体验</span><span class="e">Try my work</span></a><a href="#ai"><span class="z">AI 案例</span><span class="e">AI work</span></a><a href="#services"><span class="z">开发手记</span><span class="e">Development notes</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#contact"><span class="z">联系合作</span><span class="e">Contact</span></a></nav></div>
+<nav class="product-footer" aria-label="打开产品官网" data-attr="aria-label" data-zh="打开产品官网" data-en="Product websites">
+  <span><span class="z">产品官网</span><span class="e">Product sites</span></span>
+  <a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe <span aria-hidden="true">↗</span></a>
+  <a href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer"><span class="z">录言·切片</span><span class="e">Luyan</span> <span aria-hidden="true">↗</span></a>
+  <a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer">Petrelic <span aria-hidden="true">↗</span></a>
+</nav>
 </div></footer>
 
 <script type="application/json" id="studio-art">{
@@ -289,8 +336,10 @@
   "uv": "web/uv.png",
   "original": "web/original.webp"
 }</script>
-<script src="web/site.js?v=4c7ac907e1"></script>
-<script src="web/studio.js"></script>
-<script src="web/turntable.js" async></script>
+<script src="web/site.js?v=e3c356bdbf"></script>
+<script src="web/studio.js?v=e9b17c578c"></script>
+<script src="web/turntable.js?v=3597f00337" async></script>
+<script src="web/gallery.js?v=c17efbfea7"></script>
+<script src="web/bead-picker.js?v=cb37d4fb30"></script>
 </body>
 </html>

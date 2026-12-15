@@ -2,7 +2,6 @@
 const root=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const MAIL='zhangdan0613@gmail.com',WX='zhangdan6904';
 const MSG={zh:{sent:'已复制。你可以发到 '+MAIL+'，或加微信 '+WX+'。',empty:'先写几句，或者从上面选个话题。',fail:'没能自动复制，请手动选中文字复制。',ok:'已复制',title:'张丹 · AI 产品经理 · 独立开发者'},en:{sent:'Your note is copied. Send it to '+MAIL+' or WeChat '+WX+'.',empty:'Write a few lines first, or choose a topic above.',fail:"Couldn't copy automatically. Please select the text and copy it.",ok:'Copied',title:'Dan Zhang · AI Product Manager & Independent Developer'}};
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const L=()=>root.lang==='en'?'en':'zh';
 function setLang(l){root.lang=l==='en'?'en':'zh-CN';document.title=MSG[l].title;for(const el of $$('[data-zh]'))el.setAttribute(el.dataset.attr,el.dataset[l]);$('#stat').textContent='';try{localStorage.setItem('lang',l)}catch(e){}}
 let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
@@ -106,12 +105,13 @@ function syncLanguage(){
 $('#lang').addEventListener('click',syncLanguage);
 function chooseFilm(){
   // Do not restart playback when the phone rotates or the window is resized.
-  if(play.hidden)return;
+  if(play.hidden && film.closest('dialog').open)return;
+  if(!film.closest('dialog').open && film.parentElement.classList.contains('vertical')!==smallScreen.matches){play.hidden=false;film.controls=false}
   const mobile=smallScreen.matches;
   const file=mobile?'web/portrait.mp4':'web/showreel.mp4';
   const duration=mobile?45:30;
   film.parentElement.classList.toggle('vertical',mobile);
-  film.poster=mobile?'web/mobile-cover.jpg':'web/cover.jpg';
+  if(film.closest('dialog').open) film.poster=mobile?'web/mobile-cover.jpg':'web/cover.jpg';
   if(film.getAttribute('src')!==file)film.src=file;
   play.dataset.zh='播放短片《产品开发作品集》，'+duration+' 秒';
   play.dataset.en='Play the '+duration+'-second showreel';
@@ -133,6 +133,9 @@ function showPoster(){
 }
 showPoster();
 smallScreen.addEventListener('change',chooseFilm);
+film.closest('dialog').addEventListener('close',()=>{
+  if (smallScreen.matches!==film.parentElement.classList.contains('vertical')) showPoster();
+});
 play.addEventListener('click',async()=>{
   $('#film-cta').hidden=true;
   play.hidden=true;
@@ -153,7 +156,7 @@ film.addEventListener('ended',()=>{
 const nav=$('#nav'),menu=$('#menu');
 menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
 function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
-$$('#links a, #nav .logo').forEach(a=>a.addEventListener('click',closeMenu));
+$$('#links a, #nav .logo, .jump-ai').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('click',e=>{if(!nav.contains(e.target))closeMenu()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && nav.classList.contains('open')){closeMenu();menu.focus()}});
 (() => {
@@ -170,15 +173,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape' && nav.classList.con
   reveal.addEventListener('input',update);
   $('#lang').addEventListener('click',update);
   update();
-  const film=$('#film'), demo=$('#example'), watch=$('#watch');
-  watch.addEventListener('click',async()=>{
-    film.pause(); watch.hidden=true;
-    try {videoReset();await demo.play()}
-    catch {demo.controls=true}
-  });
-  function videoReset(){demo.currentTime=0}
-  demo.addEventListener('ended',()=>{watch.hidden=false;demo.load()});
-  film.addEventListener('play',()=>{if(!demo.paused){demo.pause();watch.hidden=false}});
   const views=$$('.prints img'), steps=$$('.steps button');
   // Warm the other two views only once the pattern is close to the viewport.
   if('IntersectionObserver' in window){
