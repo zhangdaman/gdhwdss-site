@@ -1,5 +1,5 @@
 (()=>{
-  const links=[...document.querySelectorAll('#links a')];
+  const links=[...document.querySelectorAll('#links a[href^="#"]')];
   const chapters=links.map(link=>document.querySelector(link.hash));
   let pending=false;
   function section(){
@@ -23,4 +23,26 @@
   if('IntersectionObserver' in window)new IntersectionObserver(rows=>{
     if(!rows[0].isIntersecting&&!video.paused)video.pause()
   }).observe(video);
+})();
+
+// The links work without JS. Reuse the album artwork for the two ends of each story.
+(() => {
+  const dispatch = document.getElementById('updates');
+  if (!dispatch) return;
+  for (const link of dispatch.querySelectorAll('[data-issue]')) {
+    const art = document.getElementById(link.dataset.issue).querySelector('.print');
+    link.prepend(art.cloneNode(true));
+  }
+  const buttons = Array.from(dispatch.querySelectorAll('.dispatch-picker button'));
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      for (const item of buttons) {
+        item.setAttribute('aria-pressed', String(item === button));
+        document.getElementById(item.getAttribute('aria-controls')).hidden = item !== button;
+      }
+      if (dispatch.getBoundingClientRect().bottom > innerHeight) {
+        dispatch.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+      }
+    });
+  }
 })();

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>张丹 · AI 产品经理 · 独立开发者</title>
-<meta name="description" content="张丹，AI 产品经理、独立开发者。试试 Toevibe 的 3D 袜子定制、Luyan（录言·切片）的视频切片和 Petrelic 的拼豆图纸，看看我怎么做 AI 生图和意图分析。">
+<meta name="description" content="张丹，AI 产品经理、独立开发者。来试试我做的 Toevibe、Luyan、Petrelic、拆一拆、见潮 Radar 和 HookLab，看看一张猫照怎么变成一双袜子，再变成一条广告。">
 <meta property="og:title" content="张丹 · AI 产品经理 · 独立开发者">
-<meta property="og:description" content="我喜欢用技术把日常的小乐趣做成产品。你可以在这里试试 Toevibe、Luyan 和 Petrelic，或找我聊聊你想做的东西。">
+<meta property="og:description" content="我用一张猫照做了双袜子，又拿这双袜子试了试自己写的广告剪辑工具。这是我的六个产品，还有做它们时碰到的一些事。">
 <meta property="og:image" content="https://gdhwdss.com/web/cover.jpg">
 <meta name="theme-color" content="#2041d8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#142783" media="(prefers-color-scheme: dark)">
@@ -21,7 +21,9 @@
 <link rel="stylesheet" href="web/gallery.css?v=04d27d96be">
 <link rel="stylesheet" href="web/bead-picker.css?v=1d4e9d1a57">
 <link rel="stylesheet" href="web/story.css?v=b6eb0baf96">
-<link rel="stylesheet" href="web/post.css?v=e88801ba78"></head><body>
+<link rel="stylesheet" href="web/post.css?v=e88801ba78"><link rel="stylesheet" href="web/lab-link.css?v=b6a33cc7c4">
+<link rel="stylesheet" href="web/collection.css?v=380c339a65">
+</head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4.5-1L19 8.5 15.5 5 5 15.5zM13.5 7l3.5 3.5"/></symbol>
 <symbol id="i-ui" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 8h18M7 12h4v5H7zM14 12h4M14 15h3"/></symbol>
@@ -50,7 +52,7 @@
 <g fill="#171918"><ellipse cx="43" cy="43" rx="4" ry="10"/><ellipse cx="68" cy="43" rx="4" ry="10"/></g>
 <path d="M29 59Q49 102 82 59M25 63l8-8m45 0 9 6" stroke-width="4.5" stroke-linecap="round" stroke="#171918"/></svg>
 </span>Dan Zhang</a>
-<nav class="links" id="links"><a href="#work"><span class="z">作品</span><span class="e">Work</span></a><a href="#notes"><span class="z">开发手记</span><span class="e">Notes</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#life"><span class="z">生活</span><span class="e">Life</span></a><a href="#contact" class="tiny-contact"><span class="z">聊聊合作</span><span class="e">Contact</span></a></nav>
+<nav class="links" id="links"><a href="#products"><span class="z">作品</span><span class="e">Work</span></a><a class="lab-link" href="lab/"><span class="z">实验室</span><span class="e">Lab</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0" fill="currentColor"/></svg></a><a href="#notes"><span class="z">开发手记</span><span class="e">Notes</span></a><a href="#about"><span class="z">关于我</span><span class="e">About</span></a><a href="#life"><span class="z">生活</span><span class="e">Life</span></a><a href="#contact" class="tiny-contact"><span class="z">聊聊合作</span><span class="e">Contact</span></a></nav>
 <button class="lang" id="lang" data-attr="aria-label" data-zh="Switch to English" data-en="切换到中文" aria-label="Switch to English"><span>中</span><span>EN</span></button>
 <a class="reach" href="#contact"><span class="z">聊聊合作</span><span class="e">Get in touch</span><svg aria-hidden="true" class="out down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
 <button class="menu" id="menu" aria-controls="links" aria-expanded="false" data-attr="aria-label" data-zh="打开导航菜单" data-en="Open menu" aria-label="打开导航菜单"><svg class="ic"><use href="#i-menu"/></svg></button>
@@ -64,7 +66,7 @@
 <p><span class="z">产品设计出身，脑子里的想法一直挺多的。</span><span class="e">I started out in product design. I’ve always had more ideas than I could keep up with.</span></p><p><span class="z">后来开始自己写代码，最大的好处就是，<br class="phonebreak">今天突然冒出来的一个想法，<br class="phonebreak">过几天可能就真的可以拿来玩了。</span><span class="e">My favorite part of learning to code? An idea that popped into my head today might be something I can play with in a few days.</span></p><p><span class="z">当然，最开心的还是发现，<span class="thought">居然真的有人喜欢我做的东西。</span></span><span class="e">And the best part is finding out someone else actually likes what I made.</span></p>
 </div>
 <div class="hero-cta">
-<a class="inkbtn" href="#work"><span class="z">看看我的作品</span><span class="e">See my work</span><svg aria-hidden="true" class="out down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<a class="inkbtn" href="#products"><span class="z">看看我的作品</span><span class="e">See my work</span><svg aria-hidden="true" class="out down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
 <button id="open-reel" aria-haspopup="dialog" aria-controls="theater"><span class="play-dot"><svg width="12" height="13" viewBox="0 0 12 13" aria-hidden="true"><path d="M2 1 11 6.5 2 12Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg></span><span class="z">播放短片</span><span class="e">Showreel</span> <span id="timing">00:30</span></button>
 </div></div>
 <div class="mail">
@@ -128,13 +130,101 @@
         <a href="#contact" id="film-cta" hidden><span class="z">聊聊合作 ↓</span><span class="e">Get in touch ↓</span></a>
         </div>
       </figure></dialog>
-<nav class="shortcuts page" aria-label="产品官网 / Product websites">
-<a class="quick" href="https://toevibe.com/" id="choose0" target="_blank" rel="noopener noreferrer"><span class="trinket sockpin"><img src="web/cat-3.webp" alt=""></span><span class="word"><b>Toevibe</b><small>toevibe.com</small></span><span class="what"><span class="z">AI 定制袜子</span><span class="e">Custom socks</span></span> <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="quick" href="https://luyanzhi.com/" id="choose1" target="_blank" rel="noopener noreferrer"><svg class="trinket filmart" aria-hidden="true" viewBox="0 0 94 82" fill="none"><rect x="5" y="10" rx="7" width="84" height="62" fill="#101322" stroke="#fff" stroke-width="4"/><path d="M11 18H85M11 65H85" stroke="#fffbe8" stroke-dasharray="5 4" stroke-width="4"/><path d="M12 24H82V59H12Z" fill="#fb582b"/><path d="M73 24L42 59H58L80 36V24Z" fill="#ff7541"/><path d="M41 31L57 41.5 41 52Z" stroke="#fff" stroke-width="2" stroke-linejoin="round" fill="#fff"/></svg>
-<span class="word"><b>Luyan</b><small>luyanzhi.com</small></span><span class="what"><span class="z">长视频剪短片</span><span class="e">Video highlights</span></span> <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="quick" href="https://trypetrelic.com/" id="choose2" target="_blank" rel="noopener noreferrer"><span class="trinket beadpin"><img src="web/beads.webp" alt=""></span><span class="word"><b>Petrelic</b><small>trypetrelic.com</small></span><span class="what"><span class="z">照片变拼豆</span><span class="e">Bead patterns</span></span> <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a></nav>
+<section class="page collection" id="products" aria-labelledby="collection-title">
+  <div class="album-head">
+    <h2 id="collection-title"><span class="z">我做的产品</span><span class="e">Things I’ve built</span></h2>
+    <a href="#work"><span class="z">跳到互动演示</span><span class="e">Try the demos</span> ↓</a>
+  </div>
+  <nav aria-labelledby="collection-title" class="album">
+    <a class="issue" href="https://toevibe.com/" target="_blank" rel="noopener noreferrer" id="choose0">
+      <span class="print socks" aria-hidden="true"><span class="plate"><img src="web/cat-1.webp" alt=""><img src="web/cat-3.webp" alt=""><i class="glint"></i><small>01</small></span></span>
+      <strong>Toevibe <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></strong>
+      <span class="caption"><span class="z">照片印袜子</span><span class="e">Custom socks</span></span>
+    </a>
+    <a class="issue" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer" id="choose1">
+      <span class="print film" aria-hidden="true"><span class="plate"><i class="reel-bar"></i><img src="web/quote-poster.jpg" alt=""><i class="cut-play"></i><small>02</small></span></span>
+      <strong>Luyan <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></strong>
+      <span class="caption"><span class="z">长视频剪短片</span><span class="e">Video clips</span></span>
+    </a>
+    <a class="issue" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer" id="choose2">
+      <span class="print bead" aria-hidden="true"><span class="plate"><img src="web/beads.webp" alt=""><i></i><i></i><i></i><small>03</small></span></span>
+      <strong>Petrelic <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></strong>
+      <span class="caption"><span class="z">照片变拼豆</span><span class="e">Bead patterns</span></span>
+    </a>
+    <a class="issue" href="https://mcp.gdhwdss.com/" target="_blank" rel="noopener noreferrer" id="choose3">
+      <span class="print write" aria-hidden="true"><span class="plate"><i class="memo"></i><img src="web/original.webp" alt=""><i class="pen-tip"></i><small>04</small></span></span>
+      <strong><span class="z">拆一拆</span><span class="e">Chaiyichai</span> <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></strong>
+      <span class="caption"><span class="z">内容拆解与改写</span><span class="e">Social drafts</span></span>
+    </a>
+    <a class="issue" href="https://radar.gdhwdss.com/" target="_blank" rel="noopener noreferrer" id="choose4">
+      <span class="print tide" aria-hidden="true"><span class="plate"><i class="rings"></i><img src="web/radar-mark.svg?v=0dbb720f2d" alt=""><i class="glint"></i><small>05</small></span></span>
+      <strong><span class="z">见潮 Radar</span><span class="e">Radar</span> <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></strong>
+      <span class="caption"><span class="z">找出海机会</span><span class="e">Market research</span></span>
+    </a>
+    <a class="issue" href="https://hooklab.gdhwdss.com/" target="_blank" rel="noopener noreferrer" id="choose5">
+      <span class="print spots" aria-hidden="true"><span class="plate"><img src="web/hook-detail.jpg" alt=""><img src="web/hook-socks.jpg" alt=""><i class="clap"></i><small>06</small></span></span>
+      <strong>HookLab <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></strong>
+      <span class="caption"><span class="z">剪英文广告</span><span class="e">Video ads</span></span>
+    </a>
+  </nav>
+  <section class="dispatch" id="updates" aria-labelledby="latest-title">
+    <div class="dispatch-index">
+      <h2 id="latest-title"><span class="z">最近在折腾什么？</span><span class="e">What I’ve been up to</span></h2>
+      <div class="dispatch-picker" role="group" aria-labelledby="latest-title">
+        <button type="button" id="pick-hook" aria-pressed="true" aria-controls="story-hook">
+          <time datetime="2026-12-20">12.20</time><b><span class="z">同一双袜子，广告还能怎么拍？</span><span class="e">Three takes on one pair of socks</span></b><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg>
+        </button>
+        <button type="button" id="pick-radar" aria-pressed="false" aria-controls="story-radar">
+          <time datetime="2026-12-20">12.20</time><b><span class="z">我也想看看，别人在投什么广告。</span><span class="e">What ads are other makers running?</span></b><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg>
+        </button>
+        <button type="button" id="pick-draft" aria-pressed="false" aria-controls="story-draft">
+          <time datetime="2026-12-18">12.18</time><b><span class="z">收藏了那么多，轮到自己写呢？</span><span class="e">A folder full of ideas. Now what?</span></b><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="letters" aria-live="polite">
+      <svg class="thread-art" width="0" height="0" aria-hidden="true">
+        <symbol viewBox="0 0 130 44" id="connect">
+          <g stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 24c15 10 63 17 61-6-2-17-27-5-10 8 15 12 44 5 66-11" stroke-dasharray="4 6"/>
+            <path d="m107 12 17 1-4 16"/>
+          </g>
+        </symbol>
+      </svg>
+      <article class="enclosure" id="story-hook" aria-labelledby="pick-hook">
+        <div class="connection">
+          <a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer" data-issue="choose0">Toevibe</a>
+          <svg viewBox="0 0 130 44" aria-hidden="true"><use href="#connect"/></svg>
+          <a href="https://hooklab.gdhwdss.com/" target="_blank" rel="noopener noreferrer" data-issue="choose5">HookLab</a>
+        </div>
+        <p><span class="z">先给你看猫，还是先给你看袜子？我拿 Toevibe 的同一段素材，用 HookLab 剪了三版。你会在哪一版停下来？</span><span class="e">I tried this with the cat socks from Toevibe. Should the cat come first, or the socks? I made three cuts in HookLab to see how each opening felt.</span></p>
+        <a href="https://hooklab.gdhwdss.com/" target="_blank" rel="noopener noreferrer"><span class="z">用这双袜子试剪</span><span class="e">Try the sample footage</span> ↗</a>
+      </article>
+      <article class="enclosure" id="story-radar" aria-labelledby="pick-radar" hidden>
+        <div class="connection">
+          <a href="https://toevibe.com/" target="_blank" rel="noopener noreferrer" data-issue="choose0">Toevibe</a>
+          <svg viewBox="0 0 130 44" aria-hidden="true"><use href="#connect"/></svg>
+          <a href="https://radar.gdhwdss.com/" target="_blank" rel="noopener noreferrer" data-issue="choose4"><span class="z">见潮 Radar</span><span class="e">Radar</span></a>
+        </div>
+        <p><span class="z">给 Toevibe 投过 Meta 广告以后，我看别人的广告也仔细多了。在见潮里，我把出海产品和它们的广告主页放在了一起，省得一个个翻。</span><span class="e">Running ads for Toevibe got me paying attention to other people’s ads. In Radar I put products next to their Meta Ad Library pages so I can look them up together.</span></p>
+        <a href="https://radar.gdhwdss.com/#ads" target="_blank" rel="noopener noreferrer"><span class="z">去见潮看广告</span><span class="e">Explore the ad library</span> ↗</a>
+      </article>
+      <article class="enclosure" id="story-draft" aria-labelledby="pick-draft" hidden>
+        <div class="connection">
+          <a href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer" data-issue="choose2">Petrelic</a>
+          <svg viewBox="0 0 130 44" aria-hidden="true"><use href="#connect"/></svg>
+          <a href="https://mcp.gdhwdss.com/" target="_blank" rel="noopener noreferrer" data-issue="choose3"><span class="z">拆一拆</span><span class="e">Chaiyichai</span></a>
+        </div>
+        <p><span class="z">就拿这只拼豆猫来说。发笔记的时候，先晒成品，还是先说要买几颗豆？我把它做成了拆一拆的例子。换成你自己的题材，也能直接写一版。</span><span class="e">Take the beaded cat. Would you lead with the finished piece or the number of beads you need? I made it an example in Chaiyichai. Try it with your own topic and get a first draft.</span></p>
+        <a href="https://mcp.gdhwdss.com/#cases" target="_blank" rel="noopener noreferrer"><span class="z">看看拼豆案例</span><span class="e">Browse the examples</span> ↗</a>
+      </article>
+    </div>
+  </section>
+</section>
 <section class="page showcase" id="work">
 <div class="leadstory">
   <div class="leadcopy">
-  <div class="kicker"><i>01</i><em></em><span class="z">最近在忙什么？</span><span class="e">What I’m working on</span></div>
+  <div class="kicker"><i>01</i><em></em><span class="z">做 Toevibe 的这段时间</span><span class="e">Building Toevibe</span></div>
   <h2 class="headline"><span class="z">为了做一个袜子定制网站，<br>我快成了<span class="sketch wool">半个袜子专家<svg class="ink" viewBox="0 0 344 94" fill="none" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
 <path d="M5 78Q120 66 202 72C263 77 265 90 278 81S266 62 253 73C241 83 271 95 296 72" stroke="#ff5729" stroke-width="4"/>
 <g transform="translate(3 -2) rotate(-28 306 45)" stroke="#182040" stroke-width="3">
@@ -261,7 +351,15 @@
    <div id="bead-picker"></div>
    <div class="kit-end"><p><span class="z">也可以点图纸查色号。</span><span class="e">Tap the chart to look up a color.</span></p><a class="visit" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer"><span class="z">用照片做图纸</span><span class="e">Make a pattern</span> ↗</a></div>
   </section></article>
-</div></section>
+</div>
+<a class="lab-invite" href="lab/">
+  <img src="lab/art.svg?v=a9cdd7c342" loading="lazy" width="500" height="300" alt="">
+  <span class="lab-invite-text"><b><span class="z">那句话，在哪一秒？</span><span class="e">Where was that line?</span></b>
+    <span class="z">记得几个词就行。搜一下，视频就跳到那句话。</span><span class="e">Type a few words and jump to the exact moment in a video.</span>
+  </span>
+  <strong><span class="z">进实验室玩玩</span><span class="e">Visit the lab</span><svg class="out" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/></svg></strong>
+</a>
+</section>
 <section class="page journal" id="notes">
 <div class="kicker" id="services"><i>03</i><em></em><span class="z">开发手记</span><span class="e">Development notes</span></div>
 <div class="sideintro"><h2 class="ch"><span class="z">做产品时<span class="sketch pencil">遇到的一些事<svg class="ink" aria-hidden="true" viewBox="0 0 272 88" stroke-linecap="round" stroke-linejoin="round" fill="none">
@@ -308,7 +406,7 @@
    <figure><img src="web/cat-0.webp" loading="lazy" alt="米色底" data-attr="alt" data-zh="米色底" data-en="Cream"><figcaption><span class="z">米白</span><span class="e">Cream</span></figcaption></figure>
    <figure><img src="web/cat-3.webp" loading="lazy" alt="深绿底" data-attr="alt" data-zh="深绿底" data-en="Green"><figcaption><span class="z">深绿</span><span class="e">Green</span></figcaption></figure>
   </div>
-  <a href="#work" class="under" data-choose="0"><span class="z">用自己的照片试试</span><span class="e">Try your own photo</span> ↑</a>
+  <a href="#studio" class="under" data-choose="0"><span class="z">用自己的照片试试</span><span class="e">Try your own photo</span> ↑</a>
  </div></div></div></details><details class="entry" id="heel" >
     <summary><span class="kind"><i>03</i><span class="z">3D 与生产</span><span class="e">3D and production</span></span><strong><span class="z">袜子转到背面，猫脸只剩一半了。</span><span class="e">I turned the sock around and found half a cat.</span></strong><span class="plus" aria-hidden="true"></span></summary>
     <div class="paper"><div class="prose"><p><span class="z">平面图看着挺好看的。</span><span class="e">The flat artwork looked great.</span></p><p><span class="z">直到我把它套在一个可以旋转的 3D 袜子模型上，才发现袜跟的拼色刚好挡住了半张猫脸。还有一些猫，到了脚踝的位置就被拉长了。</span><span class="e">Then I wrapped it around a 3D sock and turned it around. The contrast heel had cut through a cat’s face. The cats near the ankle had stretched, too.</span></p><p><span class="z">后来我又去调整模型、图案的排布和印花区域，尽量让每一只猫都能完整地出现在合适的位置。</span><span class="e">I changed the model, the spacing and the printable area so the cats would stay in one piece.</span></p><p><span class="z">现在看到一双满版印花的袜子，我可能会下意识地先看看它的后跟。</span><span class="e">These days the heel is the first place I look on a pair of printed socks.</span></p></div><div class="sample"><figure class="proof">
@@ -527,7 +625,13 @@
 <g fill="#171918"><ellipse cx="43" cy="43" rx="4" ry="10"/><ellipse cx="68" cy="43" rx="4" ry="10"/></g>
 <path d="M29 59Q49 102 82 59M25 63l8-8m45 0 9 6" stroke-width="4.5" stroke-linecap="round" stroke="#171918"/></svg>
 </span>Dan Zhang</a><span><span class="z">还有好多想法，慢慢做。</span><span class="e">Plenty more ideas. One at a time.</span></span><a href="#top"><span class="z">回到顶部</span><span class="e">Back to top</span> ↑</a></div>
-<div class="lastrow"><span>© 2026 Dan Zhang</span><a class="ext" href="https://toevibe.com/"  target="_blank" rel="noopener noreferrer">Toevibe <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="ext" href="https://luyanzhi.com/"  target="_blank" rel="noopener noreferrer">Luyan <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a><a class="ext" href="https://trypetrelic.com/"  target="_blank" rel="noopener noreferrer">Petrelic <svg aria-hidden="true" class="out up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a></div></div></footer><script type="application/json" id="studio-art">{
+<div class="lastrow"><span>© 2026 Dan Zhang</span>
+<a class="ext" href="https://toevibe.com/" target="_blank" rel="noopener noreferrer">Toevibe <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<a class="ext" href="https://luyanzhi.com/" target="_blank" rel="noopener noreferrer">Luyan <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<a class="ext" href="https://trypetrelic.com/" target="_blank" rel="noopener noreferrer">Petrelic <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<a class="ext" href="https://mcp.gdhwdss.com/" target="_blank" rel="noopener noreferrer"><span class="z">拆一拆</span><span class="e">Chaiyichai</span> <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<a class="ext" href="https://radar.gdhwdss.com/" target="_blank" rel="noopener noreferrer"><span class="z">见潮 Radar</span><span class="e">Radar</span> <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a>
+<a class="ext" href="https://hooklab.gdhwdss.com/" target="_blank" rel="noopener noreferrer">HookLab <svg class="out up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5.5 4H20v14.5"/></svg></a></div></div></footer><script type="application/json" id="studio-art">{
   "cat-0": "web/cat-0.webp",
   "cat-1": "web/cat-1.webp",
   "cat-2": "web/cat-2.webp",
@@ -544,5 +648,5 @@
 <script src="web/turntable.js?v=3597f00337"></script>
 <script src="web/gallery.js?v=560e07dc10"></script>
 <script src="web/bead-picker.js?v=cb37d4fb30"></script>
-<script src="web/story.js?v=7537a256cc"></script>
+<script src="web/story.js?v=ef643698c2"></script>
 <script src="web/post.js?v=4a46c5312b"></script></body></html>
